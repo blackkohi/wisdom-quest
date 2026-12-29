@@ -1,4 +1,4 @@
-import { state, gameData, battle, uiState, defaultState, replaceState, applyVisualSettings, persistState } from './state.js';
+import { STORAGE_KEY, state, gameData, battle, uiState, defaultState, replaceState, applyVisualSettings, persistState } from './state.js';
 import { Assets } from './assets.js';
 import { AudioEngine } from './audio.js';
 import {
@@ -7,7 +7,7 @@ import {
   parseAndAddQuestions
 } from './engine.js';
 import { fxState, tickFx, triggerHeroAttackFx, triggerPartyHurtFx, triggerPartyHealFx, drawWorld } from './renderer.js?v=3.3';
-import { showToast, spawnFloat, updateTopHud, updateSceneHeader, renderMain, renderOverlay } from './ui.js';
+import { showToast, spawnFloat, updateTopHud, updateSceneHeader, renderMain, renderOverlay } from './ui.js?v=3.4';
 
 const canvas = document.getElementById('game-canvas');
 let stepSoundCooldown = 0;
@@ -440,14 +440,70 @@ function toggleBgm() {
   renderOverlay();
 }
 function toggleSfx() { state.settings.sfx = !state.settings.sfx; saveAndSync(); renderOverlay(); }
-function confirmResetSave() {
-  if (!confirm('ยืนยันรีเซ็ตข้อมูลการเล่นทั้งหมดกลับไป LV 1 ใช่ไหมครับ?')) return;
-  replaceState(defaultState());
+function resetBattleMemory() {
   battle.phase = 'walking';
   battle.enemy = null;
+  battle.action = null;
+  battle.q = null;
+  battle.engCrit = false;
+  battle.eliminated = [];
+  battle.overdriveTurns = 0;
+  battle.shield = false;
+  battle.comboKeeperUsed = false;
+  battle.contextClueUsed = false;
+  battle.campRested = false;
+  battle.campDiscount = false;
+  battle.fb = null;
+  fxState.heroLunge = 0;
+  fxState.enemyLunge = 0;
+  fxState.enemyShake = 0;
+  fxState.enemyFlash = 0;
+  fxState.slashTimer = 0;
+  fxState.partyCheer = 0;
+  fxState.partyRecoil = 0;
+  fxState.partyShake = 0;
+  fxState.partyFlash = 0;
+  fxState.shieldFlash = 0;
+  fxState.healTimer = 0;
+}
+
+function confirmResetSave() {
+  openOverlay('exit_confirm');
+}
+
+function exitAndResetGame() {
+  AudioEngine.sfx('click');
+  AudioEngine.stopBgm();
+  const keptSettings = { ...state.settings };
+  try { localStorage.removeItem(STORAGE_KEY); } catch {}
+  const fresh = defaultState();
+  fresh.settings = keptSettings;
+  replaceState(fresh);
+  resetBattleMemory();
   saveAndSync();
+  updateSceneHeader();
+  uiState.activeOverlay = 'title';
+  uiState.nemesisDuel = null;
+  document.getElementById('overlay').classList.remove('hidden');
+  renderOverlay();
+  showToast('🚪 ออกจากเกมและรีเซ็ตแล้ว พร้อมโหลดเซฟ .json ได้เลย!');
+}
+
+function exitToTitleOnly() {
+  AudioEngine.sfx('click');
+  AudioEngine.stopBgm();
+  uiState.activeOverlay = 'title';
+  uiState.nemesisDuel = null;
+  document.getElementById('overlay').classList.remove('hidden');
+  renderOverlay();
+}
+
+function resumeFromTitle() {
+  AudioEngine.unlock();
+  AudioEngine.sfx('click');
+  AudioEngine.setMood(battle.phase === 'camp' || battle.phase === 'camp_q' ? 'campfire' : (battle.enemy ? (battle.enemy.type === 'mob' ? 'battle' : 'boss') : 'road'));
+  if (state.settings.bgm) AudioEngine.startBgm();
   closeOverlay();
-  showToast('รีเซ็ตเกมเรียบร้อยครับ');
 }
 
 function setCampTab(t) { uiState.campTab = t; uiState.nemesisDuel = null; renderOverlay(); }
@@ -558,12 +614,15 @@ document.getElementById('save-file-input').addEventListener('change', (e) => {
       const loaded = parsed.state || parsed.saveData || parsed;
       if (typeof loaded.lv !== 'number' || typeof loaded.gold !== 'number') throw new Error('Invalid');
       replaceState(loaded);
-      battle.phase = 'walking';
-      battle.enemy = null;
+      resetBattleMemory();
       saveAndSync();
+      updateSceneHeader();
+      AudioEngine.unlock();
+      AudioEngine.setMood('road');
+      if (state.settings.bgm) AudioEngine.startBgm();
       AudioEngine.sfx('win');
+      closeOverlay();
       showToast(`💾 โหลดเซฟสำเร็จ! LV ${state.lv} • ด่าน ${state.stage}`);
-      renderOverlay();
     } catch {
       showToast('❌ ไฟล์เซฟไม่ถูกต้อง กรุณาเลือกไฟล์ .json ที่เซฟจากเกมนี้');
     }
@@ -704,7 +763,7 @@ Object.assign(window, {
   selectCmd, toggleEngCrit, answerBattle, afterFeedback,
   startNextStage, recoverFromDefeat,
   campRest, campStartDip, answerCampDip, buyCampPotion, leaveCamp,
-  setFont, setDark, setTheme, setFast, toggleBgm, toggleSfx, confirmResetSave,
+  setFont, setDark, setTheme, setFast, toggleBgm, toggleSfx, confirmResetSave, exitAndResetGame, exitToTitleOnly, resumeFromTitle,
   setCampTab, setMenuTab, exitNemesisDuel,
   equipUlt, upUlt, evoUlt, upSkill, buyCampShopPotion, startNemesis, answerNemesis,
   exportSaveFile, triggerImportSave, copyGeminiPrompt, importPastedJson,

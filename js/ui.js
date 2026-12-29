@@ -241,6 +241,8 @@ export function renderOverlay() {
   if (uiState.activeOverlay === 'settings') renderSettingsOverlay(ov);
   else if (uiState.activeOverlay === 'camp') renderCampOverlay(ov);
   else if (uiState.activeOverlay === 'menu') renderMenuOverlay(ov);
+  else if (uiState.activeOverlay === 'exit_confirm') renderExitConfirmOverlay(ov);
+  else if (uiState.activeOverlay === 'title') renderTitleOverlay(ov);
 }
 
 function renderSettingsOverlay(ov) {
@@ -297,9 +299,9 @@ function renderSettingsOverlay(ov) {
 
       <div class="section-card">
         <h3>🧭 จัดการรอบการเล่น</h3>
-        <div style="display:flex;flex-direction:column;gap:8px;">
+        <div style="display:flex;flex-direction:column;gap:9px;">
           <button class="btn-big btn-blue" onclick="openOverlay('menu')">💾 ไปหน้าเซฟตลับ SOMY / เติมโจทย์</button>
-          <button class="btn-big btn-red" onclick="confirmResetSave()">🗑️ รีเซ็ตเริ่มเกมใหม่ทั้งหมด</button>
+          <button class="btn-big btn-red" onclick="openOverlay('exit_confirm')">🚪 EXIT GAME (ออกจากเกม / รีเซ็ต & โหลดเซฟ)</button>
         </div>
       </div>
     </div>
@@ -448,6 +450,7 @@ function renderMenuOverlay(ov) {
         <div style="display:flex;flex-direction:column;gap:9px;">
           <button class="btn-big btn-gold" onclick="exportSaveFile()">⬇️ เซฟเป็นไฟล์ .json (เก็บลง Cloud Drive)</button>
           <button class="btn-big btn-blue" onclick="triggerImportSave()">⬆️ โหลดไฟล์เซฟ .json จาก Cloud Drive</button>
+          <button class="btn-big btn-red" onclick="openOverlay('exit_confirm')">🚪 EXIT GAME (ออกและรีเซ็ตเพื่อโหลดเซฟใหม่)</button>
         </div>
       </div>
 
@@ -541,5 +544,93 @@ function renderMenuOverlay(ov) {
       <button class="subtab-btn ${uiState.menuTab === 'vocab' ? 'active' : ''}" onclick="setMenuTab('vocab')">📖 ศัพท์ (${state.grimoire.length})</button>
     </div>
     <div class="ov-body">${body}</div>
+  `;
+}
+
+
+function isFreshCartridge() {
+  return state.lv === 1
+    && state.stage === 1
+    && state.dist === 0
+    && state.xp === 0
+    && state.stats.answered === 0;
+}
+
+function renderExitConfirmOverlay(ov) {
+  ov.innerHTML = `
+    <div class="ov-header">
+      <div class="ov-title">🚪 EXIT GAME</div>
+      <button class="close-btn" onclick="closeOverlay()">✕ ยกเลิก</button>
+    </div>
+    <div class="ov-body">
+      <div class="section-card">
+        <h3>ออกจากเกมรอบนี้แล้วทำอะไรต่อดีครับ?</h3>
+        <div style="font-size:calc(15px * var(--scale));color:var(--text-sub);line-height:1.5;margin-bottom:12px;">
+          สถานะปัจจุบัน: <strong>LV ${state.lv} • ด่าน ${state.stage} • ${state.gold} G</strong><br>
+          ถ้ายังไม่ได้เซฟไฟล์เก็บไว้ แนะนำกดส่งออกไฟล์ <code>.json</code> ก่อนรีเซ็ตครับ
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <button class="btn-big btn-red" onclick="exitAndResetGame()">
+            🗑️ EXIT & RESET (ล้างตลับแล้วไปหน้าโหลดเซฟ)
+          </button>
+          <button class="btn-big btn-blue" onclick="exitToTitleOnly()">
+            🏠 กลับหน้า Title เฉยๆ (เก็บเซฟเดิมไว้ก่อน)
+          </button>
+          <button class="btn-big btn-gold" onclick="exportSaveFile()">
+            ⬇️ เซฟไฟล์ .json เก็บไว้ก่อนออก
+          </button>
+          <button class="btn-big btn-plain" onclick="closeOverlay()">
+            ↩️ กลับไปเล่นต่อ
+          </button>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderTitleOverlay(ov) {
+  const fresh = isFreshCartridge();
+  ov.innerHTML = `
+    <div class="ov-header">
+      <div class="ov-title pixel-font">WISDOM QUEST</div>
+      <span style="font-size:calc(13px * var(--scale));color:#ffe173;font-weight:700;">GBA v3.4</span>
+    </div>
+    <div class="ov-body">
+      <div class="title-hero-card">
+        <div class="title-logo">WISDOM QUEST</div>
+        <div class="title-sub">POCKET ROAD • GBA EDITION</div>
+        <div class="title-sprites-row">
+          <img class="title-sprite" src="./assets/images/sprites/cat.png" height="38" alt="Cat">
+          <img class="title-sprite" src="./assets/images/sprites/prof.png" height="66" alt="Professor">
+          <img class="title-sprite" src="./assets/images/sprites/hero_idle.png" height="68" alt="Kohi">
+        </div>
+      </div>
+
+      <div class="section-card">
+        <div class="title-status-pill ${fresh ? 'fresh' : ''}" style="margin-bottom:12px;">
+          ${fresh
+            ? '🟢 รีเซ็ตตลับเรียบร้อย (LV 1 ว่างเปล่า)<br>กดปุ่มด้านล่างเพื่อโหลดไฟล์เซฟ .json หรือเริ่มเกมใหม่ได้เลย'
+            : `💾 พบเซฟค้างในเครื่อง: LV ${state.lv} • ด่าน ${state.stage} • ${state.gold} G`}
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <button class="btn-big btn-blue" onclick="triggerImportSave()">
+            📂 LOAD SAVE (.json) — โหลดไฟล์เซฟเกม
+          </button>
+          <button class="btn-big ${fresh ? 'btn-green' : 'btn-gold'}" onclick="resumeFromTitle()">
+            ${fresh ? '▶ START NEW GAME — เริ่มผจญภัยใหม่' : `▶ CONTINUE — เล่นต่อ (LV ${state.lv} • ด่าน ${state.stage})`}
+          </button>
+          ${!fresh ? `
+            <button class="btn-big btn-red" onclick="exitAndResetGame()">
+              🗑️ RESET SAVE — ล้างตลับกลับเป็น LV 1
+            </button>
+          ` : ''}
+        </div>
+      </div>
+
+      <div style="text-align:center;font-size:calc(13px * var(--scale));color:var(--text-sub);padding:4px 8px;">
+        รองรับไฟล์เซฟตลับ SOMY (.json) จาก iCloud Drive, Google Drive และเครื่องคอม
+      </div>
+    </div>
   `;
 }
