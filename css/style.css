@@ -1,19 +1,18 @@
 :root {
   --scale: 1;
-  /* Default: Authentic Mother 3 GBA Day Mode (matches mockup!) */
-  --bg-outer: #111d21;
+  --bg-outer: #101b1f;
   --bg-shell: #2f4f57;
-  --bg-shell-dark: #233b42;
+  --bg-shell-dark: #223940;
   --bg-panel: #1f353b;
   --bg-card: #1d3339;
   --bg-card-alt: #28444c;
   --frame-outer: #132126;
   --frame-ring: #eef2ee;
-  --frame-mid: #8ba3a8;
+  --frame-mid: #7f9aa1;
   --border-soft: #4e6e75;
   --text: #f6faf8;
-  --text-sub: #c0d6d9;
-  --choice-bg: #254047;
+  --text-sub: #c4dadd;
+  --choice-bg: #243f46;
   --choice-badge: #e6a825;
   --choice-letter-text: #1c1506;
   --gold: #e6a825;
@@ -32,11 +31,11 @@
   --purple-hi: #a97eeb;
   --purple-lo: #4d268c;
   --shadow: #101c20;
+  --scallop-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20shape-rendering%3D%22crispEdges%22%3E%20%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2220%22%20height%3D%2220%22%20fill%3D%22%231d3339%22/%3E%20%3C%21--%20Top%20%26%20Bottom%20scalloped%20pixel%20ridge%20--%3E%20%3Crect%20x%3D%223%22%20y%3D%220%22%20width%3D%2218%22%20height%3D%222%22%20fill%3D%22%23132126%22/%3E%20%3Crect%20x%3D%223%22%20y%3D%2222%22%20width%3D%2218%22%20height%3D%222%22%20fill%3D%22%23132126%22/%3E%20%3Crect%20x%3D%220%22%20y%3D%223%22%20width%3D%222%22%20height%3D%2218%22%20fill%3D%22%23132126%22/%3E%20%3Crect%20x%3D%2222%22%20y%3D%223%22%20width%3D%222%22%20height%3D%2218%22%20fill%3D%22%23132126%22/%3E%20%3C%21--%20Corner%20stair%20steps%20%28outer%29%20--%3E%20%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%223%22%20height%3D%223%22%20fill%3D%22%23132126%22/%3E%20%3Crect%20x%3D%2220%22%20y%3D%221%22%20width%3D%223%22%20height%3D%223%22%20fill%3D%22%23132126%22/%3E%20%3Crect%20x%3D%221%22%20y%3D%2220%22%20width%3D%223%22%20height%3D%223%22%20fill%3D%22%23132126%22/%3E%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%223%22%20height%3D%223%22%20fill%3D%22%23132126%22/%3E%20%3C%21--%20Bright%20Mother%203%20scalloped%20ring%20--%3E%20%3Crect%20x%3D%223%22%20y%3D%222%22%20width%3D%2218%22%20height%3D%222%22%20fill%3D%22%23eef2ee%22/%3E%20%3Crect%20x%3D%223%22%20y%3D%2220%22%20width%3D%2218%22%20height%3D%222%22%20fill%3D%22%23eef2ee%22/%3E%20%3Crect%20x%3D%222%22%20y%3D%223%22%20width%3D%222%22%20height%3D%2218%22%20fill%3D%22%23eef2ee%22/%3E%20%3Crect%20x%3D%2220%22%20y%3D%223%22%20width%3D%222%22%20height%3D%2218%22%20fill%3D%22%23eef2ee%22/%3E%20%3C%21--%20Scallop%20notches%20along%20middle%208px%20tile%20%28x%3D8..16%2C%20y%3D8..16%29%20--%3E%20%3Crect%20x%3D%2210%22%20y%3D%221%22%20width%3D%224%22%20height%3D%222%22%20fill%3D%22%23eef2ee%22/%3E%20%3Crect%20x%3D%2210%22%20y%3D%2221%22%20width%3D%224%22%20height%3D%222%22%20fill%3D%22%23eef2ee%22/%3E%20%3Crect%20x%3D%221%22%20y%3D%2210%22%20width%3D%222%22%20height%3D%224%22%20fill%3D%22%23eef2ee%22/%3E%20%3Crect%20x%3D%2221%22%20y%3D%2210%22%20width%3D%222%22%20height%3D%224%22%20fill%3D%22%23eef2ee%22/%3E%20%3C%21--%20Inner%20slate%20pixel%20bevel%20--%3E%20%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%2216%22%20height%3D%221%22%20fill%3D%22%237f9aa1%22/%3E%20%3Crect%20x%3D%224%22%20y%3D%2219%22%20width%3D%2216%22%20height%3D%221%22%20fill%3D%22%237f9aa1%22/%3E%20%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%221%22%20height%3D%2216%22%20fill%3D%22%237f9aa1%22/%3E%20%3Crect%20x%3D%2219%22%20y%3D%224%22%20width%3D%221%22%20height%3D%2216%22%20fill%3D%22%237f9aa1%22/%3E%20%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%2214%22%20height%3D%2214%22%20fill%3D%22%231d3339%22/%3E%20%3C/svg%3E");
   --font-main: 'Kanit', -apple-system, BlinkMacSystemFont, 'Sarabun', sans-serif;
   --font-pixel: 'Silkscreen', 'Kanit', monospace;
 }
 
-/* Cream Paper Reading Theme (Day GBA Road + Warm Cream Dialog/Choice Cards) */
 body.theme-cream {
   --bg-card: #f6f0dc;
   --bg-card-alt: #e9dfc2;
@@ -45,9 +44,9 @@ body.theme-cream {
   --text: #1d2428;
   --text-sub: #4c575c;
   --choice-bg: #faf5e6;
+  --scallop-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20shape-rendering%3D%22crispEdges%22%3E%20%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2220%22%20height%3D%2220%22%20fill%3D%22%23f6f0dc%22/%3E%20%3C%21--%20Top%20%26%20Bottom%20scalloped%20pixel%20ridge%20--%3E%20%3Crect%20x%3D%223%22%20y%3D%220%22%20width%3D%2218%22%20height%3D%222%22%20fill%3D%22%23262119%22/%3E%20%3Crect%20x%3D%223%22%20y%3D%2222%22%20width%3D%2218%22%20height%3D%222%22%20fill%3D%22%23262119%22/%3E%20%3Crect%20x%3D%220%22%20y%3D%223%22%20width%3D%222%22%20height%3D%2218%22%20fill%3D%22%23262119%22/%3E%20%3Crect%20x%3D%2222%22%20y%3D%223%22%20width%3D%222%22%20height%3D%2218%22%20fill%3D%22%23262119%22/%3E%20%3C%21--%20Corner%20stair%20steps%20%28outer%29%20--%3E%20%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%223%22%20height%3D%223%22%20fill%3D%22%23262119%22/%3E%20%3Crect%20x%3D%2220%22%20y%3D%221%22%20width%3D%223%22%20height%3D%223%22%20fill%3D%22%23262119%22/%3E%20%3Crect%20x%3D%221%22%20y%3D%2220%22%20width%3D%223%22%20height%3D%223%22%20fill%3D%22%23262119%22/%3E%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%223%22%20height%3D%223%22%20fill%3D%22%23262119%22/%3E%20%3C%21--%20Bright%20Mother%203%20scalloped%20ring%20--%3E%20%3Crect%20x%3D%223%22%20y%3D%222%22%20width%3D%2218%22%20height%3D%222%22%20fill%3D%22%23fff9e6%22/%3E%20%3Crect%20x%3D%223%22%20y%3D%2220%22%20width%3D%2218%22%20height%3D%222%22%20fill%3D%22%23fff9e6%22/%3E%20%3Crect%20x%3D%222%22%20y%3D%223%22%20width%3D%222%22%20height%3D%2218%22%20fill%3D%22%23fff9e6%22/%3E%20%3Crect%20x%3D%2220%22%20y%3D%223%22%20width%3D%222%22%20height%3D%2218%22%20fill%3D%22%23fff9e6%22/%3E%20%3C%21--%20Scallop%20notches%20along%20middle%208px%20tile%20%28x%3D8..16%2C%20y%3D8..16%29%20--%3E%20%3Crect%20x%3D%2210%22%20y%3D%221%22%20width%3D%224%22%20height%3D%222%22%20fill%3D%22%23fff9e6%22/%3E%20%3Crect%20x%3D%2210%22%20y%3D%2221%22%20width%3D%224%22%20height%3D%222%22%20fill%3D%22%23fff9e6%22/%3E%20%3Crect%20x%3D%221%22%20y%3D%2210%22%20width%3D%222%22%20height%3D%224%22%20fill%3D%22%23fff9e6%22/%3E%20%3Crect%20x%3D%2221%22%20y%3D%2210%22%20width%3D%222%22%20height%3D%224%22%20fill%3D%22%23fff9e6%22/%3E%20%3C%21--%20Inner%20slate%20pixel%20bevel%20--%3E%20%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%2216%22%20height%3D%221%22%20fill%3D%22%23b8aa86%22/%3E%20%3Crect%20x%3D%224%22%20y%3D%2219%22%20width%3D%2216%22%20height%3D%221%22%20fill%3D%22%23b8aa86%22/%3E%20%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%221%22%20height%3D%2216%22%20fill%3D%22%23b8aa86%22/%3E%20%3Crect%20x%3D%2219%22%20y%3D%224%22%20width%3D%221%22%20height%3D%2216%22%20fill%3D%22%23b8aa86%22/%3E%20%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%2214%22%20height%3D%2214%22%20fill%3D%22%23f6f0dc%22/%3E%20%3C/svg%3E");
 }
 
-/* Night Lantern Theme (Moonlit Night GBA Road + Deep Midnight Teal UI) */
 body.dark-mode {
   --bg-outer: #080f14;
   --bg-shell: #1c3038;
@@ -57,12 +56,13 @@ body.dark-mode {
   --bg-card-alt: #1b313a;
   --frame-outer: #091216;
   --frame-ring: #b7ccd1;
-  --frame-mid: #5a7880;
+  --frame-mid: #516e78;
   --border-soft: #3a5660;
   --text: #f0f6f7;
   --text-sub: #a9c4ca;
   --choice-bg: #182b33;
   --shadow: #060d10;
+  --scallop-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20shape-rendering%3D%22crispEdges%22%3E%20%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2220%22%20height%3D%2220%22%20fill%3D%22%23122127%22/%3E%20%3C%21--%20Top%20%26%20Bottom%20scalloped%20pixel%20ridge%20--%3E%20%3Crect%20x%3D%223%22%20y%3D%220%22%20width%3D%2218%22%20height%3D%222%22%20fill%3D%22%23070f12%22/%3E%20%3Crect%20x%3D%223%22%20y%3D%2222%22%20width%3D%2218%22%20height%3D%222%22%20fill%3D%22%23070f12%22/%3E%20%3Crect%20x%3D%220%22%20y%3D%223%22%20width%3D%222%22%20height%3D%2218%22%20fill%3D%22%23070f12%22/%3E%20%3Crect%20x%3D%2222%22%20y%3D%223%22%20width%3D%222%22%20height%3D%2218%22%20fill%3D%22%23070f12%22/%3E%20%3C%21--%20Corner%20stair%20steps%20%28outer%29%20--%3E%20%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%223%22%20height%3D%223%22%20fill%3D%22%23070f12%22/%3E%20%3Crect%20x%3D%2220%22%20y%3D%221%22%20width%3D%223%22%20height%3D%223%22%20fill%3D%22%23070f12%22/%3E%20%3Crect%20x%3D%221%22%20y%3D%2220%22%20width%3D%223%22%20height%3D%223%22%20fill%3D%22%23070f12%22/%3E%20%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%223%22%20height%3D%223%22%20fill%3D%22%23070f12%22/%3E%20%3C%21--%20Bright%20Mother%203%20scalloped%20ring%20--%3E%20%3Crect%20x%3D%223%22%20y%3D%222%22%20width%3D%2218%22%20height%3D%222%22%20fill%3D%22%23b7ccd1%22/%3E%20%3Crect%20x%3D%223%22%20y%3D%2220%22%20width%3D%2218%22%20height%3D%222%22%20fill%3D%22%23b7ccd1%22/%3E%20%3Crect%20x%3D%222%22%20y%3D%223%22%20width%3D%222%22%20height%3D%2218%22%20fill%3D%22%23b7ccd1%22/%3E%20%3Crect%20x%3D%2220%22%20y%3D%223%22%20width%3D%222%22%20height%3D%2218%22%20fill%3D%22%23b7ccd1%22/%3E%20%3C%21--%20Scallop%20notches%20along%20middle%208px%20tile%20%28x%3D8..16%2C%20y%3D8..16%29%20--%3E%20%3Crect%20x%3D%2210%22%20y%3D%221%22%20width%3D%224%22%20height%3D%222%22%20fill%3D%22%23b7ccd1%22/%3E%20%3Crect%20x%3D%2210%22%20y%3D%2221%22%20width%3D%224%22%20height%3D%222%22%20fill%3D%22%23b7ccd1%22/%3E%20%3Crect%20x%3D%221%22%20y%3D%2210%22%20width%3D%222%22%20height%3D%224%22%20fill%3D%22%23b7ccd1%22/%3E%20%3Crect%20x%3D%2221%22%20y%3D%2210%22%20width%3D%222%22%20height%3D%224%22%20fill%3D%22%23b7ccd1%22/%3E%20%3C%21--%20Inner%20slate%20pixel%20bevel%20--%3E%20%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%2216%22%20height%3D%221%22%20fill%3D%22%23516e78%22/%3E%20%3Crect%20x%3D%224%22%20y%3D%2219%22%20width%3D%2216%22%20height%3D%221%22%20fill%3D%22%23516e78%22/%3E%20%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%221%22%20height%3D%2216%22%20fill%3D%22%23516e78%22/%3E%20%3Crect%20x%3D%2219%22%20y%3D%224%22%20width%3D%221%22%20height%3D%2216%22%20fill%3D%22%23516e78%22/%3E%20%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%2214%22%20height%3D%2214%22%20fill%3D%22%23122127%22/%3E%20%3C/svg%3E");
 }
 
 * {
@@ -90,9 +90,12 @@ html, body {
   overscroll-behavior: none;
 }
 
+/* Silkscreen Regular 400 = Razor-sharp single-pixel digits (fixes clogged 8/4/2/%) */
 .pixel-font {
   font-family: var(--font-pixel);
-  letter-spacing: 0.3px;
+  font-weight: 400 !important;
+  letter-spacing: 0.5px;
+  -webkit-font-smoothing: none;
 }
 
 .px-icon {
@@ -120,7 +123,7 @@ html, body {
   padding-bottom: env(safe-area-inset-bottom);
 }
 
-/* ===== TOP BAR (MOTHER 3 DOUBLE PIXEL FRAME) ===== */
+/* ===== TOP BAR (MOTHER 3 GBA PIXEL FRAME) ===== */
 #top-bar {
   flex-shrink: 0;
   background: var(--bg-shell-dark);
@@ -132,7 +135,7 @@ html, body {
 .gba-top-frame {
   background: var(--bg-shell);
   border: 3px solid var(--frame-outer);
-  border-radius: 4px;
+  border-radius: 0;
   box-shadow: inset 0 0 0 2px var(--frame-ring), inset 0 0 0 4px var(--frame-mid);
   padding: 7px 10px;
   display: flex;
@@ -142,22 +145,21 @@ html, body {
 
 .lv-pill {
   color: #ffffff;
-  font-size: calc(18px * var(--scale));
-  font-weight: 700;
+  font-size: calc(17px * var(--scale));
   white-space: nowrap;
   padding: 0 2px;
-  text-shadow: 2px 2px 0 #132126, -1px -1px 0 #132126;
+  text-shadow: 2px 2px 0 #132126;
 }
 
 .hp-bar-wrap {
   flex: 1;
-  height: 32px;
-  background: #1a272b;
+  height: 30px;
+  background: #172326;
   border: 3px solid var(--frame-outer);
-  border-radius: 3px;
+  border-radius: 0;
   position: relative;
   overflow: hidden;
-  box-shadow: inset 0 2px 0 rgba(0,0,0,0.5), 0 1px 0 var(--frame-mid);
+  box-shadow: inset 0 2px 0 rgba(0,0,0,0.5), 0 0 0 1px var(--frame-mid);
 }
 .hp-bar-fill {
   height: 100%;
@@ -172,18 +174,17 @@ html, body {
   align-items: center;
   justify-content: center;
   color: #ffffff;
-  font-size: calc(15px * var(--scale));
-  font-weight: 700;
-  text-shadow: 2px 2px 0 #132126, -1px -1px 0 #132126, 1px -1px 0 #132126, -1px 1px 0 #132126;
+  font-size: calc(14px * var(--scale));
+  text-shadow: 1px 1px 0 #132126, -1px -1px 0 #132126, 1px -1px 0 #132126, -1px 1px 0 #132126;
 }
 
 .gear-btn {
-  width: 40px;
-  height: 40px;
+  width: 38px;
+  height: 38px;
   flex-shrink: 0;
   background: #3d626b;
   border: 3px solid var(--frame-outer);
-  border-radius: 3px;
+  border-radius: 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -193,28 +194,28 @@ html, body {
 }
 .gear-btn:active { transform: translateY(2px); }
 
-/* ===== UPPER GBA OVERWORLD VIEWPORT ===== */
+/* ===== TRUE 1:1 GBA VIEWPORT (EXACT 16:9 SQUARE PIXELS — NO VERTICAL STRETCH!) ===== */
 #scene-wrap {
   flex-shrink: 0;
   position: relative;
-  height: 29%;
-  min-height: 162px;
-  max-height: 245px;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 31dvh;
   background: #67b85a;
   border-bottom: 4px solid var(--frame-outer);
   overflow: hidden;
-  transition: height 0.2s ease, min-height 0.2s ease;
+  transition: max-height 0.18s ease;
 }
 #scene-wrap.compact {
-  height: 19%;
-  min-height: 118px;
-  max-height: 158px;
+  max-height: 136px;
 }
 
 #game-canvas {
   width: 100%;
   height: 100%;
   display: block;
+  object-fit: cover;
+  object-position: center 62%;
   image-rendering: pixelated;
   image-rendering: crisp-edges;
 }
@@ -223,54 +224,77 @@ html, body {
   position: absolute;
   top: 6px;
   left: 8px;
-  background: rgba(29, 51, 57, 0.92);
+  background: rgba(24, 44, 50, 0.94);
   color: #f4f7f5;
   border: 2px solid var(--frame-outer);
   box-shadow: inset 0 0 0 1px var(--frame-ring);
-  border-radius: 3px;
+  border-radius: 0;
   padding: 2px 8px;
   font-size: calc(13px * var(--scale));
   font-weight: 700;
   pointer-events: none;
 }
 
+/* Mother 3 Speech Bubble with crisp downward pixel pointer tail */
 .speech-bubble {
   position: absolute;
   top: 6px;
   right: 8px;
   max-width: 56%;
   background: #f6f2e2;
-  color: #1a2428;
+  color: #182226;
   border: 2px solid #132126;
-  border-radius: 3px;
+  border-radius: 0;
   padding: 3px 9px;
   font-size: calc(13px * var(--scale));
   font-weight: 700;
   box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.35);
   pointer-events: none;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  overflow: visible;
+}
+.speech-bubble::after {
+  content: '';
+  position: absolute;
+  bottom: -7px;
+  right: 22px;
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 7px solid #132126;
+}
+.speech-bubble::before {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  right: 24px;
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid #f6f2e2;
+  z-index: 1;
 }
 
 .enemy-bar-overlay {
   position: absolute;
-  left: 10px;
-  right: 10px;
-  bottom: 6px;
-  background: rgba(29, 51, 57, 0.94);
+  left: 8px;
+  right: 8px;
+  bottom: 5px;
+  background: rgba(24, 44, 50, 0.94);
   color: #ffffff;
-  border: 3px solid var(--frame-outer);
+  border: 2px solid var(--frame-outer);
   box-shadow: inset 0 0 0 2px var(--frame-ring);
-  border-radius: 3px;
-  padding: 5px 10px 6px;
+  border-radius: 0;
+  padding: 4px 9px 5px;
 }
 .enemy-bar-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-size: calc(14px * var(--scale));
-  font-weight: 800;
+  font-size: calc(13px * var(--scale));
+  font-weight: 700;
   margin-bottom: 3px;
   text-shadow: 1px 1px 0 #000;
 }
@@ -278,34 +302,35 @@ html, body {
   background: var(--blue);
   color: #fff;
   border: 2px solid var(--frame-outer);
-  border-radius: 2px;
-  padding: 0 6px;
+  border-radius: 0;
+  padding: 0 5px;
+  font-family: var(--font-main);
   font-size: calc(12px * var(--scale));
   font-weight: 700;
 }
 .thin-track {
-  height: 11px;
+  height: 9px;
   background: #132126;
   border: 2px solid #8ba3a8;
-  border-radius: 2px;
+  border-radius: 0;
   overflow: hidden;
 }
 .enemy-fill {
   height: 100%;
-  background: repeating-linear-gradient(180deg, #f26868 0px, #f26868 4px, #d13838 4px, #d13838 100%);
+  background: repeating-linear-gradient(180deg, #f26868 0px, #f26868 3px, #d13838 3px, #d13838 100%);
   transition: width 0.25s steps(10, end);
 }
 
 .float-fx {
   position: absolute;
-  top: 38%;
+  top: 36%;
   left: 50%;
   transform: translate(-50%, -50%);
   font-family: var(--font-pixel);
-  font-size: 24px;
-  font-weight: 700;
+  font-size: 20px;
+  font-weight: 400;
   color: #ffe36e;
-  text-shadow: 0 3px 0 #000, 2px 0 0 #000, -2px 0 0 #000, 0 -2px 0 #000;
+  text-shadow: 0 2px 0 #000, 2px 0 0 #000, -2px 0 0 #000, 0 -2px 0 #000;
   z-index: 12;
   pointer-events: none;
   animation: floatUp 0.95s forwards ease-out;
@@ -313,8 +338,8 @@ html, body {
 .float-fx.bad { color: #ff6b6b; }
 .float-fx.heal { color: #6ef28a; }
 @keyframes floatUp {
-  0% { opacity: 1; transform: translate(-50%, 0) scale(1.15); }
-  100% { opacity: 0; transform: translate(-50%, -44px) scale(0.95); }
+  0% { opacity: 1; transform: translate(-50%, 0) scale(1.1); }
+  100% { opacity: 0; transform: translate(-50%, -40px) scale(0.95); }
 }
 
 /* ===== LOWER MOTHER 3 DIALOG & ACTION ZONE ===== */
@@ -329,14 +354,17 @@ html, body {
   -webkit-overflow-scrolling: touch;
 }
 
-/* Signature Mother 3 Double-Border Dialog Window */
+/* Authentic Mother 3 Scalloped Pixel Window */
 .reading-card {
   background: var(--bg-card);
   color: var(--text);
-  border: 3px solid var(--frame-outer);
-  border-radius: 4px;
-  padding: 13px 15px;
-  box-shadow: inset 0 0 0 2px var(--frame-ring), inset 0 0 0 4px var(--frame-mid), 0 4px 0 var(--shadow);
+  border: 10px solid transparent;
+  border-image-source: var(--scallop-img);
+  border-image-slice: 8 fill;
+  border-image-width: 10px;
+  border-image-repeat: round;
+  padding: 8px 10px;
+  filter: drop-shadow(0 4px 0 var(--shadow));
   position: relative;
 }
 
@@ -352,7 +380,7 @@ html, body {
 .cat-tag {
   display: inline-block;
   padding: 2px 9px;
-  border-radius: 2px;
+  border-radius: 0;
   font-size: calc(13px * var(--scale));
   font-weight: 800;
   color: #fff;
@@ -369,7 +397,7 @@ html, body {
   color: #fff;
   border: 2px solid var(--frame-outer);
   box-shadow: inset 0 0 0 1px var(--frame-ring);
-  border-radius: 3px;
+  border-radius: 0;
   padding: 3px 9px;
   font-family: var(--font-main);
   font-size: calc(14px * var(--scale));
@@ -379,7 +407,7 @@ html, body {
 .eng-crit-toggle.on { background: var(--gold); color: #1c1506; }
 
 .q-text {
-  font-size: calc(21px * var(--scale));
+  font-size: calc(20px * var(--scale));
   font-weight: 700;
   line-height: 1.42;
   color: var(--text);
@@ -397,7 +425,7 @@ html, body {
   background: var(--choice-bg);
   color: var(--text);
   border: 3px solid var(--frame-outer);
-  border-radius: 4px;
+  border-radius: 0;
   padding: 0;
   display: flex;
   align-items: stretch;
@@ -423,8 +451,8 @@ html, body {
   align-items: center;
   justify-content: center;
   font-family: var(--font-pixel);
-  font-size: calc(20px * var(--scale));
-  font-weight: 700;
+  font-size: calc(19px * var(--scale));
+  font-weight: 400;
   box-shadow: inset 2px 2px 0 var(--gold-hi);
 }
 .choice-body {
@@ -434,11 +462,11 @@ html, body {
   align-items: center;
 }
 
-/* Golden ULT Bar (Matches GBA Mockup) */
+/* Golden Pixel ULT Bar */
 .ult-strip {
-  background: #1a2d33;
+  background: #182b30;
   border: 3px solid var(--frame-outer);
-  border-radius: 4px;
+  border-radius: 0;
   padding: 6px 10px;
   display: flex;
   align-items: center;
@@ -451,23 +479,23 @@ html, body {
 }
 .ult-label {
   font-family: var(--font-pixel);
-  font-size: calc(15px * var(--scale));
-  font-weight: 700;
+  font-weight: 400;
+  font-size: calc(14px * var(--scale));
   white-space: nowrap;
   color: #ffe173;
   text-shadow: 2px 2px 0 #132126;
 }
 .ult-track {
   flex: 1;
-  height: 16px;
+  height: 15px;
   background: #122024;
   border: 2px solid #8ba3a8;
-  border-radius: 2px;
+  border-radius: 0;
   overflow: hidden;
 }
 .ult-fill {
   height: 100%;
-  background: repeating-linear-gradient(90deg, #f5c842 0px, #f5c842 8px, #d99f18 8px, #d99f18 10px);
+  background: repeating-linear-gradient(90deg, #f5c842 0px, #f5c842 8px, #c98f10 8px, #c98f10 10px);
   transition: width 0.25s steps(12, end);
 }
 
@@ -481,8 +509,8 @@ html, body {
 .cmd-btn {
   min-height: 78px;
   border: 3px solid var(--frame-outer);
-  border-radius: 5px;
-  padding: 8px 8px;
+  border-radius: 0;
+  padding: 8px 6px;
   font-family: var(--font-main);
   cursor: pointer;
   display: flex;
@@ -490,28 +518,28 @@ html, body {
   align-items: center;
   justify-content: center;
   text-align: center;
-  gap: 2px;
+  gap: 3px;
 }
 .cmd-btn:active { transform: translateY(3px); }
-.cmd-btn:disabled { opacity: 0.42; cursor: not-allowed; }
+.cmd-btn:disabled { opacity: 0.45; cursor: not-allowed; }
 
 .cmd-head-row {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 7px;
+  gap: 6px;
 }
 .cmd-title {
   font-family: var(--font-pixel);
-  font-size: calc(15px * var(--scale));
-  font-weight: 700;
+  font-weight: 400;
+  font-size: calc(14px * var(--scale));
   line-height: 1.2;
   text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.78);
 }
 .cmd-sub {
   font-size: calc(13px * var(--scale));
   font-weight: 600;
-  opacity: 0.94;
+  opacity: 0.95;
 }
 
 .cmd-strike { background: var(--red); color: #fff; box-shadow: inset 3px 3px 0 var(--red-hi), inset -3px -3px 0 var(--red-lo), 0 4px 0 var(--shadow); }
@@ -524,7 +552,7 @@ html, body {
   width: 100%;
   min-height: 56px;
   border: 3px solid var(--frame-outer);
-  border-radius: 5px;
+  border-radius: 0;
   padding: 10px 14px;
   font-family: var(--font-main);
   font-size: calc(18px * var(--scale));
@@ -563,9 +591,9 @@ html, body {
   background: #3d626b;
   color: #ffffff;
   border: 3px solid var(--frame-outer);
-  border-radius: 4px;
-  font-size: calc(15px * var(--scale));
-  font-weight: 700;
+  border-radius: 0;
+  font-size: calc(14px * var(--scale));
+  font-weight: 400;
   text-shadow: 2px 2px 0 #132126;
   cursor: pointer;
   box-shadow: inset 0 0 0 2px var(--frame-ring), inset 0 0 0 4px #5e848f, 0 3px 0 var(--shadow);
@@ -573,14 +601,14 @@ html, body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  line-height: 1.05;
+  line-height: 1.1;
   position: relative;
 }
 .corner-th {
   font-family: var(--font-main);
   font-size: calc(12px * var(--scale));
   font-weight: 600;
-  opacity: 0.9;
+  opacity: 0.92;
 }
 .corner-btn:active { transform: translateY(2px); }
 
@@ -591,13 +619,13 @@ html, body {
   background: #d93830;
   color: #fff;
   border: 2px solid #ffffff;
-  border-radius: 3px;
-  min-width: 24px;
-  height: 24px;
+  border-radius: 0;
+  min-width: 22px;
+  height: 22px;
   padding: 0 5px;
   font-family: var(--font-pixel);
-  font-size: 12px;
-  font-weight: 700;
+  font-size: 11px;
+  font-weight: 400;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -636,7 +664,7 @@ html, body {
   background: var(--red);
   color: #fff;
   border: 3px solid var(--frame-outer);
-  border-radius: 4px;
+  border-radius: 0;
   padding: 6px 14px;
   font-family: var(--font-main);
   font-size: calc(16px * var(--scale));
@@ -657,7 +685,7 @@ html, body {
   background: #3d626b;
   color: #ffffff;
   border: 3px solid var(--frame-outer);
-  border-radius: 4px;
+  border-radius: 0;
   padding: 8px 4px;
   font-family: var(--font-main);
   font-size: calc(15px * var(--scale));
@@ -685,7 +713,7 @@ html, body {
   background: var(--bg-card);
   color: var(--text);
   border: 3px solid var(--frame-outer);
-  border-radius: 4px;
+  border-radius: 0;
   padding: 12px 14px;
   box-shadow: inset 0 0 0 2px var(--frame-ring), inset 0 0 0 4px var(--frame-mid), 0 4px 0 var(--shadow);
 }
@@ -710,7 +738,7 @@ html, body {
 .stat-box {
   background: var(--bg-card-alt);
   border: 2px solid var(--border-soft);
-  border-radius: 3px;
+  border-radius: 0;
   padding: 8px 10px;
 }
 .stat-box .k { font-size: calc(13px * var(--scale)); color: var(--text-sub); font-weight: 600; }
@@ -726,7 +754,7 @@ html, body {
   font-size: calc(13px * var(--scale));
   font-weight: 700;
   padding: 3px 8px;
-  border-radius: 3px;
+  border-radius: 0;
   border: 2px solid var(--border-soft);
   background: var(--bg-card-alt);
   color: var(--text-sub);
@@ -741,7 +769,7 @@ html, body {
 .somy-stick {
   background: linear-gradient(135deg, #5e2ba8 0%, #37166b 60%, #220b45 100%);
   border: 3px solid var(--frame-outer);
-  border-radius: 4px 14px 4px 4px;
+  border-radius: 0 12px 0 0;
   padding: 12px 14px;
   color: #fff;
   margin-bottom: 10px;
@@ -752,14 +780,14 @@ html, body {
   justify-content: space-between;
   align-items: center;
   font-family: var(--font-pixel);
-  font-weight: 700;
-  font-size: calc(14px * var(--scale));
+  font-weight: 400;
+  font-size: calc(13px * var(--scale));
 }
 .somy-led-line {
   margin-top: 8px;
   background: rgba(0, 0, 0, 0.4);
   border: 2px solid #9666e0;
-  border-radius: 3px;
+  border-radius: 0;
   padding: 6px 10px;
   display: flex;
   align-items: center;
@@ -769,7 +797,7 @@ html, body {
 .led {
   width: 12px;
   height: 12px;
-  border-radius: 2px;
+  border-radius: 0;
   background: #ff941a;
   box-shadow: 0 0 8px #ff941a;
   flex-shrink: 0;
@@ -794,7 +822,7 @@ html, body {
   background: var(--bg-card-alt);
   color: var(--text);
   border: 3px solid var(--frame-outer);
-  border-radius: 3px;
+  border-radius: 0;
   padding: 10px 12px;
   font-family: var(--font-main);
   font-size: calc(16px * var(--scale));
@@ -812,7 +840,7 @@ html, body {
   background: var(--bg-card-alt);
   color: var(--text);
   border: 3px solid var(--frame-outer);
-  border-radius: 3px;
+  border-radius: 0;
   padding: 10px 6px;
   font-family: var(--font-main);
   font-size: calc(15px * var(--scale));
@@ -828,13 +856,13 @@ html, body {
 /* Toast */
 #toast {
   position: absolute;
-  top: 68px;
+  top: 66px;
   left: 50%;
   transform: translateX(-50%);
   background: #132126;
   color: #ffe173;
   border: 3px solid #eef2ee;
-  border-radius: 4px;
+  border-radius: 0;
   padding: 8px 16px;
   font-size: calc(16px * var(--scale));
   font-weight: 700;

@@ -1,4 +1,4 @@
-export const ASSET_VERSION = '3.1';
+export const ASSET_VERSION = '3.2';
 
 const SPRITE_FILES = {
   hero:         './assets/images/sprites/hero.png',
@@ -28,8 +28,8 @@ const SPRITE_FILES = {
 };
 
 const TILE_CANDIDATES = {
-  bg_day:   ['./assets/images/tiles/bg_day.jpg', './assets/images/tiles/bg_day.png'],
-  bg_night: ['./assets/images/tiles/bg_night.jpg', './assets/images/tiles/bg_night.png']
+  bg_day:   ['./assets/images/tiles/bg_day.png', './assets/images/tiles/bg_day.jpg'],
+  bg_night: ['./assets/images/tiles/bg_night.png', './assets/images/tiles/bg_night.jpg']
 };
 
 const BGM_CANDIDATES = {

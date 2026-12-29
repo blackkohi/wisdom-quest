@@ -15,8 +15,8 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./css/style.css?v=3.1">
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600;700;800&family=Silkscreen:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css?v=3.2">
 </head>
 <body>
 <div id="app">
@@ -30,24 +30,24 @@
       </div>
       <button class="gear-btn" onclick="openOverlay('settings')" aria-label="ตั้งค่า">
         <svg class="px-icon" viewBox="0 0 16 16" shape-rendering="crispEdges">
-          <rect x="6" y="1" width="4" height="2" fill="#e6f0f2"/>
-          <rect x="6" y="13" width="4" height="2" fill="#e6f0f2"/>
-          <rect x="1" y="6" width="2" height="4" fill="#e6f0f2"/>
-          <rect x="13" y="6" width="2" height="4" fill="#e6f0f2"/>
+          <rect x="6" y="1" width="4" height="2" fill="#eef4f5"/>
+          <rect x="6" y="13" width="4" height="2" fill="#eef4f5"/>
+          <rect x="1" y="6" width="2" height="4" fill="#eef4f5"/>
+          <rect x="13" y="6" width="2" height="4" fill="#eef4f5"/>
           <rect x="3" y="3" width="2" height="2" fill="#b4ccd1"/>
           <rect x="11" y="3" width="2" height="2" fill="#b4ccd1"/>
           <rect x="3" y="11" width="2" height="2" fill="#b4ccd1"/>
           <rect x="11" y="11" width="2" height="2" fill="#b4ccd1"/>
-          <rect x="4" y="4" width="8" height="8" fill="#d7e6e8"/>
-          <rect x="6" y="6" width="4" height="4" fill="#233b42"/>
+          <rect x="4" y="4" width="8" height="8" fill="#dcebed"/>
+          <rect x="6" y="6" width="4" height="4" fill="#1b3036"/>
         </svg>
       </button>
     </div>
   </header>
 
-  <!-- GBA MOTHER 3 PIXEL OVERWORLD VIEWPORT -->
+  <!-- TRUE 1:1 GBA MOTHER 3 VIEWPORT (240x135 EXACT 16:9 SQUARE PIXELS) -->
   <section id="scene-wrap">
-    <canvas id="game-canvas" width="360" height="190"></canvas>
+    <canvas id="game-canvas" width="240" height="135"></canvas>
     <div class="scene-dist-pill" id="scene-dist">ด่าน 1 • 0m / 300m</div>
     <div class="speech-bubble" id="scene-speech" style="display:none"></div>
     <div class="enemy-bar-overlay" id="enemy-bar" style="display:none">
@@ -90,6 +90,6 @@
   <input type="file" id="pack-file-input" accept=".json,application/json" style="display:none">
 </div>
 
-<script type="module" src="./js/main.js?v=3.1"></script>
+<script type="module" src="./js/main.js?v=3.2"></script>
 </body>
 </html>

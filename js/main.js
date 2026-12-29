@@ -34,7 +34,7 @@ function gameLoop() {
 
   if (battle.phase === 'walking' && !uiState.activeOverlay) {
     const len = gameData.stageConfig.stageLength || 300;
-    const spd = state.settings.fastWalk ? 2.4 : 1.15;
+    const spd = state.settings.fastWalk ? 1.6 : 0.75;
     fxState.scrollPx += spd;
     const distStep = state.settings.fastWalk ? 0.55 : 0.25;
     state.dist = Math.min(len, state.dist + distStep);

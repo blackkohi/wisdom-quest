@@ -11,7 +11,7 @@ export const fxState = {
 };
 
 export function triggerHeroAttackFx() {
-  fxState.heroLunge = 36;
+  fxState.heroLunge = 22;
   fxState.enemyShake = 14;
   fxState.enemyFlash = 10;
   fxState.slashTimer = 10;
@@ -19,20 +19,19 @@ export function triggerHeroAttackFx() {
 
 export function drawWorld(canvas) {
   const ctx = canvas.getContext('2d');
-  const W = canvas.width;
-  const H = canvas.height;
+  const W = canvas.width;   // 240 (true GBA width)
+  const H = canvas.height;  // 135 (true 16:9 GBA height)
   ctx.imageSmoothingEnabled = false;
 
   const dark = !!state.settings.darkMode;
   const bgImg = dark ? (Assets.tiles.bg_night || Assets.tiles.bg_day) : Assets.tiles.bg_day;
 
-  // 1. Background: Seamless GBA Mother 3 Town Road
+  // 1. Background: Exact 1:1 native GBA pixel scrolling (ZERO floating-point rescaling!)
   if (bgImg) {
-    const scale = H / bgImg.height;
-    const drawW = Math.ceil(bgImg.width * scale);
-    const offset = Math.floor(fxState.scrollPx % drawW);
-    for (let x = -offset; x < W; x += drawW) {
-      ctx.drawImage(bgImg, x, 0, drawW, H);
+    const tileW = bgImg.width;
+    const offset = Math.floor(fxState.scrollPx) % tileW;
+    for (let x = -offset; x < W; x += tileW) {
+      ctx.drawImage(bgImg, x, 0);
     }
     if (dark && !Assets.tiles.bg_night) {
       ctx.fillStyle = 'rgba(12, 24, 34, 0.45)';
@@ -42,8 +41,8 @@ export function drawWorld(canvas) {
     drawGbaFallbackRoad(ctx, W, H, dark);
   }
 
-  // Exact road foot-line aligned to bg_day.jpg & bg_night.jpg (66.5% height = middle of dirt path)
-  const footY = Math.round(H * 0.665);
+  // Exact foot-line aligned to the dirt road in 135px GBA tiles (road spans y=75..95)
+  const footY = 91;
   const walking = battle.phase === 'walking';
   const atCamp = battle.phase === 'camp' || battle.phase === 'camp_q';
   const victory = battle.phase === 'stage_clear' || (battle.phase === 'fb' && battle.fb && battle.fb.defeated);
@@ -51,9 +50,11 @@ export function drawWorld(canvas) {
   const idleFrame = Math.floor(fxState.animTick / 26) % 2;
 
   // 2. Party Marching Single-File (Mother 3 signature: Cat -> Professor -> Kohi)
-  const bobCat  = walking ? Math.abs(Math.sin(fxState.animTick * 0.26 + 2.0)) * -3.5 : 0;
-  const bobProf = walking ? Math.abs(Math.sin(fxState.animTick * 0.26 + 1.0)) * -4.0 : 0;
-  const bobHero = walking ? Math.abs(Math.sin(fxState.animTick * 0.26)) * -4.5 : (victory ? Math.abs(Math.sin(fxState.animTick * 0.22)) * -5 : 0);
+  const bobCat  = walking ? Math.round(Math.abs(Math.sin(fxState.animTick * 0.26 + 2.0)) * -2) : 0;
+  const bobProf = walking ? Math.round(Math.abs(Math.sin(fxState.animTick * 0.26 + 1.0)) * -2) : 0;
+  const bobHero = walking
+    ? Math.round(Math.abs(Math.sin(fxState.animTick * 0.26)) * -3)
+    : (victory ? Math.round(Math.abs(Math.sin(fxState.animTick * 0.22)) * -3) : 0);
 
   // 2a. Cat (back of the line, sleeps curled up at Camp!)
   const catSpr = atCamp
@@ -62,7 +63,7 @@ export function drawWorld(canvas) {
         ? (stepFrame === 0 ? Assets.sprites.cat : (Assets.sprites.cat_walk || Assets.sprites.cat))
         : (Assets.sprites.cat || Assets.sprites.cat_idle));
   if (catSpr) {
-    drawGroundedSprite(ctx, catSpr, 46, footY + Math.round(bobCat), atCamp ? 24 : 28);
+    drawNativeSprite(ctx, catSpr, 30, footY + bobCat);
   }
 
   // 2b. Professor (middle of the line)
@@ -70,7 +71,7 @@ export function drawWorld(canvas) {
     ? (stepFrame === 0 ? Assets.sprites.prof : (Assets.sprites.prof_walk || Assets.sprites.prof))
     : (atCamp ? (Assets.sprites.prof_idle || Assets.sprites.prof) : Assets.sprites.prof);
   if (profSpr) {
-    drawGroundedSprite(ctx, profSpr, 88, footY + Math.round(bobProf), 48);
+    drawNativeSprite(ctx, profSpr, 59, footY + bobProf);
   }
 
   // 2c. Kohi (Hero leader, front of the line)
@@ -80,32 +81,30 @@ export function drawWorld(canvas) {
         ? (stepFrame === 0 ? Assets.sprites.hero : (Assets.sprites.hero_walk || Assets.sprites.hero))
         : (atCamp ? (Assets.sprites.hero_idle || Assets.sprites.hero) : Assets.sprites.hero));
   if (heroSpr) {
-    drawGroundedSprite(ctx, heroSpr, 134 + fxState.heroLunge, footY + Math.round(bobHero), 50);
+    drawNativeSprite(ctx, heroSpr, 89 + Math.round(fxState.heroLunge), footY + bobHero);
   } else {
-    drawFallbackHero(ctx, 134 + fxState.heroLunge, footY - 20);
+    drawFallbackHero(ctx, 89 + Math.round(fxState.heroLunge), footY - 14);
   }
 
-  // 3. Right Side: Campfire + Barista OR Animated Monster/Boss
+  // 3. Right Side: Campfire + Barista OR Animated Monster/Boss (1:1 native pixels!)
   if (atCamp) {
     const barSpr = idleFrame === 0
       ? (Assets.sprites.barista || Assets.sprites.barista_wave)
       : (Assets.sprites.barista_wave || Assets.sprites.barista);
     if (barSpr) {
-      drawGroundedSprite(ctx, barSpr, 240, footY, 50);
+      drawNativeSprite(ctx, barSpr, 162, footY);
     }
     if (Assets.sprites.camp) {
-      const fireScale = 40 + (Math.floor(fxState.animTick / 8) % 2) * 2;
-      drawGroundedSprite(ctx, Assets.sprites.camp, 286, footY + 2, fireScale);
+      const fireBob = (Math.floor(fxState.animTick / 8) % 2 === 0) ? 0 : -1;
+      drawNativeSprite(ctx, Assets.sprites.camp, 192, footY + 1 + fireBob);
     }
   } else if (battle.enemy) {
     const e = battle.enemy;
-    const isBoss = e.type !== 'mob';
-    const baseH = e.sprite === 'slime' ? 46 : (isBoss ? 58 : 48);
     const ebob = e.sprite === 'ghost'
-      ? Math.round(Math.sin(fxState.animTick * 0.14) * 5) - 4
-      : Math.round(Math.sin(fxState.animTick * 0.12) * 1.5);
-    const shakeX = fxState.enemyShake > 0 ? (fxState.enemyShake % 2 === 0 ? -5 : 5) : 0;
-    const ex = 264 + shakeX;
+      ? Math.round(Math.sin(fxState.animTick * 0.14) * 3) - 3
+      : Math.round(Math.sin(fxState.animTick * 0.12));
+    const shakeX = fxState.enemyShake > 0 ? (fxState.enemyShake % 2 === 0 ? -3 : 3) : 0;
+    const ex = 180 + shakeX;
     const ey = footY + ebob;
 
     const mainSpr = Assets.sprites[e.sprite];
@@ -117,63 +116,58 @@ export function drawWorld(canvas) {
       if (fxState.enemyFlash > 0 && fxState.enemyFlash % 2 === 0) {
         ctx.filter = 'brightness(2.6)';
       }
-      drawGroundedSprite(ctx, spr, ex, ey, baseH);
+      drawNativeSprite(ctx, spr, ex, ey);
       ctx.restore();
     } else {
-      drawFallbackMonster(ctx, ex, ey - 24);
+      drawFallbackMonster(ctx, ex, ey - 16);
     }
 
-    // Pixel hit impact flash / slash
+    // Crisp 1px GBA hit slash
     if (fxState.slashTimer > 0) {
-      ctx.save();
-      ctx.strokeStyle = '#fff59d';
-      ctx.lineWidth = 4;
-      ctx.beginPath();
-      ctx.moveTo(ex - 24, ey - baseH + 4);
-      ctx.lineTo(ex + 22, ey - 8);
-      ctx.stroke();
-      ctx.strokeStyle = '#ffffff';
-      ctx.lineWidth = 2;
-      ctx.beginPath();
-      ctx.moveTo(ex - 20, ey - baseH + 8);
-      ctx.lineTo(ex + 18, ey - 12);
-      ctx.stroke();
-      ctx.restore();
+      const sh = spr ? spr.height : 30;
+      ctx.fillStyle = '#fff59d';
+      for (let d = -12; d <= 12; d++) {
+        ctx.fillRect(ex + d, ey - Math.round(sh * 0.5) + d, 2, 2);
+      }
+      ctx.fillStyle = '#ffffff';
+      for (let d = -9; d <= 9; d++) {
+        ctx.fillRect(ex + d, ey - Math.round(sh * 0.5) + d, 1, 1);
+      }
     }
   }
 }
 
 /**
- * Draws a transparent sprite anchored cleanly by its bottom-center (feet) at (cx, footY),
- * scaled proportionally to targetHeight with a crisp soft ground shadow.
+ * Draws a pre-quantized 1:1 GBA sprite at exact integer pixel coordinates
+ * anchored by bottom-center (feet) with a crisp pixel-stepped ground shadow.
  */
-function drawGroundedSprite(ctx, img, cx, footY, targetHeight) {
-  const scale = targetHeight / img.height;
-  const drawW = Math.round(img.width * scale);
-  const drawH = Math.round(targetHeight);
+function drawNativeSprite(ctx, img, cx, footY) {
+  const sw = Math.max(8, Math.round(img.width * 0.65));
+  const sx = Math.round(cx - sw / 2);
+  // Crisp stepped GBA pixel oval shadow (no blurry anti-aliased ellipse!)
+  ctx.fillStyle = 'rgba(16, 28, 32, 0.32)';
+  ctx.fillRect(sx + 2, footY - 3, sw - 4, 1);
+  ctx.fillRect(sx,     footY - 2, sw,     2);
+  ctx.fillRect(sx + 2, footY,     sw - 4, 1);
 
-  // Soft pixel ground shadow right under feet
-  ctx.fillStyle = 'rgba(16, 28, 32, 0.30)';
-  ctx.beginPath();
-  ctx.ellipse(cx, footY - 1, Math.max(10, drawW * 0.36), 4, 0, 0, Math.PI * 2);
-  ctx.fill();
-
-  ctx.drawImage(img, Math.round(cx - drawW / 2), Math.round(footY - drawH), drawW, drawH);
+  const dx = Math.round(cx - img.width / 2);
+  const dy = Math.round(footY - img.height);
+  ctx.drawImage(img, dx, dy);
 }
 
 function drawGbaFallbackRoad(ctx, W, H, dark) {
   ctx.fillStyle = dark ? '#1f424a' : '#7ac964';
   ctx.fillRect(0, 0, W, H);
   ctx.fillStyle = dark ? '#555d69' : '#e6be82';
-  ctx.fillRect(0, Math.round(H * 0.54), W, Math.round(H * 0.22));
+  ctx.fillRect(0, 75, W, 22);
 }
 
 function drawFallbackHero(ctx, x, y) {
   ctx.fillStyle = '#2d93a8';
-  ctx.fillRect(x - 10, y - 10, 20, 28);
+  ctx.fillRect(x - 6, y - 6, 12, 18);
 }
 
 function drawFallbackMonster(ctx, x, y) {
   ctx.fillStyle = '#8b46cc';
-  ctx.fillRect(x - 14, y - 14, 28, 28);
+  ctx.fillRect(x - 8, y - 8, 16, 16);
 }

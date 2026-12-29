@@ -1,10 +1,8 @@
-# Wisdom Quest: GBA Edition (v3.1 Complete All-in-One)
+# Wisdom Quest: GBA True-Pixel Edition (v3.2 Complete All-in-One)
 
-Original GBA *Mother 3*-inspired pixel RPG quiz adventure for Statistics, Machine Learning, History, Philosophy, and Workplace Diplomacy.
+Original GBA *Mother 3*-inspired pixel RPG quiz adventure with **exact 1:1 native GBA pixels (`240×135`)**, zero mixels, 160 built-in questions, and 14 custom GBA audio files.
 
-## Included in This Complete Package
-- **Zero-Build Modular Web App:** `index.html`, `manifest.json`, `css/style.css`, `js/` (7 ES Modules with Web Audio API gapless looping & automatic fallback).
-- **24 Transparent GBA Pixel Sprites (`assets/images/sprites/`):** Marching 3-hero party (`hero`, `prof`, `cat`), Barista + Campfire, and 5 animated monsters/bosses (`imp`, `slime`, `ghost`, `golem`, `king`).
-- **Day & Night Seamless Town Roads (`assets/images/tiles/`):** `bg_day.jpg` and `bg_night.jpg` + GBA Kohi app icons (`assets/icons/`).
-- **160 Built-in Questions (`data/questions/`):** 48 History & Mind, 48 Stats & ML (Thai + ENG CRIT), 36 Parry Fallacy/Data Traps, and 28 Workplace Diplomacy.
-- **14 Custom GBA Audio Files (`assets/audio/`):** 4 seamless BGM loops (`road`, `battle`, `boss`, `campfire`) and 10 SFX (`click`, `step`, `hit`, `crit`, `parry`, `hurt`, `ult`, `heal`, `win`, `save`).
+## What's Upgraded in v3.2
+- **True 240×135 GBA Pixel Grid (1:1 Native Rendering):** All 24 sprites and both lossless PNG town road tiles (`bg_day.png`, `bg_night.png`) are quantized and snapped to a uniform 1:1 GBA pixel grid, drawn at exact integer coordinates with zero floating-point scaling or vertical stretching.
+- **Authentic *Mother 3* Pixel Chrome:** Scalloped SVG 9-slice pixel dialog frame, pixel speech bubble tail, crisp outlined pixel action icons, and Silkscreen Regular (`400`) font for razor-sharp digits (`HP`, `LV`, `ULT`).
+- **All-in-One Ready:** Includes 160 questions (`data/questions/`), 24 sprites, 2 lossless PNG road tiles, 14 GBA `.wav` audio files, and 2 GBA app icons.
