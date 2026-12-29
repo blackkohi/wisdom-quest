@@ -715,10 +715,18 @@ Object.assign(window, {
    BOOTSTRAP
    ============================================================================ */
 async function boot() {
-  applyVisualSettings();
-  await Promise.all([loadGameData(), Assets.init()]);
-  renderMain();
-  requestAnimationFrame(gameLoop);
+  try {
+    applyVisualSettings();
+    await Promise.all([loadGameData(), Assets.init()]);
+    renderMain();
+    requestAnimationFrame(gameLoop);
+  } catch (err) {
+    const mp = document.getElementById('main-panel');
+    if (mp) {
+      mp.innerHTML = `<div class="reading-card"><div class="q-text">⚠️ โหลดข้อมูลเกมไม่ครบ</div><p style="margin:8px 0 0;font-size:15px;opacity:.9;">${String(err && err.message ? err.message : err)}</p></div>`;
+    }
+    console.error('Wisdom Quest boot error:', err);
+  }
 }
 
 boot();
