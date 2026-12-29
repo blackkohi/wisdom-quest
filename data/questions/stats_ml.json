@@ -1,0 +1,418 @@
+[
+  {
+    "id": "sm_01",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "STATS ไทย",
+    "prompt": "ข้อมูลรายได้ลูกค้ามีเศรษฐีไม่กี่คนดึงกราฟเบ้ขวาจัด (Right-skewed) ควรใช้ค่ากลางใดแทนลูกค้าทั่วไป?",
+    "promptEn": "Customer income is heavily right-skewed by a few billionaires. Which metric best represents a typical customer?",
+    "choices": [
+      "Mean (ค่าเฉลี่ย) เพราะใช้ทุกข้อมูล",
+      "Median (มัธยฐาน) เพราะทนต่อ Outliers",
+      "Range (พิสัย) เพราะเห็นความกว้าง",
+      "Variance (ความแปรปรวน) เพราะแม่นสุด"
+    ],
+    "choicesEn": [
+      "Mean, because it uses every value",
+      "Median, because it is robust against outliers",
+      "Range, because it shows full spread",
+      "Variance, because it measures center"
+    ],
+    "answer": 1,
+    "explain": "เมื่อข้อมูลเบ้และมี Outliers สูงมาก Mean จะถูกดึงเพี้ยน ควรใช้ Median แทน",
+    "vocab": {
+      "word": "Robust against outliers",
+      "meaning": "ทนทานต่อค่าผิดปกติสุดโต่ง"
+    }
+  },
+  {
+    "id": "sm_02",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "งานจับทุจริต (Fraud) ที่มีเคสโกงแค่ 0.5% ทำไมไม่ควรวัดผลด้วย Accuracy อย่างเดียว?",
+    "promptEn": "In fraud detection where only 0.5% of transactions are fraud, why is Accuracy alone misleading?",
+    "choices": [
+      "Accuracy คำนวณช้าเกินไป",
+      "ทายว่า 'ไม่โกง' ทุกเคสก็ได้ Accuracy 99.5% ทั้งที่จับโจรไม่ได้เลย",
+      "Accuracy ใช้ได้เฉพาะ Regression",
+      "Accuracy จะติดลบเมื่อข้อมูลไม่สมดุล"
+    ],
+    "choicesEn": [
+      "Accuracy is too slow to compute",
+      "Predicting 'not fraud' for all gives 99.5% accuracy while catching zero fraud",
+      "Accuracy only works for regression",
+      "Accuracy turns negative on imbalanced data"
+    ],
+    "answer": 1,
+    "explain": "Imbalanced Data ทำให้ Accuracy หลอกตา ควรใช้ Precision, Recall, F1 หรือ PR-AUC แทน",
+    "vocab": {
+      "word": "Imbalanced Dataset",
+      "meaning": "ชุดข้อมูลที่สัดส่วนคลาสไม่สมดุลกันมาก"
+    }
+  },
+  {
+    "id": "sm_03",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "STATS ไทย",
+    "prompt": "ยอดขายไอศกรีมกับคนจมน้ำพุ่งสูงพร้อมกันทุกหน้าร้อน ข้อสรุปใดถูกต้องตามหลักสถิติ?",
+    "promptEn": "Ice cream sales and drowning incidents rise together every summer. What is the sound conclusion?",
+    "choices": [
+      "กินไอศกรีมทำให้คนจมน้ำ",
+      "เป็น Correlation ที่มีตัวแปรกวน (Confounder) คืออากาศร้อน",
+      "ต้องลบข้อมูลหน้าร้อนทิ้งทั้งหมด",
+      "สูตรคำนวณ p-value พัง"
+    ],
+    "choicesEn": [
+      "Eating ice cream causes drowning",
+      "It is correlation driven by a confounding variable (hot weather)",
+      "All summer records must be deleted",
+      "The p-value formula is broken"
+    ],
+    "answer": 1,
+    "explain": "Correlation does not imply causation! อากาศร้อนเป็น Confounder ที่ดันทั้งสองตัวแปรพร้อมกัน",
+    "vocab": {
+      "word": "Confounding Variable",
+      "meaning": "ตัวแปรกวนที่เป็นสาเหตุร่วมของทั้งสองฝั่ง"
+    }
+  },
+  {
+    "id": "sm_04",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "ถ้า fit StandardScaler กับข้อมูลทั้งก้อน 'ก่อน' แบ่ง Train/Test จะเกิดปัญหาอะไร?",
+    "promptEn": "What problem occurs if you fit a StandardScaler on the full dataset BEFORE train/test splitting?",
+    "choices": [
+      "Data Leakage ข้อมูลฝั่ง Test แอบรั่วเข้าสถิติตอนเทรน",
+      "Underfitting ข้อมูลหดเล็กเกินไป",
+      "โมเดลรัน predict ไม่ได้",
+      "ไม่มีปัญหา เป็นวิธีที่ถูกต้อง"
+    ],
+    "choicesEn": [
+      "Data Leakage — test statistics leak into training",
+      "Underfitting — values shrink too much",
+      "The model crashes during prediction",
+      "No issue; it is best practice"
+    ],
+    "answer": 0,
+    "explain": "ต้องแบ่ง Train/Test ก่อนเสมอ แล้ว fit Scaler เฉพาะ Train set เพื่อป้องกัน Data Leakage",
+    "vocab": {
+      "word": "Data Leakage",
+      "meaning": "ข้อมูลฝั่ง Test หรืออนาคตรั่วไหลเข้าตอนเทรน"
+    }
+  },
+  {
+    "id": "sm_05",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "STATS ไทย",
+    "prompt": "A/B Testing ได้ค่า p-value = 0.03 (ตั้ง alpha = 0.05) หมายความว่าอย่างไร?",
+    "promptEn": "In an A/B test with alpha = 0.05, what does p-value = 0.03 actually mean?",
+    "choices": [
+      "มีโอกาส 97% ที่แคมเปญใหม่จะกำไรแน่นอน",
+      "หาก H0 (ไม่มีความต่าง) เป็นจริง มีโอกาสแค่ 3% ที่จะเห็นผลต่างระดับนี้โดยบังเอิญ",
+      "ข้อมูลเก็บผิดพลาด 3%",
+      "กลุ่มตัวอย่างเล็กเกินไป 3 เท่า"
+    ],
+    "choicesEn": [
+      "97% chance the new campaign guarantees profit",
+      "Assuming H0 (no true effect), only a 3% chance of seeing this extreme result by luck",
+      "3% of rows contain errors",
+      "Sample size is 3x too small"
+    ],
+    "answer": 1,
+    "explain": "p-value คือความน่าจะเป็นที่จะเห็นข้อมูลสุดโต่งเท่านี้หรือมากกว่า ภายใต้สมมติฐานว่า H0 เป็นจริง",
+    "vocab": {
+      "word": "Null Hypothesis (H0)",
+      "meaning": "สมมติฐานหลักที่ตั้งไว้ว่าไม่มีความต่าง"
+    }
+  },
+  {
+    "id": "sm_06",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "ในโมเดลทำนาย Churn ทำไมนิยมใช้ SHAP Values ประกอบการนำเสนอผู้บริหาร?",
+    "promptEn": "Why do data teams pair XGBoost/LightGBM churn models with SHAP values for executives?",
+    "choices": [
+      "ช่วยอธิบายว่า Feature ไหนดันความเสี่ยงขึ้นหรือลงรายบุคคล (Explainability)",
+      "ทำให้เทรนเร็วขึ้น 10 เท่าโดยไม่ใช้ GPU",
+      "ใช้แทนการทำ Train/Test Split",
+      "ใช้เข้ารหัสข้อมูลส่วนบุคคล"
+    ],
+    "choicesEn": [
+      "Explains how each feature pushes individual risk up or down",
+      "Speeds up training 10x without GPUs",
+      "Replaces train/test splitting",
+      "Encrypts customer PII data"
+    ],
+    "answer": 0,
+    "explain": "SHAP ช่วยแกะกล่องดำของ Tree Models ให้เห็นน้ำหนักเหตุผลของแต่ละปัจจัยอย่างชัดเจน",
+    "vocab": {
+      "word": "Model Explainability",
+      "meaning": "ความสามารถในการอธิบายเหตุผลของคำทำนาย"
+    }
+  },
+  {
+    "id": "sm_07",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "นำโมเดลขึ้น Production ผ่านไป 6 เดือน เศรษฐกิจเปลี่ยนจนการกระจายตัว Input เปลี่ยนไป เรียกว่าอะไร?",
+    "promptEn": "Six months into production, economic shifts alter the distribution of customer input features. What is this called?",
+    "choices": [
+      "Data Drift (Covariate Shift)",
+      "Hyperparameter Tuning",
+      "Feature Scaling",
+      "Cross-Validation"
+    ],
+    "choicesEn": [
+      "Data Drift (Covariate Shift)",
+      "Hyperparameter Tuning",
+      "Feature Scaling",
+      "Cross-Validation"
+    ],
+    "answer": 0,
+    "explain": "Data Drift คือการที่ข้อมูลจริงใน Production เปลี่ยนรูปแบบไปจากตอนเทรน ต้องคอย Monitor และ Retrain",
+    "vocab": {
+      "word": "Data Drift",
+      "meaning": "การกระจายตัวของข้อมูลอินพุตเปลี่ยนไปตามเวลา"
+    }
+  },
+  {
+    "id": "sm_08",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "ถ้าเป้าหมายคือ 'จับลูกค้าที่จะย้ายค่ายให้ครบที่สุด' ยอมทักผิดบ้างเล็กน้อย ควรเน้น Metric ใด?",
+    "promptEn": "If your goal is catching as many true churners as possible even with some false alarms, which metric matters most?",
+    "choices": [
+      "Recall (Sensitivity)",
+      "Specificity",
+      "Mean Squared Error",
+      "R-Squared"
+    ],
+    "choicesEn": [
+      "Recall (Sensitivity)",
+      "Specificity",
+      "Mean Squared Error",
+      "R-Squared"
+    ],
+    "answer": 0,
+    "explain": "Recall วัดว่าจากเคสย้ายค่ายจริงทั้งหมด โมเดลจับได้กี่ % เหมาะกับเคสที่ปล่อยหลุดแล้วเสียหายหนัก",
+    "vocab": {
+      "word": "Recall vs Precision",
+      "meaning": "จับให้ครบ (Recall) vs ทักให้แม่น (Precision)"
+    }
+  },
+  {
+    "id": "sm_09",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "CAUSAL ML ไทย",
+    "prompt": "ใน Uplift Modeling สำหรับแจกโปรโมชัน กลุ่มลูกค้าใดที่ 'ควรส่งโปรให้มากที่สุด' เพื่อคุ้มงบ?",
+    "promptEn": "In Uplift Modeling for marketing promos, which customer segment should you prioritize targeting?",
+    "choices": [
+      "Sure Things (ซื้ออยู่แล้วไม่แจกก็ซื้อ)",
+      "Persuadables (ซื้อก็ต่อเมื่อได้รับโปร)",
+      "Lost Causes (แจกก็ไม่ซื้อ)",
+      "Sleeping Dogs (ยิ่งแจกยิ่งรำคาญจนเลิกใช้)"
+    ],
+    "choicesEn": [
+      "Sure Things (buy anyway)",
+      "Persuadables (buy ONLY if given promo)",
+      "Lost Causes (never buy)",
+      "Sleeping Dogs (annoyed and churn)"
+    ],
+    "answer": 1,
+    "explain": "Uplift Modeling มุ่งหากลุ่ม Persuadables เพื่อไม่ให้เสียเงินฟรีกับ Sure Things หรือไปกวน Sleeping Dogs",
+    "vocab": {
+      "word": "Persuadables",
+      "meaning": "กลุ่มที่เปลี่ยนใจเพราะได้รับแคมเปญจริงๆ"
+    }
+  },
+  {
+    "id": "sm_10",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "กับข้อมูล Time-Series (เช่น ยอดเทรดรายวัน) ทำไมไม่ควรใช้ Random K-Fold Cross-Validation?",
+    "promptEn": "Why should you avoid standard Random K-Fold CV on financial time-series data?",
+    "choices": [
+      "เพราะคำนวณช้าเกินไป",
+      "เพราะจะเผลอเอาข้อมูลอนาคตมาเทรนเพื่อทายอดีต (Temporal Leakage)",
+      "เพราะ Time-Series ไม่มี Target",
+      "เพราะ K-Fold ใช้ได้เฉพาะข้อมูลข้อความ"
+    ],
+    "choicesEn": [
+      "It computes too slowly",
+      "It leaks future data to predict the past (Temporal Leakage)",
+      "Time-series has no target variable",
+      "K-Fold only works on text data"
+    ],
+    "answer": 1,
+    "explain": "ข้อมูลอนุกรมเวลาต้องแบ่งตามลำดับเวลา (TimeSeriesSplit / Rolling Window) ห้ามสุ่มสลับอนาคตกับอดีต",
+    "vocab": {
+      "word": "Temporal Leakage",
+      "meaning": "ข้อมูลจากอนาคตรั่วมาช่วยทายอดีต"
+    }
+  },
+  {
+    "id": "sm_11",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "XGBOOST ไทย",
+    "prompt": "ใน XGBoost / LightGBM ถ้าโมเดลเริ่ม Overfit การปรับพารามิเตอร์ข้อใดช่วยคุมได้ดีที่สุด?",
+    "promptEn": "In XGBoost/LightGBM, which hyperparameter adjustment best reduces overfitting?",
+    "choices": [
+      "เพิ่ม max_depth ให้ลึกขึ้นมากและลบ Regularization",
+      "ลด max_depth, เพิ่ม min_child_weight และใช้ Regularization (lambda/alpha)",
+      "ตั้ง learning_rate = 10.0",
+      "ตัด Validation Set ทิ้ง"
+    ],
+    "choicesEn": [
+      "Increase max_depth dramatically and remove regularization",
+      "Lower max_depth, raise min_child_weight, and add L1/L2 regularization",
+      "Set learning_rate = 10.0",
+      "Delete the validation set"
+    ],
+    "answer": 1,
+    "explain": "การจำกัดความลึกต้นไม้ (max_depth), เพิ่มขั้นต่ำจำนวนข้อมูลต่อใบ และใส่ L1/L2 ช่วยลดการจำ Noise",
+    "vocab": {
+      "word": "Regularization",
+      "meaning": "การใส่บทลงโทษความซับซ้อนเพื่อลด Overfitting"
+    }
+  },
+  {
+    "id": "sm_12",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "CAUSAL ไทย",
+    "prompt": "ทำไมการวัดผลแคมเปญจากข้อมูลในอดีตแบบ Observational Data จึงมักใช้ Propensity Score Matching (PSM)?",
+    "promptEn": "Why is Propensity Score Matching (PSM) often used on observational campaign data?",
+    "choices": [
+      "เพื่อทำให้ไฟล์ CSV เล็กลง",
+      "เพื่อจับคู่กลุ่มที่ได้โปรกับไม่ได้โปรที่มีคุณสมบัติพื้นฐานใกล้เคียงกัน ลด Selection Bias",
+      "เพื่อเพิ่มจำนวนลูกค้าในฐานข้อมูล",
+      "เพื่อแทนที่ SQL JOIN"
+    ],
+    "choicesEn": [
+      "To shrink CSV file size",
+      "To match treated and control users with similar baseline traits, reducing selection bias",
+      "To invent new customers",
+      "To replace SQL joins"
+    ],
+    "answer": 1,
+    "explain": "PSM ช่วยสร้างกลุ่มเปรียบเทียบที่ยุติธรรม (Apple-to-Apple) ลดอคติจากการเลือกกลุ่มเป้าหมายไม่สุ่ม",
+    "vocab": {
+      "word": "Selection Bias",
+      "meaning": "อคติจากการที่กลุ่มทดลองกับกลุ่มควบคุมต่างกันตั้งแต่ต้น"
+    }
+  },
+  {
+    "id": "sm_13",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "STATS ไทย",
+    "prompt": "เมื่อรวมข้อมูลทุกสาขาเข้าด้วยกัน แนวโน้มกลับทิศตรงข้ามกับตอนแยกดูทีละสาขา ปรากฏการณ์นี้เรียกว่าอะไร?",
+    "promptEn": "A trend appears in several separate groups but reverses when the groups are combined. What is this called?",
+    "choices": [
+      "Simpson's Paradox",
+      "Central Limit Theorem",
+      "Law of Large Numbers",
+      "Markov Property"
+    ],
+    "choicesEn": [
+      "Simpson's Paradox",
+      "Central Limit Theorem",
+      "Law of Large Numbers",
+      "Markov Property"
+    ],
+    "answer": 0,
+    "explain": "Simpson's Paradox เตือนว่าอย่าเพิ่งเชื่อค่าเฉลี่ยรวมโดยไม่ลองแยกดูตามตัวแปรกลุ่ม (Segment) ก่อน",
+    "vocab": {
+      "word": "Simpson's Paradox",
+      "meaning": "ปรากฏการณ์ที่แนวโน้มรวมกลับทิศเมื่อแยกดูรายกลุ่ม"
+    }
+  },
+  {
+    "id": "sm_14",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "ระหว่าง ROC-AUC กับ PR-AUC ตัวไหนไวต่อการจับปัญหาในข้อมูล Rare Event (บวกน้อยกว่า 1%) ได้ชัดกว่า?",
+    "promptEn": "Between ROC-AUC and PR-AUC, which is more informative when positive events are very rare (<1%)?",
+    "choices": [
+      "PR-AUC (Precision-Recall AUC) เพราะไม่โดน True Negative จำนวนมหาศาลกลบ",
+      "ROC-AUC เสมอทุกกรณี",
+      "ทั้งสองตัวให้ค่าเท่ากันเสมอ",
+      "ใช้ไม่ได้ทั้งคู่ ต้องใช้ MAE"
+    ],
+    "choicesEn": [
+      "PR-AUC, because it is not masked by massive True Negatives",
+      "ROC-AUC in every case",
+      "Both always output the exact same number",
+      "Neither works; use MAE instead"
+    ],
+    "answer": 0,
+    "explain": "ใน Rare Event จำนวน True Negative เยอะมากจน ROC-AUC ดูสูงเกินจริง PR-AUC จึงสะท้อนคุณภาพจริงได้คมกว่า",
+    "vocab": {
+      "word": "True Negatives",
+      "meaning": "เคสปกติที่โมเดลทายถูกว่าปกติ"
+    }
+  },
+  {
+    "id": "sm_15",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "STATS ไทย",
+    "prompt": "ในงานตรวจคัดกรองโรคหรือจับทุจริต 'False Negative (Type II Error)' หมายถึงเหตุการณ์ใด?",
+    "promptEn": "In medical screening or fraud detection, what is a 'False Negative (Type II Error)'?",
+    "choices": [
+      "คนปกติแต่ระบบแจ้งเตือนผิดว่าโกง",
+      "คนโกงหรือป่วยจริง แต่ระบบปล่อยหลุดทายว่าปกติ",
+      "ระบบทำงานช้าเกิน SLA",
+      "ข้อมูลสูญหายจากฐานข้อมูล"
+    ],
+    "choicesEn": [
+      "A normal case falsely flagged as fraud",
+      "An actual fraud/disease case missed and predicted as normal",
+      "System runs slower than SLA",
+      "Missing database rows"
+    ],
+    "answer": 1,
+    "explain": "False Negative คือเคสจริงที่โมเดล 'ปล่อยหลุด' มองไม่เห็น (เช่น โจรโกงจริงแต่ระบบบอกผ่าน)",
+    "vocab": {
+      "word": "False Negative (Type II Error)",
+      "meaning": "การปล่อยหลุดของเคสจริงโดยทายว่าเป็นปกติ"
+    }
+  },
+  {
+    "id": "sm_16",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "อาการที่โมเดลทำคะแนนแย่ทั้งบน Training Set และ Validation Set (จำแพตเทิร์นไม่ได้เลย) เรียกว่าอะไร?",
+    "promptEn": "When a model performs poorly on BOTH Training and Validation sets, what is the diagnosis?",
+    "choices": [
+      "Underfitting (High Bias)",
+      "Overfitting (High Variance)",
+      "Concept Drift",
+      "Multicollinearity"
+    ],
+    "choicesEn": [
+      "Underfitting (High Bias)",
+      "Overfitting (High Variance)",
+      "Concept Drift",
+      "Multicollinearity"
+    ],
+    "answer": 0,
+    "explain": "Underfitting คือโมเดลง่ายเกินไปหรือ Feature ยังไม่ดีพอจนจับรูปแบบข้อมูลไม่ได้แม้แต่ตอนเทรน",
+    "vocab": {
+      "word": "Bias-Variance Tradeoff",
+      "meaning": "สมดุลระหว่างโมเดลง่ายไป (Bias) กับจำเกินไป (Variance)"
+    }
+  }
+]

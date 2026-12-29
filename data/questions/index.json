@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "packs": [
+    "history_mind.json",
+    "history_mind_vol2.json",
+    "stats_ml.json",
+    "stats_ml_vol2.json",
+    "parry.json",
+    "parry_vol2.json",
+    "diplomacy.json",
+    "diplomacy_vol2.json"
+  ]
+}

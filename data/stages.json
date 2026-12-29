@@ -1,0 +1,82 @@
+{
+  "version": 2,
+  "stageLength": 300,
+  "hpScalePerStage": 0.2,
+  "atkScalePerStage": 0.15,
+  "goldScalePerStage": 0.2,
+  "encounters": [
+    {
+      "dist": 50,
+      "type": "mob",
+      "name": "P-Hacking Imp",
+      "sprite": "imp",
+      "cat": "history_mind",
+      "hp": 42,
+      "atk": 12,
+      "armor": 0,
+      "gold": 25,
+      "sp": 0,
+      "taunt": "ทอยเต๋าหา p<0.05!"
+    },
+    {
+      "dist": 100,
+      "type": "mob",
+      "name": "Bias Slime",
+      "sprite": "slime",
+      "cat": "stats_ml",
+      "hp": 48,
+      "atk": 14,
+      "armor": 0,
+      "gold": 28,
+      "sp": 0,
+      "taunt": "กราฟนี้ไม่เบี้ยวหรอก!"
+    },
+    {
+      "dist": 150,
+      "type": "boss",
+      "name": "Sunk Cost Ghost",
+      "sprite": "ghost",
+      "cat": "history_mind",
+      "hp": 85,
+      "atk": 16,
+      "armor": 1,
+      "gold": 45,
+      "sp": 1,
+      "taunt": "ลงเงินไปแล้วต้องไปต่อ!"
+    },
+    {
+      "dist": 200,
+      "type": "camp",
+      "name": "กองไฟพ่อค้าเร่",
+      "sprite": "camp",
+      "cat": "diplomacy",
+      "taunt": "แวะพักต่อรองราคาก่อนไหม?"
+    },
+    {
+      "dist": 250,
+      "type": "boss",
+      "name": "Overfitting Golem",
+      "sprite": "golem",
+      "cat": "stats_ml",
+      "hp": 105,
+      "atk": 18,
+      "armor": 1,
+      "gold": 55,
+      "sp": 1,
+      "taunt": "Train ได้ 99.9% นะ!"
+    },
+    {
+      "dist": 300,
+      "type": "final",
+      "name": "Fallacy King",
+      "sprite": "king",
+      "cat": "mixed",
+      "hp": 145,
+      "atk": 20,
+      "armor": 1,
+      "gold": 90,
+      "sp": 1,
+      "taunt": "เป็ดกับปลาก็เท่ากัน!"
+    }
+  ]
+}

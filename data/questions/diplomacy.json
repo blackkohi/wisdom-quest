@@ -1,0 +1,154 @@
+[
+  {
+    "id": "dp_01",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "DIPLOMACY ENG",
+    "prompt": "A vendor is 2 weeks behind and asks to skip UAT (User Acceptance Testing). How do you push back firmly yet professionally?",
+    "choices": [
+      "Skipping UAT introduces unacceptable production risk. Let's align on a revised timeline or narrow Phase 1 scope so UAT stays intact.",
+      "Sure, skip all testing so the slide looks green.",
+      "Your team is incompetent and should be fired today.",
+      "Whatever you want, I don't mind."
+    ],
+    "answer": 0,
+    "explain": "ชี้ความเสี่ยงเชิงระบบ (Production risk) แล้วเสนอทางออกที่เป็นโครงสร้าง (ขยับวันหรือลด Scope) โดยไม่ยอมทิ้งมาตรฐาน",
+    "vocab": {
+      "word": "Push back / Stays intact",
+      "meaning": "โต้แย้งอย่างมืออาชีพ / คงไว้ให้ครบสมบูรณ์"
+    }
+  },
+  {
+    "id": "dp_02",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "DIPLOMACY ENG",
+    "prompt": "The merchant refuses to lower the potion price. Which framing uses the strongest collaborative negotiation?",
+    "choices": [
+      "Your price is a rip-off! Nobody buys here.",
+      "I understand supply costs are high. If I buy a bundle and share safe route intel, could we meet at 25G?",
+      "Please I am begging you, give it for free.",
+      "Fine, I'll take it when you aren't looking."
+    ],
+    "answer": 1,
+    "explain": "รับฟังมุมมองอีกฝ่าย (Acknowledge) แล้วเสนอเงื่อนไขแลกเปลี่ยน (If-Then Trade-off) ปิดดีลได้เนียนที่สุด",
+    "vocab": {
+      "word": "Meet at [price]",
+      "meaning": "เจอกันตรงกลางที่ราคา..."
+    }
+  },
+  {
+    "id": "dp_03",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "WORKPLACE ENG",
+    "prompt": "In a planning meeting, a colleague says 'Let's not boil the ocean in Q1.' What are they recommending?",
+    "choices": [
+      "Avoid taking on an overly massive scope all at once; focus on high-impact priorities first",
+      "Cancel the cloud migration completely",
+      "Stop worrying about budgets",
+      "Delay every decision until next year"
+    ],
+    "answer": 0,
+    "explain": "Don't boil the ocean หมายถึง อย่าขยายขอบเขตงานให้ใหญ่เกินตัวจนทำไม่เสร็จ ให้โฟกัสจุดที่สร้างอิมแพคก่อน",
+    "vocab": {
+      "word": "Boil the ocean",
+      "meaning": "พยายามทำทุกอย่างพร้อมกันจนขอบเขตใหญ่เกินจริง"
+    }
+  },
+  {
+    "id": "dp_04",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "DIPLOMACY ENG",
+    "prompt": "A stakeholder adds 3 urgent ad-hoc requests when your team is already at 100% capacity. Best boundary-setting reply?",
+    "choices": [
+      "Sure, we will secretly work until 2 AM every night.",
+      "Happy to support these. Since our team is at full capacity on Project A, which deliverable should we deprioritize to fit this in?",
+      "No, stop sending us emails.",
+      "We will try our best and see what happens."
+    ],
+    "answer": 1,
+    "explain": "ตอบรับเชิงบวกแต่โยนการตัดสินใจ Trade-off กลับไปให้ผู้สั่งงานช่วยจัดลำดับความสำคัญ (Deprioritize)",
+    "vocab": {
+      "word": "Deprioritize / Full capacity",
+      "meaning": "เลื่อนลำดับความสำคัญลง / ทำงานเต็มกำลังแล้ว"
+    }
+  },
+  {
+    "id": "dp_05",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "DIPLOMACY ENG",
+    "prompt": "After a tense verbal meeting where commitments felt vague, what is the smartest follow-up move?",
+    "choices": [
+      "Wait silently and hope everyone remembers the same thing",
+      "Send a brief written recap summarizing agreed action items, owners, and deadlines for alignment",
+      "Complain privately to another department",
+      "Start changing requirements without telling anyone"
+    ],
+    "answer": 1,
+    "explain": "Written Recap ช่วยล็อกข้อตกลง ชื่อผู้รับผิดชอบ และเดดไลน์ให้ชัด ลดปัญหาความเข้าใจคลาดเคลื่อนภายหลัง",
+    "vocab": {
+      "word": "Written recap / Alignment",
+      "meaning": "สรุปเป็นลายลักษณ์อักษร / ความเข้าใจตรงกัน"
+    }
+  },
+  {
+    "id": "dp_06",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "DIPLOMACY ENG",
+    "prompt": "A senior colleague interrupts to explain a basic concept you already mastered. How do you regain the floor gracefully?",
+    "choices": [
+      "Argue loudly until they stop talking",
+      "Thanks for framing that context — building on that point, here is the specific architectural trade-off we need to decide today.",
+      "Stay silent for the rest of the meeting",
+      "Roll your eyes on camera"
+    ],
+    "answer": 1,
+    "explain": "รับสั้นๆ แล้วใช้คำเชื่อม 'Building on that point...' เพื่อดึงจังหวะการประชุมกลับมาสู่ประเด็นลึกที่เราคุมอยู่",
+    "vocab": {
+      "word": "Regain the floor / Building on",
+      "meaning": "ดึงจังหวะการพูดกลับมา / ต่อยอดจากประเด็นนั้น"
+    }
+  },
+  {
+    "id": "dp_07",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "WORKPLACE ENG",
+    "prompt": "An executive asks 'When will the ML model be ready?' while data quality is still unverified. Best expectation-management reply?",
+    "choices": [
+      "Definitely next Friday, 100% guaranteed!",
+      "Pending data validation this week, we can share a realistic delivery date by Friday once source gaps are confirmed.",
+      "It is impossible to estimate software.",
+      "Maybe sometime this year."
+    ],
+    "answer": 1,
+    "explain": "ผูกคำสัญญาไว้กับเงื่อนไข (Pending data validation) และให้วันแจ้งไทม์ไลน์ที่ชัดเจนแทนการรับปากลอยๆ",
+    "vocab": {
+      "word": "Pending validation",
+      "meaning": "ขึ้นอยู่กับผลการตรวจสอบความถูกต้องก่อน"
+    }
+  },
+  {
+    "id": "dp_08",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "WORKPLACE ENG",
+    "prompt": "What does 'Let's take this offline' politely mean during a crowded group meeting?",
+    "choices": [
+      "Disconnect your Wi-Fi immediately",
+      "Move a detailed side-topic to a smaller follow-up discussion so the main meeting stays on track",
+      "End the project permanently",
+      "Refuse to answer the question ever again"
+    ],
+    "answer": 1,
+    "explain": "Take this offline ใช้เวลาประเด็นลงรายละเอียดลึกเกินไปจนดึงคนส่วนใหญ่เสียเวลา จึงขอแยกไปคุยกลุ่มย่อยทีหลัง",
+    "vocab": {
+      "word": "Take this offline",
+      "meaning": "แยกประเด็นย่อยไปคุยต่อนอกรอบหลังจบประชุม"
+    }
+  }
+]

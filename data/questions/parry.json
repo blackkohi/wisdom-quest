@@ -1,0 +1,230 @@
+[
+  {
+    "id": "pr_01",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'We already spent 5 million on this broken system! We MUST spend 5 million more or all past spending is wasted!' Spot the fallacy:",
+    "choices": [
+      "Sunk Cost Fallacy — unrecoverable past costs shouldn't dictate future decisions",
+      "Slippery Slope",
+      "Ad Hominem",
+      "Post Hoc"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! Sunk Cost Fallacy คือการฝืนทุ่มต่อเพราะเสียดายต้นทุนจม แทนที่จะดูความคุ้มค่าในอนาคต",
+    "vocab": {
+      "word": "Sunk Cost Fallacy",
+      "meaning": "การยึดติดกับต้นทุนจมในอดีตจนตัดสินใจพลาด"
+    }
+  },
+  {
+    "id": "pr_02",
+    "cat": "parry",
+    "lang": "th",
+    "tag": "🛡️ PARRY MODEL TRAP",
+    "prompt": "บอสอวดว่า 'โมเดลข้าได้ Training Accuracy 99.9%!' แต่บน Validation Set เหลือแค่ 61% — อาการนี้คืออะไร?",
+    "choices": [
+      "Overfitting (จำข้อสอบเก่ง) — แก้ด้วย Regularization / ลดความซับซ้อน / เพิ่มข้อมูล",
+      "Underfitting — ต้องทำให้ต้นไม้ลึกขึ้นอีก",
+      "Cold Start — ลบ Validation Set ทิ้ง",
+      "ข้อมูลสะอาดสมบูรณ์แบบ"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! Training สูงลิ่วแต่ Validation ร่วงหนักคือ Overfitting ชัดเจน",
+    "vocab": {
+      "word": "Overfitting",
+      "meaning": "โมเดลจำรายละเอียดและ Noise จนทายข้อมูลใหม่ไม่แม่น"
+    }
+  },
+  {
+    "id": "pr_03",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'Either we deploy this untested model tomorrow morning, OR our entire company goes bankrupt!' Identify the fallacy:",
+    "choices": [
+      "False Dilemma — forcing only two extremes when middle options exist",
+      "Appeal to Authority",
+      "Straw Man",
+      "Sampling Bias"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! False Dilemma คือการบีบให้เหลือแค่ 2 ทางสุดโต่ง ทั้งที่มีทางสายกลางเช่น Pilot หรือ Shadow Run",
+    "vocab": {
+      "word": "False Dilemma",
+      "meaning": "ตรรกะบีบให้เหลือแค่สองทางเลือกสุดโต่ง"
+    }
+  },
+  {
+    "id": "pr_04",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY GOVERNANCE",
+    "prompt": "A vendor pushes a Deep Learning model with +0.3% lift, 4x cloud cost, and zero explainability vs. a clean LightGBM baseline. Best stance?",
+    "choices": [
+      "Approve immediately because higher score is worth any cost",
+      "Challenge ROI: weigh +0.3% marginal lift against 4x cloud cost, ops risk, and explainability",
+      "Cancel all ML projects forever",
+      "Hide the cost estimate from finance"
+    ],
+    "answer": 1,
+    "explain": "💥 เกราะแตก! การคุมงาน Data ที่ดีต้องเทียบ Marginal Lift กับต้นทุน Cloud และความสามารถในการดูแลระยะยาว",
+    "vocab": {
+      "word": "Marginal Lift",
+      "meaning": "ผลลัพธ์ที่เพิ่มขึ้นเพียงเล็กน้อยเมื่อเทียบต้นทุน"
+    }
+  },
+  {
+    "id": "pr_05",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'Ignore her budget warning — she just joined the company last month anyway!' What fallacy is this?",
+    "choices": [
+      "Ad Hominem — attacking the person instead of the argument",
+      "False Cause",
+      "Circular Reasoning",
+      "Bandwagon"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! Ad Hominem คือการโจมตีตัวบุคคลแทนที่จะโต้แย้งที่ตัวเหตุผลหรือข้อมูล",
+    "vocab": {
+      "word": "Ad Hominem",
+      "meaning": "การโจมตีตัวบุคคลแทนการถกที่เหตุผล"
+    }
+  },
+  {
+    "id": "pr_06",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "You say 'We need stricter UAT before launch.' They reply 'So you want to delay every project forever and stop innovation?'",
+    "choices": [
+      "Straw Man — distorting your argument into an absurd extreme to attack it",
+      "Sunk Cost",
+      "Hasty Generalization",
+      "Appeal to Nature"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! Straw Man (หุ่นฟาง) คือการบิดคำพูดเราให้สุดโต่งแล้วโจมตีสิ่งที่เราไม่ได้พูด",
+    "vocab": {
+      "word": "Straw Man Fallacy",
+      "meaning": "การบิดเบือนประเด็นอีกฝ่ายให้สุดโต่งแล้วโจมตี"
+    }
+  },
+  {
+    "id": "pr_07",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'Sales rose right after we changed the dashboard font color, so the new color caused the revenue jump!'",
+    "choices": [
+      "Post Hoc Ergo Propter Hoc — assuming 'after this' means 'because of this'",
+      "Straw Man",
+      "Ad Hominem",
+      "False Dilemma"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! Post Hoc คือการด่วนสรุปว่าเหตุการณ์ที่เกิดตามหลังกันต้องเป็นเหตุและผลกัน",
+    "vocab": {
+      "word": "Post Hoc Fallacy",
+      "meaning": "เหมารวมว่าสิ่งที่เกิดก่อนต้องเป็นสาเหตุของสิ่งที่เกิดตามมา"
+    }
+  },
+  {
+    "id": "pr_08",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY DATA TRAP",
+    "prompt": "A presenter only shows 3 winning months out of 24 months to prove a strategy 'always beats the market.' What is this?",
+    "choices": [
+      "Cherry Picking — selectively presenting only favorable data points",
+      "Random Sampling",
+      "Normal Distribution",
+      "Cross Validation"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! Cherry Picking คือการคัดหยิบเฉพาะช่วงข้อมูลที่ดูดีมาโชว์ แล้วซ่อนส่วนที่แย่ไว้",
+    "vocab": {
+      "word": "Cherry Picking",
+      "meaning": "การเลือกหยิบเฉพาะข้อมูลที่เข้าข้างตัวเองมานำเสนอ"
+    }
+  },
+  {
+    "id": "pr_09",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'If we let one team work remotely on Friday, soon nobody will work at all and the whole economy will collapse!'",
+    "choices": [
+      "Slippery Slope — claiming a small step inevitably triggers a chain of disasters",
+      "Base Rate Neglect",
+      "Survivorship Bias",
+      "Equivocation"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! Slippery Slope คือการลากเส้นมโนว่าก้าวเล็กๆ ก้าวเดียวจะไหลไปสู่หายนะโดยไม่มีหลักฐานเชื่อมโยง",
+    "vocab": {
+      "word": "Slippery Slope",
+      "meaning": "ตรรกะทางลาดชันที่อ้างว่าจุดเล็กๆ จะลามไปสู่หายนะ"
+    }
+  },
+  {
+    "id": "pr_10",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY DATA TRAP",
+    "prompt": "An analyst runs 50 random statistical tests until one shows p = 0.04, then reports ONLY that one as a breakthrough.",
+    "choices": [
+      "P-Hacking (Texas Sharpshooter) — hunting noise until something looks significant",
+      "Stratified Sampling",
+      "Bayesian Updating",
+      "Bootstrapping"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! การลองสุ่มเทสต์ไปเรื่อยๆ จนเจอ p<0.05 โดยบังเอิญแล้วหยิบมาอวดคือ P-Hacking",
+    "vocab": {
+      "word": "P-Hacking",
+      "meaning": "การลองเทสต์หลายแบบจนบังเอิญได้ค่า p-value สวยแล้วเลือกมารายงาน"
+    }
+  },
+  {
+    "id": "pr_11",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY STATS TRAP",
+    "prompt": "A test is 95% accurate for a rare 0.1% condition. Someone claims a positive result means '95% chance you have it!' What did they ignore?",
+    "choices": [
+      "Base Rate Neglect — ignoring how rare the condition is in the population",
+      "Sunk Cost",
+      "Ad Hominem",
+      "Confirmation Bias"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! เมื่อเหตุการณ์ตั้งต้นหายากมาก (Base Rate ต่ำ) ผลบวกปลอมจะเยอะกว่าผลบวกจริง ต้องคำนวณด้วย Bayes' Theorem",
+    "vocab": {
+      "word": "Base Rate Neglect",
+      "meaning": "การละเลยอัตราความถี่พื้นฐานของเหตุการณ์"
+    }
+  },
+  {
+    "id": "pr_12",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'Two customers complained about the new app today, so clearly all 100,000 users hate it!'",
+    "choices": [
+      "Hasty Generalization — drawing a broad conclusion from a tiny sample",
+      "False Dilemma",
+      "Appeal to Pity",
+      "Red Herring"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! Hasty Generalization คือการด่วนเหมารวมจากกลุ่มตัวอย่างที่เล็กเกินไปมาก",
+    "vocab": {
+      "word": "Hasty Generalization",
+      "meaning": "การด่วนสรุปเหมารวมจากตัวอย่างเพียงหยิบมือ"
+    }
+  }
+]

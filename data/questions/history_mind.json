@@ -1,0 +1,306 @@
+[
+  {
+    "id": "hm_01",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "HISTORY ENG",
+    "prompt": "Why did Silk Road caravans rely heavily on 'caravanserais' (roadside inns)?",
+    "choices": [
+      "To rest animals, trade safely, and exchange news across empires",
+      "To manufacture iron weapons for naval battles",
+      "To isolate merchants from foreign ideas",
+      "To collect land taxes from mountain farmers"
+    ],
+    "answer": 0,
+    "explain": "Caravanserais เป็นสถานีพักคาราวานที่ช่วยให้การค้าทางไกลปลอดภัยและเกิดการแลกเปลี่ยนข่าวสาร",
+    "vocab": {
+      "word": "Caravanserai / Rely on",
+      "meaning": "สถานีพักคาราวาน / พึ่งพาอาศัย"
+    }
+  },
+  {
+    "id": "hm_02",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "A trader only reads news praising his favorite stock and ignores warning signs. Which bias is this?",
+    "choices": [
+      "Survivorship Bias",
+      "Confirmation Bias",
+      "Halo Effect",
+      "Anchoring Effect"
+    ],
+    "answer": 1,
+    "explain": "Confirmation Bias คืออคติที่เรามักเลือกเชื่อและมองหาเฉพาะข้อมูลที่สนับสนุนความเชื่อเดิม",
+    "vocab": {
+      "word": "Confirmation Bias",
+      "meaning": "อคติเพื่อยืนยันความเชื่อเดิมของตัวเอง"
+    }
+  },
+  {
+    "id": "hm_03",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "HISTORY ENG",
+    "prompt": "What does the phrase 'a watershed moment' mean in history or strategy?",
+    "choices": [
+      "A minor footnote with little long-term effect",
+      "A critical turning point that permanently changes the course of events",
+      "A seasonal flood destroying farm records",
+      "A secret treaty signed in private"
+    ],
+    "answer": 1,
+    "explain": "Watershed moment หมายถึง 'จุดเปลี่ยนครั้งสำคัญ' ที่เปลี่ยนทิศทางเหตุการณ์หลังจากนั้นอย่างถาวร",
+    "vocab": {
+      "word": "Watershed moment",
+      "meaning": "จุดเปลี่ยนครั้งสำคัญ"
+    }
+  },
+  {
+    "id": "hm_04",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "HISTORY ENG",
+    "prompt": "Why did paper money emerge in Song Dynasty China centuries before Europe?",
+    "choices": [
+      "Heavy copper coins made long-distance trade cumbersome, so deposit receipts became currency",
+      "Gold mines vanished across Asia overnight",
+      "Paper was banned from book printing",
+      "Foreign armies forced merchants to stop using metal"
+    ],
+    "answer": 0,
+    "explain": "เหรียญทองแดงหนักและพกยาก พ่อค้าจึงใช้ใบรับฝากเงิน (Jiaozi) แลกเปลี่ยนจนกลายเป็นธนบัตรรุ่นแรก",
+    "vocab": {
+      "word": "Cumbersome",
+      "meaning": "เทอะทะ พกพาหรือจัดการลำบาก"
+    }
+  },
+  {
+    "id": "hm_05",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "According to Kahneman & Tversky's Prospect Theory, how do losses compare to equal gains?",
+    "choices": [
+      "Gains feel twice as strong as avoiding losses",
+      "Losses loom larger — losing 100 hurts much more than gaining 100 feels good",
+      "People treat gains and losses with perfect math symmetry",
+      "Small losses are ignored completely"
+    ],
+    "answer": 1,
+    "explain": "Loss Aversion ชี้ว่าความเจ็บปวดจากการ 'เสีย' รุนแรงกว่าความดีใจจากการ 'ได้' ในจำนวนเท่ากันราว 2 เท่า",
+    "vocab": {
+      "word": "Loom larger",
+      "meaning": "ดูใหญ่โตและส่งผลต่อใจมากกว่า"
+    }
+  },
+  {
+    "id": "hm_06",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PHILOSOPHY ENG",
+    "prompt": "What is the core rule of 'Occam's Razor' when comparing explanations?",
+    "choices": [
+      "Always trust the oldest traditional story",
+      "Prefer the simplest explanation requiring the fewest assumptions",
+      "Complex theories are always more accurate",
+      "Reject ideas without laboratory equipment"
+    ],
+    "answer": 1,
+    "explain": "Occam's Razor แนะนำว่าหากคำอธิบายหลายแบบให้ผลเท่ากัน ให้เลือกแบบที่เรียบง่ายและตั้งสมมติฐานน้อยที่สุด",
+    "vocab": {
+      "word": "Fewest assumptions",
+      "meaning": "ตั้งสมมติฐานน้อยที่สุด"
+    }
+  },
+  {
+    "id": "hm_07",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PHILOSOPHY ENG",
+    "prompt": "In David Hume's empiricism, what is the 'problem of induction'?",
+    "choices": [
+      "Past patterns repeating many times does not logically guarantee the future will match",
+      "Mathematics cannot work without physical experiments",
+      "Human memory forgets historical dates",
+      "Logic only works in politics"
+    ],
+    "answer": 0,
+    "explain": "ฮูมชี้ว่าแม้เหตุการณ์ในอดีตจะเกิดซ้ำๆ แต่ในเชิงตรรกะล้วนๆ มันไม่ได้การันตี 100% ว่าอนาคตจะเหมือนเดิม",
+    "vocab": {
+      "word": "Induction",
+      "meaning": "การอุปนัย (สรุปจากตัวอย่างไปสู่กฎทั่วไป)"
+    }
+  },
+  {
+    "id": "hm_08",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "STRATEGY ENG",
+    "prompt": "What question defines 'Second-Order Thinking' before approving a major policy?",
+    "choices": [
+      "What feels easiest today?",
+      "And then what? — tracing downstream consequences after the immediate effect",
+      "Who spoke loudest in the meeting?",
+      "How can we copy competitors identically?"
+    ],
+    "answer": 1,
+    "explain": "Second-Order Thinking คือการมองข้ามผลขั้นแรก ไปดูผลกระทบลูกโซ่ (Downstream consequences) ที่จะตามมา",
+    "vocab": {
+      "word": "Downstream consequences",
+      "meaning": "ผลกระทบลูกโซ่ที่ตามมาภายหลัง"
+    }
+  },
+  {
+    "id": "hm_09",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PHILOSOPHY ENG",
+    "prompt": "In Stoic philosophy (Epictetus & Marcus Aurelius), what is the 'Dichotomy of Control'?",
+    "choices": [
+      "Trying to dominate every external event around you",
+      "Distinguishing what is within our control (judgments & actions) from what is not",
+      "Avoiding all social responsibility",
+      "Never expressing any goal or ambition"
+    ],
+    "answer": 1,
+    "explain": "Stoicism สอนให้แยกแยะสิ่งที่คุมได้ (ความคิดและการกระทำของเรา) ออกจากสิ่งที่คุมไม่ได้ (ผลลัพธ์ภายนอก/คนอื่น)",
+    "vocab": {
+      "word": "Dichotomy of Control",
+      "meaning": "การแยกแยะสิ่งที่ควบคุมได้กับสิ่งที่ควบคุมไม่ได้"
+    }
+  },
+  {
+    "id": "hm_10",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "HISTORY ENG",
+    "prompt": "Why did Jared Diamond argue in 'Guns, Germs, and Steel' that Eurasia's east-west axis mattered?",
+    "choices": [
+      "Similar latitudes allowed crops and domesticated animals to spread easily across the continent",
+      "It prevented all maritime navigation",
+      "It kept temperatures identical year-round",
+      "It blocked all human migration between regions"
+    ],
+    "answer": 0,
+    "explain": "แกนตะวันออก-ตะวันตกมีละติจูดและภูมิอากาศคล้ายกัน ทำให้พืชเกษตรและสัตว์เลี้ยงแพร่ขยายข้ามทวีปได้เร็ว",
+    "vocab": {
+      "word": "Domesticated / Latitude",
+      "meaning": "ที่นำมาเลี้ยงเป็นสัตว์บ้าน / เส้นรุ้ง (ละติจูด)"
+    }
+  },
+  {
+    "id": "hm_11",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "When you judge a startup's odds of success only by reading biographies of billionaires, what trap do you fall into?",
+    "choices": [
+      "Survivorship Bias",
+      "Availability Heuristic",
+      "Dunning-Kruger Effect",
+      "Recency Bias"
+    ],
+    "answer": 0,
+    "explain": "Survivorship Bias คือการมองเห็นแต่ผู้รอดชีวิตหรือผู้สำเร็จ โดยลืมนับคนส่วนใหญ่ที่ล้มเหลวและหายไปจากสายตา",
+    "vocab": {
+      "word": "Survivorship Bias",
+      "meaning": "อคติจากการมองเฉพาะผู้ที่รอดหรือประสบความสำเร็จ"
+    }
+  },
+  {
+    "id": "hm_12",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "What is 'Anchoring Bias' during price negotiation?",
+    "choices": [
+      "Refusing to negotiate under any conditions",
+      "Relying too heavily on the first number mentioned as a mental reference point",
+      "Forgetting the final price after signing",
+      "Always picking the cheapest option available"
+    ],
+    "answer": 1,
+    "explain": "Anchoring Bias คือการยึดติดกับตัวเลขแรกที่ถูกเสนอขึ้นมาเป็นจุดอ้างอิง ทำให้การต่อรองหลังจากนั้นเบี่ยงไปตามเลขนั้น",
+    "vocab": {
+      "word": "Reference point",
+      "meaning": "จุดอ้างอิงในการเปรียบเทียบ"
+    }
+  },
+  {
+    "id": "hm_13",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "HISTORY ENG",
+    "prompt": "What was a major economic impact of the 15th-century Gutenberg printing press in Europe?",
+    "choices": [
+      "It dramatically lowered the cost of reproducing knowledge and accelerated literacy",
+      "It replaced spoken languages with Latin everywhere",
+      "It eliminated all maritime trade routes",
+      "It made handwritten manuscripts more common"
+    ],
+    "answer": 0,
+    "explain": "แท่นพิมพ์กูเทนเบิร์กทำให้ต้นทุนการพิมพ์หนังสือถูกลงมหาศาล เกิดการแพร่กระจายความรู้และอัตราการรู้หนังสือพุ่งสูง",
+    "vocab": {
+      "word": "Accelerated literacy",
+      "meaning": "เร่งอัตราการรู้หนังสือให้โตอย่างรวดเร็ว"
+    }
+  },
+  {
+    "id": "hm_14",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "STRATEGY ENG",
+    "prompt": "In Game Theory, what describes a 'Prisoner's Dilemma'?",
+    "choices": [
+      "Both players win effortlessly by acting selfishly",
+      "Individual self-interest leads both players to a worse outcome than mutual cooperation",
+      "Only one player is allowed to make a choice",
+      "Rules change randomly every second"
+    ],
+    "answer": 1,
+    "explain": "Prisoner's Dilemma คือสถานการณ์ที่ต่างฝ่ายต่างเลือกประโยชน์ส่วนตัว จนสุดท้ายได้ผลลัพธ์แย่กว่าการร่วมมือกัน",
+    "vocab": {
+      "word": "Mutual cooperation",
+      "meaning": "ความร่วมมือร่วมใจกันทั้งสองฝ่าย"
+    }
+  },
+  {
+    "id": "hm_15",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "What does 'Goodhart's Law' warn organizations about?",
+    "choices": [
+      "Every KPI should be measured weekly",
+      "When a measure becomes a target, it ceases to be a good measure",
+      "Data teams should never share dashboards",
+      "Bonuses always improve data quality"
+    ],
+    "answer": 1,
+    "explain": "กฎของกู๊ดฮาร์ตเตือนว่า 'เมื่อตัวชี้วัดกลายเป็นเป้าหมาย คนจะหาทางปั่นตัวเลขจนตัวชี้วัดนั้นเสียความหมาย'",
+    "vocab": {
+      "word": "Ceases to be",
+      "meaning": "หยุดการเป็น / หมดสภาพการเป็น"
+    }
+  },
+  {
+    "id": "hm_16",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "HISTORY ENG",
+    "prompt": "What does 'Pyrrhic victory' refer to, named after King Pyrrhus of Epirus?",
+    "choices": [
+      "A decisive win achieved with zero casualties",
+      "A victory won at such a devastating cost that it feels like a defeat",
+      "A battle stopped by bad weather",
+      "A diplomatic triumph without fighting"
+    ],
+    "answer": 1,
+    "explain": "Pyrrhic victory คือชัยชนะที่ได้มาด้วยความสูญเสียมหาศาลจนแทบไม่คุ้มค่ากับสิ่งที่เสียไป",
+    "vocab": {
+      "word": "Pyrrhic victory",
+      "meaning": "ชัยชนะที่ได้มาแบบบอบช้ำหนักจนแทบไม่คุ้ม"
+    }
+  }
+]

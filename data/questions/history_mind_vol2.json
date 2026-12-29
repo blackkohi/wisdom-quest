@@ -1,0 +1,610 @@
+[
+  {
+    "id": "hm_17",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PHILOSOPHY ENG",
+    "prompt": "According to Karl Popper, what makes a theory truly 'scientific'?",
+    "choices": [
+      "It can explain any outcome no matter what happens",
+      "It is falsifiable — you can design a test that could prove it wrong",
+      "It has existed for over 200 years",
+      "Every expert agrees with it emotionally"
+    ],
+    "answer": 1,
+    "explain": "Popper เสนอหลัก Falsifiability: ทฤษฎีวิทยาศาสตร์ต้องตั้งเงื่อนไขที่พิสูจน์ได้ว่าผิด ไม่ใช่อธิบายได้หมดทุกอย่างแบบไม่มีวันผิด",
+    "vocab": {
+      "word": "Falsifiable",
+      "meaning": "สามารถทดสอบเพื่อพิสูจน์ว่าผิดได้"
+    }
+  },
+  {
+    "id": "hm_18",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PHILOSOPHY ENG",
+    "prompt": "In John Rawls' 'Veil of Ignorance' thought experiment, how should you design a fair society?",
+    "choices": [
+      "Let only the wealthiest citizens write the laws",
+      "Copy whichever rule favors your current job",
+      "Design rules without knowing whether you will be born rich, poor, strong, or vulnerable",
+      "Remove all written laws completely"
+    ],
+    "answer": 2,
+    "explain": "Veil of Ignorance ให้ลองออกแบบกติกาโดยไม่รู้ว่าตัวเองจะไปเกิดในฐานะไหน เพื่อลดความลำเอียงและสร้างระบบที่ยุติธรรมกับทุกคน",
+    "vocab": {
+      "word": "Veil of Ignorance",
+      "meaning": "ม่านแห่งความไม่รู้ (การออกแบบกติกาอย่างเป็นกลาง)"
+    }
+  },
+  {
+    "id": "hm_19",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "STRATEGY ENG",
+    "prompt": "What does the principle of 'Chesterton's Fence' advise before removing an old rule or legacy system?",
+    "choices": [
+      "Ask only newcomers what the old rule does",
+      "Delete every old process on day one to look modern",
+      "Keep every outdated process forever without review",
+      "Never remove an existing barrier until you first understand why it was put there"
+    ],
+    "answer": 3,
+    "explain": "Chesterton's Fence เตือนว่าอย่ารีบทุบรั้วหรือระบบเก่าทิ้งจนกว่าจะเข้าใจก่อนว่าคนรุ่นก่อนสร้างมันไว้กันปัญหาอะไร",
+    "vocab": {
+      "word": "Legacy system / Barrier",
+      "meaning": "ระบบดั้งเดิม / กติกาหรือสิ่งกั้นขวาง"
+    }
+  },
+  {
+    "id": "hm_20",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "What does 'Hanlon's Razor' suggest when someone's mistake hurts your project?",
+    "choices": [
+      "Blame the newest team member first",
+      "Never attribute to malice what is adequately explained by oversight or misunderstanding",
+      "Never check root causes after an incident",
+      "Assume every error is a secret personal attack"
+    ],
+    "answer": 1,
+    "explain": "Hanlon's Razor สอนว่าอย่าเพิ่งด่วนคิดว่าคนอื่นเจตนาร้าย ในเมื่อส่วนใหญ่เกิดจากความผิดพลาด ความไม่รู้ หรือสื่อสารคลาดเคลื่อน",
+    "vocab": {
+      "word": "Attribute to malice",
+      "meaning": "เหมารวมว่าเกิดจากเจตนาร้าย"
+    }
+  },
+  {
+    "id": "hm_21",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "After watching dramatic plane crash news, a traveler feels flying is deadlier than driving. Which heuristic is at work?",
+    "choices": [
+      "Status Quo Bias",
+      "Sunk Cost Fallacy",
+      "Halo Effect",
+      "Availability Heuristic — judging risk by how easily vivid examples come to mind"
+    ],
+    "answer": 3,
+    "explain": "Availability Heuristic คือการประเมินความน่าจะเป็นจากภาพจำที่นึกออกง่ายหรือเป็นข่าวดัง มากกว่าสถิติจริง",
+    "vocab": {
+      "word": "Availability Heuristic",
+      "meaning": "ทางลัดความคิดที่ยึดตามตัวอย่างที่นึกออกได้ง่าย"
+    }
+  },
+  {
+    "id": "hm_22",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "In the 'Fundamental Attribution Error', how do we usually judge others' mistakes vs. our own?",
+    "choices": [
+      "Judge everyone solely by written data",
+      "Blame others' character flaws, while excusing our own mistakes as bad luck or tough circumstances",
+      "Blame ourselves harshly and forgive everyone else",
+      "Ignore both character and context"
+    ],
+    "answer": 1,
+    "explain": "เรามักตัดสินว่าคนอื่นพลาดเพราะ 'นิสัยแย่/ไม่เก่ง' แต่พอเราพลาดเองกลับมองว่าเป็นเพราะ 'สถานการณ์บังคับ'",
+    "vocab": {
+      "word": "Attribution Error",
+      "meaning": "ความคลาดเคลื่อนในการหาเหตุผลเบื้องหลังพฤติกรรม"
+    }
+  },
+  {
+    "id": "hm_23",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "What does the 'Dunning-Kruger Effect' describe?",
+    "choices": [
+      "People with low competence in a skill tend to overestimate their own ability",
+      "Practice lowers confidence permanently",
+      "Experts always exaggerate how easy their field is",
+      "Tests cannot measure skill"
+    ],
+    "answer": 0,
+    "explain": "Dunning-Kruger Effect ชี้ว่าคนที่รู้เพียงผิวเผินมักไม่รู้ว่าตัวเองยังไม่รู้อะไร จึงประเมินความเก่งของตัวเองสูงเกินจริง",
+    "vocab": {
+      "word": "Overestimate",
+      "meaning": "ประเมินสูงเกินความเป็นจริง"
+    }
+  },
+  {
+    "id": "hm_24",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "Patients prefer a surgery described as '90% survival rate' over '10% mortality rate' despite identical math. What bias is this?",
+    "choices": [
+      "Survivorship Bias",
+      "Bandwagon Effect",
+      "Hindsight Bias",
+      "Framing Effect"
+    ],
+    "answer": 3,
+    "explain": "Framing Effect คือการที่วิธีนำเสนอคำพูด (บวก vs ลบ) เปลี่ยนการตัดสินใจของผู้ฟังทั้งที่ข้อมูลจริงเหมือนกันเป๊ะ",
+    "vocab": {
+      "word": "Framing Effect",
+      "meaning": "ผลจากการวางกรอบคำพูดในการนำเสนอ"
+    }
+  },
+  {
+    "id": "hm_25",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "STRATEGY ENG",
+    "prompt": "In Nassim Taleb's framework, how is 'Antifragile' different from merely 'Robust'?",
+    "choices": [
+      "Robust resists shocks unchanged, whereas Antifragile actually grows stronger from volatility and stress",
+      "Antifragile breaks immediately under small pressure",
+      "Both terms have the exact same meaning",
+      "Robust means avoiding all risk forever"
+    ],
+    "answer": 0,
+    "explain": "Robust คือทนแรงกระแทกได้ไม่พัง แต่ Antifragile คือยิ่งเจอความผันผวนหรือความผิดพลาดเล็กๆ ยิ่งเรียนรู้และแกร่งขึ้น",
+    "vocab": {
+      "word": "Volatility",
+      "meaning": "ความผันผวน ไม่แน่นอน"
+    }
+  },
+  {
+    "id": "hm_26",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "HISTORY ENG",
+    "prompt": "Why was the Dutch East India Company (VOC, 1602) a milestone in global finance?",
+    "choices": [
+      "It pioneered tradable public shares and limited liability to pool capital for risky voyages",
+      "It invented the modern smartphone",
+      "It banned maritime insurance across Europe",
+      "It operated purely as a charity"
+    ],
+    "answer": 0,
+    "explain": "บริษัท VOC เป็นต้นแบบบริษัทมหาชนยุคแรกที่เปิดขายหุ้นในตลาดหลักทรัพย์และจำกัดความรับผิด เพื่อระดมทุนเดินเรือทางไกล",
+    "vocab": {
+      "word": "Limited liability",
+      "meaning": "ความรับผิดจำกัด (รับผิดชอบไม่เกินเงินที่ลงหุ้น)"
+    }
+  },
+  {
+    "id": "hm_27",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "HISTORY ENG",
+    "prompt": "What was the primary strategic advantage of the Roman road network across the empire?",
+    "choices": [
+      "Replacing all Mediterranean sea ships",
+      "Preventing merchants from crossing borders",
+      "Hiding cities from mapmakers",
+      "Rapid movement of legions, messengers, and commercial trade that bound provinces together"
+    ],
+    "answer": 3,
+    "explain": "ถนนโรมันช่วยเคลื่อนพล ส่งข่าวสาร และค้าขายข้ามมณฑลได้อย่างรวดเร็ว เป็นโครงสร้างพื้นฐานที่ยึดจักรวรรดิไว้ด้วยกัน",
+    "vocab": {
+      "word": "Bound together",
+      "meaning": "ยึดโยงเข้าไว้ด้วยกัน"
+    }
+  },
+  {
+    "id": "hm_28",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "HISTORY ENG",
+    "prompt": "In ancient Chinese strategy (Three Kingdoms / Warring States), why did Zhuge Liang emphasize 'allied balance' between Shu and Wu?",
+    "choices": [
+      "Wei had already surrendered peacefully",
+      "Both kingdoms shared the exact same army commander",
+      "Trade with Wu was illegal",
+      "Neither weaker kingdom could survive Wei alone, so an alliance prevented divide-and-conquer"
+    ],
+    "answer": 3,
+    "explain": "ก๊กจ๊กและง่อมีกำลังน้อยกว่าวุยมาก การจับมือกันจึงเป็นดุลอำนาจจำเป็นเพื่อไม่ให้ถูกตีแตกทีละก๊ก (Divide and conquer)",
+    "vocab": {
+      "word": "Divide and conquer",
+      "meaning": "แบ่งแยกแล้วพิชิตทีละส่วน"
+    }
+  },
+  {
+    "id": "hm_29",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "HISTORY ENG",
+    "prompt": "What made the 1944 Bretton Woods Agreement historically significant?",
+    "choices": [
+      "It replaced paper currency with silver bars",
+      "It abolished central banks worldwide",
+      "It created the European Union in 1944",
+      "It established the post-WWII international monetary order, pegging major currencies to the gold-backed US dollar"
+    ],
+    "answer": 3,
+    "explain": "ข้อตกลง Bretton Woods วางระเบียบการเงินโลกหลังสงครามโลกครั้งที่ 2 ผูกค่าเงินสกุลหลักกับดอลลาร์สหรัฐฯ ที่อิงทองคำ และก่อตั้ง IMF/World Bank",
+    "vocab": {
+      "word": "Monetary order",
+      "meaning": "ระเบียบระบบการเงินระหว่างประเทศ"
+    }
+  },
+  {
+    "id": "hm_30",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "HISTORY ENG",
+    "prompt": "Why did Japan's Meiji Restoration (1868) stand out among 19th-century Asian responses to Western imperialism?",
+    "choices": [
+      "It rapidly industrialized, modernized institutions, and sent missions abroad to adopt Western tech while keeping sovereignty",
+      "It closed all ports for another 200 years",
+      "It relied solely on wooden sailing ships",
+      "It abandoned all domestic education"
+    ],
+    "answer": 0,
+    "explain": "ยุคปฏิรูปเมจิเปิดรับเทคโนโลยี กฎหมาย และการอุตสาหกรรมจากตะวันตกอย่างรวดเร็ว ทำให้ญี่ปุ่นรักษาเอกราชและก้าวเป็นมหาอำนาจได้",
+    "vocab": {
+      "word": "Sovereignty",
+      "meaning": "อำนาจอธิปไตย / เอกราช"
+    }
+  },
+  {
+    "id": "hm_31",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "HISTORY ENG",
+    "prompt": "How did double-entry bookkeeping, codified by Luca Pacioli in Renaissance Italy, transform commerce?",
+    "choices": [
+      "It replaced numbers with Roman poetry",
+      "It eliminated all taxes for Italian banks",
+      "Recording debits and credits let merchants detect errors, measure true profit, and build investor trust",
+      "It prevented businesses from borrowing money"
+    ],
+    "answer": 2,
+    "explain": "ระบบบัญชีคู่ (Debit/Credit) ช่วยให้พ่อค้าตรวจสอบความถูกต้อง แยกทุนกับกำไรชัดเจน และขยายธุรกิจด้วยความน่าเชื่อถือ",
+    "vocab": {
+      "word": "Double-entry bookkeeping",
+      "meaning": "ระบบบัญชีคู่ (เดบิต-เครดิต)"
+    }
+  },
+  {
+    "id": "hm_32",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "What is the 'Planning Fallacy' commonly seen in software and data projects?",
+    "choices": [
+      "Refusing to set any project deadline",
+      "Spending too much time writing test cases",
+      "Underestimating time, costs, and risks while overestimating benefits — even when past projects ran late",
+      "Assuming every task will fail immediately"
+    ],
+    "answer": 2,
+    "explain": "Planning Fallacy คือแนวโน้มที่คนมักประเมินเวลาและงบต่ำเกินจริงเพราะมองแบบโลกสวย แม้ประวัติโปรเจกต์เก่าจะเลตประจำก็ตาม",
+    "vocab": {
+      "word": "Planning Fallacy",
+      "meaning": "ความเอนเอียงในการวางแผนแบบประเมินเวลาต่ำเกินจริง"
+    }
+  },
+  {
+    "id": "hm_33",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "According to the 'Peak-End Rule', how do people mainly remember an experience (like a trip or customer service)?",
+    "choices": [
+      "By forgetting all emotional highs and lows",
+      "By mathematically averaging every second equally",
+      "Only by the very first 10 seconds",
+      "By its most intense moment (peak) and how it ended, rather than the average of every minute"
+    ],
+    "answer": 3,
+    "explain": "Peak-End Rule ชี้ว่าสมองจดจำประสบการณ์จาก 'จุดที่พีคที่สุด' และ 'ตอนจบ' มากกว่าค่าเฉลี่ยตลอดทั้งช่วงเวลา",
+    "vocab": {
+      "word": "Intense moment",
+      "meaning": "ช่วงเวลาที่เข้มข้นหรือประทับใจที่สุด"
+    }
+  },
+  {
+    "id": "hm_34",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "What is 'Hyperbolic Discounting' in behavioral economics?",
+    "choices": [
+      "Calculating compound interest accurately",
+      "Strongly preferring a smaller reward today over a much larger reward later, leading to procrastination",
+      "Saving 90% of income automatically",
+      "Offering huge discounts on holiday sales"
+    ],
+    "answer": 1,
+    "explain": "Hyperbolic Discounting คือการให้ค่าความสุขเฉพาะหน้าสูงเกินจริงจนยอมแลกผลตอบแทนใหญ่ในอนาคต (ต้นตอของการผัดวันประกันพรุ่ง)",
+    "vocab": {
+      "word": "Procrastination",
+      "meaning": "การผัดวันประกันพรุ่ง"
+    }
+  },
+  {
+    "id": "hm_35",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "What happens during 'Groupthink' in a corporate committee?",
+    "choices": [
+      "Teams debate too many data sources",
+      "Quiet members dominate the discussion",
+      "Everyone votes randomly",
+      "Desire for harmony suppresses dissent, causing the group to approve flawed decisions without critical challenge"
+    ],
+    "answer": 3,
+    "explain": "Groupthink คือภาวะที่คนในกลุ่มกลัวขัดแย้งหรืออยากเห็นพ้องต้องกัน จนไม่มีใครกล้าทักท้วงจุดอ่อนของแผนงาน",
+    "vocab": {
+      "word": "Suppresses dissent",
+      "meaning": "กดทับความคิดเห็นต่าง"
+    }
+  },
+  {
+    "id": "hm_36",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "Why does the 'Paradox of Choice' sometimes lower sales when a shop displays 40 jam flavors instead of 6?",
+    "choices": [
+      "Customers dislike fruit jam in general",
+      "Too many options trigger decision fatigue and fear of regret, so shoppers walk away without buying",
+      "Six flavors cost more to display",
+      "Shoppers always pick the most expensive jar"
+    ],
+    "answer": 1,
+    "explain": "ตัวเลือกที่เยอะเกินไปทำให้สมองล้า (Decision fatigue) และกลัวเลือกพลาด จนสุดท้ายลูกค้าตัดสินใจไม่ซื้อเลย",
+    "vocab": {
+      "word": "Decision fatigue",
+      "meaning": "อาการล้าจากการต้องตัดสินใจเลือกมากเกินไป"
+    }
+  },
+  {
+    "id": "hm_37",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PHILOSOPHY ENG",
+    "prompt": "What is Aristotle's 'Golden Mean' in virtue ethics?",
+    "choices": [
+      "Maximizing pleasure at any cost",
+      "Virtue lies in a balanced middle between excess and deficiency (e.g., courage between recklessness and cowardice)",
+      "Always taking the arithmetic average of two salaries",
+      "Avoiding all emotions in life"
+    ],
+    "answer": 1,
+    "explain": "ทางสายกลางของอริสโตเติลมองว่าคุณธรรมคือจุดสมดุลระหว่าง 'มากเกินไป' กับ 'น้อยเกินไป' เช่น ความกล้าอยู่กลางระหว่างบ้าบิ่นกับขี้ขลาด",
+    "vocab": {
+      "word": "Excess and deficiency",
+      "meaning": "ความสุดโต่งเกินไปและความขาดแคลนเกินไป"
+    }
+  },
+  {
+    "id": "hm_38",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PHILOSOPHY ENG",
+    "prompt": "In the 'Ship of Theseus' paradox, if every plank of a ship is gradually replaced over time, what question does it raise?",
+    "choices": [
+      "Why do carpenters prefer oak wood?",
+      "How much does ship insurance cost?",
+      "How fast can wooden ships sail?",
+      "What defines identity over time — physical parts, continuous form, or shared history?"
+    ],
+    "answer": 3,
+    "explain": "ปฏิทรรศน์เรือของธีซิอุสตั้งคำถามเรื่อง 'อัตลักษณ์ (Identity)' ว่าเมื่อองค์ประกอบทุกชิ้นถูกเปลี่ยนไปหมด สิ่งนั้นยังเป็นสิ่งเดิมอยู่หรือไม่",
+    "vocab": {
+      "word": "Identity over time",
+      "meaning": "ความเป็นตัวตนที่คงอยู่ข้ามกาลเวลา"
+    }
+  },
+  {
+    "id": "hm_39",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "STRATEGY ENG",
+    "prompt": "What is the purpose of running a 'Pre-Mortem' before launching a high-stakes project?",
+    "choices": [
+      "Imagine the project already failed a year from now and brainstorm all likely causes today so you can prevent them",
+      "Fire underperforming vendors mid-meeting",
+      "Write an apology letter after a server crash",
+      "Celebrate project completion before coding starts"
+    ],
+    "answer": 0,
+    "explain": "Pre-Mortem คือการสมมติล่วงหน้าว่าโปรเจกต์ 'เจ๊งไปแล้ว' เพื่อเปิดพื้นที่ให้ทีมช่วยกันขุดความเสี่ยงที่ปกติไม่กล้าพูดออกมาอุดก่อนเริ่มจริง",
+    "vocab": {
+      "word": "Pre-Mortem",
+      "meaning": "การจำลองชันสูตรความล้มเหลวล่วงหน้าก่อนเริ่มงาน"
+    }
+  },
+  {
+    "id": "hm_40",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "STRATEGY ENG",
+    "prompt": "In business strategy, what is 'Asymmetric Risk-Reward'?",
+    "choices": [
+      "A game with zero uncertainty",
+      "A bet where potential downside is capped and small, while potential upside is huge",
+      "A contract where both sides lose equally",
+      "A project with huge downside and tiny gain"
+    ],
+    "answer": 1,
+    "explain": "Asymmetric Risk-Reward คือการวางเดิมพันที่ถ้าพลาดจะเสียจำกัดนิดเดียว แต่ถ้าสำเร็จจะได้ผลตอบแทนก้อนโตมาก",
+    "vocab": {
+      "word": "Capped downside",
+      "meaning": "ความเสี่ยงขาลงที่ถูกจำกัดเพดานไว้แล้ว"
+    }
+  },
+  {
+    "id": "hm_41",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "After an unusually lucky hot streak, an athlete's next game looks merely average. What statistical & psychological phenomenon explains this?",
+    "choices": [
+      "Halo Effect",
+      "Regression to the Mean — extreme results naturally drift back toward the true average over time",
+      "Confirmation Bias",
+      "Permanent loss of talent"
+    ],
+    "answer": 1,
+    "explain": "Regression to the Mean คือปรากฏการณ์ที่ผลลัพธ์สุดโต่ง (ดีจัดหรือแย่จัด) มักจะถอยกลับเข้าใกล้ค่าเฉลี่ยจริงในรอบถัดไปโดยธรรมชาติ",
+    "vocab": {
+      "word": "Regression to the Mean",
+      "meaning": "การถอยกลับสู่ค่าเฉลี่ยตามธรรมชาติ"
+    }
+  },
+  {
+    "id": "hm_42",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "What is the 'Halo Effect' in workplace evaluations?",
+    "choices": [
+      "Using blind resume screening",
+      "Checking references from past employers",
+      "Letting one strong positive trait (like charisma) bias your judgment of unrelated skills (like technical rigor)",
+      "Giving bonuses only in December"
+    ],
+    "answer": 2,
+    "explain": "Halo Effect คือการเหมารวมว่าคนที่เด่นเรื่องหนึ่ง (เช่น พูดเก่ง/บุคลิกดี) จะต้องเก่งเรื่องอื่นที่ไม่เกี่ยวกันไปด้วย",
+    "vocab": {
+      "word": "Halo Effect",
+      "meaning": "อคติเหมารวมด้านบวกจากจุดเด่นเพียงอย่างเดียว"
+    }
+  },
+  {
+    "id": "hm_43",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PSYCHOLOGY ENG",
+    "prompt": "What is 'Hindsight Bias' ('I knew it all along')?",
+    "choices": [
+      "Learning from documented post-mortems",
+      "Forgetting what happened yesterday",
+      "Accurately predicting future stock crashes",
+      "Believing after an event happens that it was obvious and predictable all along"
+    ],
+    "answer": 3,
+    "explain": "Hindsight Bias คืออาการ 'รู้งี้' ที่พอเห็นผลลัพธ์แล้วหลอกตัวเองว่าเรื่องนี้มันเดาได้ง่ายตั้งแต่แรก ทั้งที่ตอนนั้นไม่แน่นอนเลย",
+    "vocab": {
+      "word": "Hindsight Bias",
+      "meaning": "อคติหลังรู้ผล (อาการรู้งี้)"
+    }
+  },
+  {
+    "id": "hm_44",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "STRATEGY ENG",
+    "prompt": "What does 'The Map is Not the Territory' (Alfred Korzybski) remind data scientists and leaders?",
+    "choices": [
+      "Every model or dashboard is a simplified abstraction of reality — never mistake the model for reality itself",
+      "Geography matters more than statistics",
+      "Dashboards are useless for decision-making",
+      "Maps should always be drawn at 1:1 scale"
+    ],
+    "answer": 0,
+    "explain": "แผนที่ไม่ใช่พื้นที่จริง: โมเดลหรือแดชบอร์ดทุกตัวเป็นเพียงภาพย่อของความจริง ย่อมมีรายละเอียดที่ตกหล่นเสมอ",
+    "vocab": {
+      "word": "Simplified abstraction",
+      "meaning": "แบบจำลองย่อส่วนจากความจริง"
+    }
+  },
+  {
+    "id": "hm_45",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "HISTORY ENG",
+    "prompt": "Why did the British Royal Navy's 18th-century adoption of marine chronometers revolutionize global trade?",
+    "choices": [
+      "It allowed submarines to cross oceans",
+      "It eliminated wind patterns in the Atlantic",
+      "Accurate timekeeping at sea finally let sailors calculate longitude reliably, slashing shipwrecks",
+      "It made sails 5x larger"
+    ],
+    "answer": 2,
+    "explain": "นาฬิกาเดินเรือ (Chronometer) ทำให้คำนวณเส้นแวง (Longitude) กลางทะเลได้แม่นยำ ลดอุบัติเหตุเรือล่มและพลิกโฉมการค้าโลก",
+    "vocab": {
+      "word": "Longitude",
+      "meaning": "เส้นแวง (พิกัดตะวันออก-ตะวันตก)"
+    }
+  },
+  {
+    "id": "hm_46",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "HISTORY ENG",
+    "prompt": "What was the 'Columbian Exchange' following 1492?",
+    "choices": [
+      "A banking reform in medieval London",
+      "A stock exchange opened in Colombia",
+      "A peace treaty between Spain and China",
+      "The massive transfer of crops, livestock, people, technologies, and diseases between the Old World and the Americas"
+    ],
+    "answer": 3,
+    "explain": "Columbian Exchange คือการแลกเปลี่ยนพืชผล (เช่น มันฝรั่ง พริก มะเขือเทศ) สัตว์เลี้ยง และโรคระบาดครั้งใหญ่ระหว่างโลกเก่ากับทวีปอเมริกา",
+    "vocab": {
+      "word": "Transfer of crops",
+      "meaning": "การถ่ายโอนและแลกเปลี่ยนพืชเกษตร"
+    }
+  },
+  {
+    "id": "hm_47",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "STRATEGY ENG",
+    "prompt": "In the 'Tragedy of the Commons', why do shared open resources (like fisheries or shared cloud clusters) often get overused?",
+    "choices": [
+      "Users prefer paying extra fees",
+      "Governments ban all usage",
+      "Each user captures full personal benefit from using more, while the cost of depletion is shared by everyone",
+      "Resources replenish faster when overused"
+    ],
+    "answer": 2,
+    "explain": "โศกนาฏกรรมของทรัพยากรส่วนรวมเกิดจากแต่ละคนได้ประโยชน์เต็มๆ จากการตักตวง แต่ต้นทุนความเสื่อมโทรมถูกหารเฉลี่ยให้ทุกคนรับกรรมร่วมกัน",
+    "vocab": {
+      "word": "Depletion",
+      "meaning": "การร่อยหรอหรือเสื่อมโทรมจนหมด"
+    }
+  },
+  {
+    "id": "hm_48",
+    "cat": "history_mind",
+    "lang": "en",
+    "tag": "PHILOSOPHY ENG",
+    "prompt": "What does 'Steelmanning' an opponent's argument mean in a constructive debate?",
+    "choices": [
+      "Refusing to listen to opposing evidence",
+      "Distorting their view into an easy-to-attack caricature",
+      "Repeating your own point louder",
+      "Rebuilding the strongest, most charitable version of their argument before responding to it"
+    ],
+    "answer": 3,
+    "explain": "Steelmanning (ตรงข้ามกับ Straw Man) คือการช่วยเรียบเรียงเหตุผลฝั่งตรงข้ามในเวอร์ชันที่แข็งแรงที่สุดก่อนโต้แย้ง เพื่อหาความจริงร่วมกัน",
+    "vocab": {
+      "word": "Steelmanning",
+      "meaning": "การตีความข้อโต้แย้งอีกฝ่ายในมุมที่แข็งแรงและยุติธรรมที่สุด"
+    }
+  }
+]

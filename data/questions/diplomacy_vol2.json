@@ -1,0 +1,382 @@
+[
+  {
+    "id": "dp_09",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "NEGOTIATION ENG",
+    "prompt": "A tense stakeholder vents angrily about a delayed report. Which 'Labeling' technique (Chris Voss) best de-escalates the room?",
+    "choices": [
+      "That delay is actually IT's fault, not ours.",
+      "I will email you next month.",
+      "Calm down, you are overreacting.",
+      "It sounds like this delay puts real pressure on your board presentation tomorrow — let's lock down the exact numbers you need first."
+    ],
+    "answer": 3,
+    "explain": "Labeling ('It sounds like...') ช่วยสะท้อนความกังวลของอีกฝ่ายให้เขารู้สึกว่าเราเข้าใจ ลดอารมณ์ร้อนแล้วดึงเข้าสู่การแก้ปัญหาได้เร็วมาก",
+    "vocab": {
+      "word": "De-escalate / Labeling",
+      "meaning": "ลดความตึงเครียด / การสะท้อนอารมณ์อีกฝ่ายอย่างเป็นกลาง"
+    }
+  },
+  {
+    "id": "dp_10",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "WORKPLACE ENG",
+    "prompt": "During a roadmap review, a director asks 'Which initiatives will truly move the needle in Q2?' What are they asking?",
+    "choices": [
+      "Which tasks are the easiest to finish quickly",
+      "Which vendor charges the lowest hourly rate",
+      "Which software needs a new color theme",
+      "Which projects will create a significant, measurable impact on core business results"
+    ],
+    "answer": 3,
+    "explain": "Move the needle หมายถึง งานที่สร้างผลลัพธ์หรือความเปลี่ยนแปลงต่อตัวเลขธุรกิจได้อย่างมีนัยสำคัญจริงๆ ไม่ใช่แค่งานยุ่งไปวันๆ",
+    "vocab": {
+      "word": "Move the needle",
+      "meaning": "สร้างความเปลี่ยนแปลงหรือผลลัพธ์ที่เห็นได้ชัด"
+    }
+  },
+  {
+    "id": "dp_11",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "WORKPLACE ENG",
+    "prompt": "What does 'Let's park this in the parking lot for now' mean in an executive meeting?",
+    "choices": [
+      "Assign the task to an intern",
+      "Move the meeting outside to the garage",
+      "Note an important side issue to revisit later so the meeting finishes its main agenda on time",
+      "Cancel the idea permanently"
+    ],
+    "answer": 2,
+    "explain": "Parking lot คือการจดประเด็นรองที่น่าสนใจพักไว้ก่อน เพื่อไม่ให้การประชุมหลุดประเด็นหลักและจบตรงเวลา",
+    "vocab": {
+      "word": "Parking lot (meeting)",
+      "meaning": "พื้นที่พักประเด็นรองไว้คุยต่อหลังจบวาระหลัก"
+    }
+  },
+  {
+    "id": "dp_12",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "VENDOR ENG",
+    "prompt": "A vendor suddenly submits an extra Change Request (CR) fee for a feature already listed in the original Scope of Work (SOW). Best reply?",
+    "choices": [
+      "Just send the invoice, we will pay twice.",
+      "Ignore their email for three weeks.",
+      "You are trying to cheat our company!",
+      "Per Section 3.2 of our signed SOW, this deliverable is already included in the base scope. Could you clarify why this is being billed as a CR?"
+    ],
+    "answer": 3,
+    "explain": "อ้างอิงเอกสารสัญญา (SOW) อย่างสุภาพและตั้งคำถามปลายเปิดให้ Vendor อธิบายเหตุผล คุมเกมได้มืออาชีพโดยไม่ใช้อารมณ์",
+    "vocab": {
+      "word": "Scope of Work (SOW) / CR",
+      "meaning": "ขอบเขตงานตามสัญญา / คำขอเปลี่ยนแปลงงานเพิ่มเติม"
+    }
+  },
+  {
+    "id": "dp_13",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "WORKPLACE ENG",
+    "prompt": "You are asked a sharp technical question in a C-level meeting and genuinely do not have the verified figure yet. Best response?",
+    "choices": [
+      "Make up a rough number and hope nobody checks.",
+      "Blame the analyst who isn't in the room.",
+      "I want to give you an accurate figure rather than guess — I'll verify the exact breakdown with the source table and share it by 3 PM today.",
+      "Say 'I don't know' and stare silently."
+    ],
+    "answer": 2,
+    "explain": "การบอกตรงๆ ว่าขอเช็กตัวเลขให้ชัวร์พร้อมให้เวลาส่งกลับชัดเจน (by 3 PM) สร้างความน่าเชื่อถือสูงกว่าการเดาส่งๆ ในห้องผู้บริหาร",
+    "vocab": {
+      "word": "Verified breakdown",
+      "meaning": "รายละเอียดตัวเลขที่ผ่านการตรวจสอบความถูกต้องแล้ว"
+    }
+  },
+  {
+    "id": "dp_14",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "DIPLOMACY ENG",
+    "prompt": "Your team is overloaded and your manager asks you to take on another huge request without cutting anything. How do you make the trade-off visible?",
+    "choices": [
+      "Here are the 3 deliverables currently on my plate with their deadlines. To pull this new item in, which one should we shift to next sprint?",
+      "I refuse to do extra work.",
+      "Say yes, then quietly miss all deadlines.",
+      "Sure, I'll figure it out somehow."
+    ],
+    "answer": 0,
+    "explain": "กางรายการงานทั้งหมดที่ถืออยู่ ('on my plate') ให้เห็นชัดๆ แล้วให้หัวหน้าช่วยเลือก Priority จะป้องกันงานพังและปกป้องทีมได้จริง",
+    "vocab": {
+      "word": "On my plate / Trade-off",
+      "meaning": "งานที่รับผิดชอบอยู่ในมือ / การเลือกแลกเปลี่ยนลำดับความสำคัญ"
+    }
+  },
+  {
+    "id": "dp_15",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "WORKPLACE ENG",
+    "prompt": "In cross-functional meetings, what does establishing a 'Single Source of Truth (SSOT)' solve?",
+    "choices": [
+      "Eliminates conflicting numbers across departments by agreeing on one governed master dataset",
+      "Gives every department its own private Excel formula",
+      "Reduces the number of employees in Finance",
+      "Stops executives from reading dashboards"
+    ],
+    "answer": 0,
+    "explain": "SSOT ช่วยจบสงครามตัวเลขในห้องประชุมที่ฝ่ายการตลาดกับฝ่ายบัญชีถือยอดไม่ตรงกัน เพราะทุกคนดึงข้อมูลจากแหล่งกลางมาตรฐานเดียวกัน",
+    "vocab": {
+      "word": "Single Source of Truth",
+      "meaning": "แหล่งข้อมูลกลางมาตรฐานเดียวที่ทุกฝ่ายยึดตรงกัน"
+    }
+  },
+  {
+    "id": "dp_16",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "DIPLOMACY ENG",
+    "prompt": "How do you pitch fixing 'Technical Debt' (messy legacy pipelines) to a non-technical CFO?",
+    "choices": [
+      "Just trust IT — you wouldn't understand the code.",
+      "Investing 2 weeks now cuts our monthly AWS bill by ~20% and reduces reporting outage risk before quarter-end close.",
+      "All cool tech companies refactor their repos.",
+      "Our Python code looks ugly and needs refactoring."
+    ],
+    "answer": 1,
+    "explain": "ผู้บริหารสายการเงินฟังภาษา 'ต้นทุน (Cost), ความเสี่ยง (Risk), และความเร็วในการส่งมอบ (Speed)' ไม่ใช่ภาษาโค้ด แปลหนี้เทคนิคเป็นผลกระทบธุรกิจเสมอ",
+    "vocab": {
+      "word": "Technical Debt",
+      "meaning": "หนี้ทางเทคนิคจากการทำระบบแบบลัดขั้นตอนไว้ในอดีต"
+    }
+  },
+  {
+    "id": "dp_17",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "WORKPLACE ENG",
+    "prompt": "What does 'Playing Devil's Advocate' mean when a colleague says it before critiquing your plan?",
+    "choices": [
+      "Ending the meeting early",
+      "Agreeing with every slide automatically",
+      "Intentionally challenging the proposal from an opposing angle to stress-test blind spots — not out of personal hostility",
+      "Trying to sabotage the project secretly"
+    ],
+    "answer": 2,
+    "explain": "Devil's Advocate คือการสวมบทคนค้านเพื่อช่วยทดสอบจุดอ่อนและมุมอับของแผนงานก่อนเอาไปใช้จริง",
+    "vocab": {
+      "word": "Devil's Advocate / Stress-test",
+      "meaning": "การสวมบทฝ่ายค้านเพื่อช่วยทดสอบความแข็งแกร่งของแผน"
+    }
+  },
+  {
+    "id": "dp_18",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "DIPLOMACY ENG",
+    "prompt": "After a production pipeline outage, what phrasing keeps a post-mortem 'blameless' and productive?",
+    "choices": [
+      "Let's never talk about this incident again.",
+      "Why didn't anyone stay awake at 3 AM?",
+      "Who wrote this terrible SQL query?",
+      "Let's trace where our validation gates and alerts missed this edge case so we can harden the system against it."
+    ],
+    "answer": 3,
+    "explain": "Blameless Post-Mortem โฟกัสที่ 'จุดอ่อนของระบบและด่านตรวจสอบ (Validation gates)' ไม่ใช่การหาแพะ ทำให้ทีมกล้ารายงานและแก้รากปัญหาจริง",
+    "vocab": {
+      "word": "Harden the system",
+      "meaning": "เสริมความแข็งแกร่งของระบบป้องกันความผิดพลาด"
+    }
+  },
+  {
+    "id": "dp_19",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "WORKPLACE ENG",
+    "prompt": "What does 'Low-hanging fruit' refer to when prioritizing a Data & ML roadmap?",
+    "choices": [
+      "The hardest multi-year research problem",
+      "Tasks that have zero business value",
+      "Free snacks in the office pantry",
+      "High-value, quick-win tasks requiring modest effort that build early momentum and stakeholder trust"
+    ],
+    "answer": 3,
+    "explain": "Low-hanging fruit คืองานที่เก็บเกี่ยวผลลัพธ์ได้เร็วและใช้แรงไม่เยอะ เหมาะทำเป็น Quick Win เพื่อสร้างความมั่นใจให้ผู้บริหารตั้งแต่ต้น",
+    "vocab": {
+      "word": "Low-hanging fruit / Quick win",
+      "meaning": "เป้าหมายที่ทำสำเร็จได้เร็วและเห็นผลชัดเจน"
+    }
+  },
+  {
+    "id": "dp_20",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "DIPLOMACY ENG",
+    "prompt": "Two departments argue over conflicting definitions of an 'Active Customer'. What is your strongest alignment move as Data lead?",
+    "choices": [
+      "Let each team use the same name for different formulas.",
+      "Hide both metrics from the dashboard.",
+      "Facilitate a short session to agree on one core metric definition — or explicitly label two distinct metrics (e.g., Trading Active vs. Login Active) so nobody misreads reports.",
+      "Silently pick whichever side is louder."
+    ],
+    "answer": 2,
+    "explain": "ถ้าตกลงนิยามเดียวไม่ได้ ให้ 'แยกชื่อเรียกให้ชัดเจน' เพื่อไม่ให้ชื่อเดียวกันมีความหมายสองแบบจนผู้บริหารอ่านรายงานสับสน",
+    "vocab": {
+      "word": "Facilitate alignment",
+      "meaning": "ช่วยประสานให้ทุกฝ่ายตกลงความเข้าใจตรงกัน"
+    }
+  },
+  {
+    "id": "dp_21",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "WORKPLACE ENG",
+    "prompt": "What does a colleague mean when they say 'I don't have the bandwidth for this right now'?",
+    "choices": [
+      "They lack the available time and mental capacity to take on additional work at the moment",
+      "They finished all their tasks early",
+      "They dislike the topic personally",
+      "Their office Wi-Fi router is unplugged"
+    ],
+    "answer": 0,
+    "explain": "Bandwidth ในภาษาออฟฟิศหมายถึง 'เวลาและกำลังงานที่ว่างพอจะรับงานเพิ่มได้'",
+    "vocab": {
+      "word": "Bandwidth",
+      "meaning": "เวลาและกำลังความสามารถที่เหลือพอรับงานเพิ่ม"
+    }
+  },
+  {
+    "id": "dp_22",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "VENDOR ENG",
+    "prompt": "Before signing off UAT with a vendor, why is documenting 'Exit Criteria' up front critical?",
+    "choices": [
+      "It defines objective pass/fail thresholds (data accuracy, latency, zero critical bugs) beforehand so sign-off isn't a subjective argument",
+      "It extends the project indefinitely",
+      "It lets the vendor skip SIT testing",
+      "It replaces all project documentation"
+    ],
+    "answer": 0,
+    "explain": "Exit Criteria คือกติกาชัดเจนที่ตกลงก่อนเริ่มเทสต์ว่าต้องผ่านเกณฑ์ไหนบ้างถึงจะเซ็นรับงาน ช่วยป้องกันการเถียงกันตอนปิดเฟส",
+    "vocab": {
+      "word": "Exit Criteria",
+      "meaning": "เกณฑ์มาตรฐานขั้นต่ำที่ต้องผ่านเพื่อปิดขั้นตอนงาน"
+    }
+  },
+  {
+    "id": "dp_23",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "DIPLOMACY ENG",
+    "prompt": "A peer casually adds an unapproved feature into your project mid-sprint ('Just a tiny tweak!'). Best boundary against Scope Creep?",
+    "choices": [
+      "Delete their message and pretend you missed it.",
+      "Fine, squeeze it in without testing.",
+      "No, your ideas are always bad.",
+      "Great idea — to protect our Friday launch, let's log it in the Phase 2 backlog so we can size and prioritize it properly."
+    ],
+    "answer": 3,
+    "explain": "รับไอเดียเชิงบวกแล้วโยนเข้า 'Phase 2 Backlog' เป็นท่ากัน Scope Creep ที่นุ่มนวลแต่คุมกำหนดส่งงานได้อยู่หมัด",
+    "vocab": {
+      "word": "Scope Creep / Backlog",
+      "meaning": "ขอบเขตงานบานปลาย / รายการงานที่รอจัดลำดับในเฟสถัดไป"
+    }
+  },
+  {
+    "id": "dp_24",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "WORKPLACE ENG",
+    "prompt": "What does 'Let's circle back on this' mean in a workplace discussion?",
+    "choices": [
+      "Walk in a circle around the office",
+      "Cancel the project forever",
+      "Approve the budget immediately",
+      "Return to revisit this topic later once more information or key decision-makers are available"
+    ],
+    "answer": 3,
+    "explain": "Circle back คือการขอ 'วนกลับมาคุยเรื่องนี้อีกครั้ง' ทีหลังเมื่อได้ข้อมูลครบขึ้นหรือมีคนตัดสินใจครบ",
+    "vocab": {
+      "word": "Circle back",
+      "meaning": "วนกลับมาติดตามหรือคุยประเด็นนี้อีกครั้งภายหลัง"
+    }
+  },
+  {
+    "id": "dp_25",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "DIPLOMACY ENG",
+    "prompt": "You need to escalate a stalled vendor dependency to senior leadership without sounding like you're merely complaining. Best framing?",
+    "choices": [
+      "Please do my job and fix the vendor.",
+      "Flagging an amber risk on API delivery: we've tried Options A and B; we need leadership alignment on Option C (revised date vs. interim CSV feed) by Thursday.",
+      "Everything is green — no issues at all!",
+      "The vendor is awful and ruining everything!"
+    ],
+    "answer": 1,
+    "explain": "การ Escalate แบบมืออาชีพต้องมาพร้อม: สถานะความเสี่ยง, สิ่งที่ลองแก้ไปแล้ว, และ 'ทางเลือกให้ผู้บริหารตัดสินใจพร้อมเส้นตาย'",
+    "vocab": {
+      "word": "Escalate with options",
+      "meaning": "ยกระดับปัญหาถึงผู้บริหารพร้อมเสนอทางเลือกตัดสินใจ"
+    }
+  },
+  {
+    "id": "dp_26",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "WORKPLACE ENG",
+    "prompt": "In project governance, what is the purpose of a 'RACI Matrix'?",
+    "choices": [
+      "Calculates server memory usage",
+      "Clarifies exactly who is Responsible, Accountable, Consulted, and Informed for each deliverable so tasks don't fall through the cracks",
+      "Measures SQL query speed",
+      "Ranks employee performance bonuses"
+    ],
+    "answer": 1,
+    "explain": "RACI ช่วยปิดจุดบอดเรื่อง 'เกี่ยงกันทำหรือทำซ้ำซ้อน' โดยเฉพาะช่อง A (Accountable) ที่ต้องมีเจ้าของตัดสินใจคนเดียวชัดเจน",
+    "vocab": {
+      "word": "Fall through the cracks",
+      "meaning": "ตกหล่นไม่มีคนรับผิดชอบ"
+    }
+  },
+  {
+    "id": "dp_27",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "NEGOTIATION ENG",
+    "prompt": "In negotiation theory, why should you always know your 'BATNA' before entering a vendor contract renewal?",
+    "choices": [
+      "It forces you to accept the vendor's first quote",
+      "It eliminates the need for a written contract",
+      "Knowing your Best Alternative To a Negotiated Agreement gives you real leverage and prevents accepting a bad deal out of fear",
+      "It guarantees a 90% discount automatically"
+    ],
+    "answer": 2,
+    "explain": "BATNA คือแผนสำรองที่ดีที่สุดหากเจรจาไม่ลงตัว การมีทางเลือกสำรองในมือทำให้เรามีอำนาจต่อรองและไม่จำใจเซ็นสัญญาที่เสียเปรียบ",
+    "vocab": {
+      "word": "BATNA / Leverage",
+      "meaning": "ทางเลือกสำรองที่ดีที่สุด / อำนาจในการต่อรอง"
+    }
+  },
+  {
+    "id": "dp_28",
+    "cat": "diplomacy",
+    "lang": "en",
+    "tag": "DIPLOMACY ENG",
+    "prompt": "How do you close a complex multi-team meeting so everyone leaves with crystal-clear accountability?",
+    "choices": [
+      "Before we wrap, let me confirm our 3 action items, each owner, and next Tuesday's check-in — did I miss anything?",
+      "Okay, bye everyone!",
+      "Let's figure out who does what next month.",
+      "Hope everyone took good notes!"
+    ],
+    "answer": 0,
+    "explain": "การปิดประชุมด้วยการทวน Action Items, เจ้าของงาน และวันติดตามผล ('Before we wrap...') ช่วยล็อกความรับผิดชอบทันทีก่อนทุกคนออกจากห้อง",
+    "vocab": {
+      "word": "Before we wrap / Action items",
+      "meaning": "ก่อนจบการประชุม / รายการงานที่ต้องดำเนินการต่อ"
+    }
+  }
+]

@@ -1,0 +1,834 @@
+[
+  {
+    "id": "sm_17",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "STATS ไทย",
+    "prompt": "Central Limit Theorem (CLT) บอกว่าเมื่อสุ่มตัวอย่างขนาดใหญ่พอ ค่าเฉลี่ยของกลุ่มตัวอย่างจะมีแนวโน้มกระจายตัวแบบใด?",
+    "promptEn": "According to the Central Limit Theorem (CLT), what distribution does the sample mean approach as sample size grows?",
+    "choices": [
+      "Exponential Distribution เสมอ",
+      "Uniform Distribution เสมอ",
+      "Normal Distribution แม้ข้อมูลต้นทางจะไม่ได้เป็นระฆังคว่ำก็ตาม",
+      "ต้องเป็นข้อมูลที่มีค่าบวกเท่านั้นถึงใช้ได้"
+    ],
+    "choicesEn": [
+      "Always an Exponential distribution",
+      "Always a Uniform distribution",
+      "A Normal distribution, even if the underlying population is skewed",
+      "Only valid when raw data is already normal"
+    ],
+    "answer": 2,
+    "explain": "CLT เป็นหัวใจของสถิติอนุมาน: เมื่อขนาดตัวอย่างใหญ่พอ การกระจายตัวของ Sample Mean จะเข้าใกล้ Normal Distribution",
+    "vocab": {
+      "word": "Central Limit Theorem",
+      "meaning": "ทฤษฎีบทขีดจำกัดกลาง"
+    }
+  },
+  {
+    "id": "sm_18",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "STATS ไทย",
+    "prompt": "ช่วงความเชื่อมั่น 95% Confidence Interval ของค่าเฉลี่ย หมายความว่าอย่างไรในมุม Frequentist?",
+    "promptEn": "Under Frequentist statistics, what does a 95% Confidence Interval for a mean actually signify?",
+    "choices": [
+      "ข้อมูล 95% ของลูกค้าทั้งหมดตกอยู่ในช่วงนี้",
+      "มีโอกาส 95% ที่โมเดลไม่มีบั๊ก",
+      "หากสุ่มตัวอย่างและสร้างช่วงแบบนี้ซ้ำหลายๆ ครั้ง ประมาณ 95% ของช่วงที่ได้จะครอบคลุมค่าจริงของประชากร",
+      "ค่าเฉลี่ยจะขยับขึ้นลงไม่เกิน 5% ในปีหน้า"
+    ],
+    "choicesEn": [
+      "95% of individual customer rows fall inside the interval",
+      "95% chance the code has no bugs",
+      "If we repeat sampling and build intervals, about 95% of them will contain the true population parameter",
+      "The mean cannot change by more than 5% next year"
+    ],
+    "answer": 2,
+    "explain": "95% CI สะท้อนความน่าเชื่อถือของ 'กระบวนการสร้างช่วง' เมื่อทำซ้ำ ไม่ใช่สัดส่วนของข้อมูลรายบุคคลที่ตกอยู่ในช่วงนั้น",
+    "vocab": {
+      "word": "Confidence Interval",
+      "meaning": "ช่วงความเชื่อมั่นทางสถิติ"
+    }
+  },
+  {
+    "id": "sm_19",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "STATS ไทย",
+    "prompt": "หากรัน A/B Test เปรียบเทียบ 20 ฟีเจอร์พร้อมกันที่ alpha = 0.05 โดยไม่ปรับเกณฑ์ จะเกิดปัญหาอะไร?",
+    "promptEn": "What risk arises if you test 20 metrics simultaneously at alpha = 0.05 without adjustment?",
+    "choices": [
+      "Multiple Testing Problem — มีโอกาสสูงมากที่จะเจอ False Positive โดยบังเอิญอย่างน้อย 1 ตัว",
+      "p-value จะเป็นศูนย์ทั้งหมด",
+      "โมเดลจะเกิด Underfitting",
+      "กลุ่มตัวอย่างจะใหญ่ขึ้นเองอัตโนมัติ"
+    ],
+    "choicesEn": [
+      "Multiple Testing Problem — high chance of at least one false positive purely by luck",
+      "All p-values drop to zero",
+      "The model suffers underfitting",
+      "Sample size doubles automatically"
+    ],
+    "answer": 0,
+    "explain": "การเทสต์หลายข้อพร้อมกันเพิ่มโอกาสฟลุคเจอผลลวง ควรคุมด้วย Bonferroni Correction หรือ False Discovery Rate (FDR)",
+    "vocab": {
+      "word": "Multiple Testing Problem",
+      "meaning": "ปัญหาโอกาสเกิดผลบวกลวงพุ่งสูงเมื่อทดสอบหลายสมมติฐานพร้อมกัน"
+    }
+  },
+  {
+    "id": "sm_20",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "STATS ไทย",
+    "prompt": "ใน Linear/Logistic Regression หากตัวแปรต้น 2 ตัวสัมพันธ์กันสูงมาก (Multicollinearity, VIF สูง) จะส่งผลอย่างไร?",
+    "promptEn": "In Linear or Logistic Regression, what happens when two predictors exhibit severe multicollinearity (high VIF)?",
+    "choices": [
+      "R-squared จะกลายเป็นค่าลบเสมอ",
+      "ค่าสัมประสิทธิ์ (Coefficients) แกว่งไม่เสถียรและตีความผลของแต่ละตัวแปรเพี้ยน",
+      "รันโมเดลไม่ได้ในทุกภาษาโปรแกรม",
+      "ข้อมูลทั้งหมดจะถูกแปลงเป็นเลขศูนย์"
+    ],
+    "choicesEn": [
+      "R-squared always turns negative",
+      "Coefficient estimates become unstable and hard to interpret reliably",
+      "The regression fails to run in any language",
+      "All input values become zero"
+    ],
+    "answer": 1,
+    "explain": "Multicollinearity ทำให้โมเดลแยกไม่ออกว่าผลมาจากตัวแปรไหน ส่งผลให้ค่า Beta แกว่งและ Standard Error บวม (เช็กได้ด้วย VIF)",
+    "vocab": {
+      "word": "Multicollinearity / VIF",
+      "meaning": "ภาวะตัวแปรอิสระสัมพันธ์กันเองสูง / ดัชนีวัดความสัมพันธ์ร่วม"
+    }
+  },
+  {
+    "id": "sm_21",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "XGBOOST ไทย",
+    "prompt": "ความต่างหลักระหว่าง Bagging (เช่น Random Forest) กับ Boosting (เช่น XGBoost/LightGBM) คือข้อใด?",
+    "promptEn": "What is the core architectural difference between Bagging (Random Forest) and Boosting (XGBoost/LightGBM)?",
+    "choices": [
+      "Bagging เทรนต้นไม้ขนานกันเพื่อลด Variance ส่วน Boosting เทรนต่อคิวทีละต้นเพื่อแก้ Error ของต้นก่อนหน้า (ลด Bias)",
+      "Random Forest เร็วและแม่นกว่า Boosting ในทุกโจทย์",
+      "Boosting เทรนต้นไม้ทุกต้นพร้อมกันโดยไม่ดูผลกันและกัน",
+      "Bagging ใช้ได้เฉพาะข้อมูลข้อความ"
+    ],
+    "choicesEn": [
+      "Bagging trains parallel trees to cut variance; Boosting builds sequential trees fixing prior residuals to cut bias",
+      "Random Forest outperforms Boosting on every dataset",
+      "Boosting builds independent trees simultaneously",
+      "Bagging only works on text data"
+    ],
+    "answer": 0,
+    "explain": "Bagging เน้นสร้างต้นไม้อิสระหลายต้นแล้วเฉลี่ย (ลด Variance) ส่วน Boosting สร้างทีละต้นแก้จุดผิดพลาด (Residuals) ต่อเนื่อง",
+    "vocab": {
+      "word": "Residuals",
+      "meaning": "ค่าความคลาดเคลื่อนที่เหลือจากการทายของต้นไม้ก่อนหน้า"
+    }
+  },
+  {
+    "id": "sm_22",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "LIGHTGBM ไทย",
+    "prompt": "ทำไม LightGBM ถึงมักเทรนบนข้อมูลขนาดใหญ่ได้เร็วกว่า XGBoost แบบดั้งเดิม?",
+    "promptEn": "Why does LightGBM often train faster than classic depth-wise XGBoost on large tabular datasets?",
+    "choices": [
+      "เพราะ LightGBM ไม่ใช้ต้นไม้ตัดสินใจ",
+      "ใช้ Histogram-based splitting ร่วมกับการแตกต้นไม้แบบ Leaf-wise (เลือกแตกใบที่ลด Loss มากสุดก่อน)",
+      "เพราะ LightGBM ลบข้อมูล 90% ทิ้งก่อนเทรน",
+      "เพราะ LightGBM ไม่รองรับตัวแปรตัวเลข"
+    ],
+    "choicesEn": [
+      "It does not use decision trees",
+      "It uses histogram-based binning and leaf-wise tree growth targeting the biggest loss reduction",
+      "It randomly drops 90% of training rows",
+      "It ignores numeric columns"
+    ],
+    "answer": 1,
+    "explain": "LightGBM จัดกลุ่มค่าลงถัง (Histogram) และแตกใบแบบ Leaf-wise จึงไวมาก แต่ต้องระวังคุม num_leaves ไม่ให้ Overfit บนข้อมูลเล็ก",
+    "vocab": {
+      "word": "Leaf-wise Growth",
+      "meaning": "การแตกต้นไม้โดยเลือกใบที่ลดความผิดพลาดได้มากที่สุดก่อน"
+    }
+  },
+  {
+    "id": "sm_23",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "XGBOOST ไทย",
+    "prompt": "ใน XGBoost พารามิเตอร์ `colsample_bytree` และ `subsample` ช่วยเรื่องอะไรเป็นหลัก?",
+    "promptEn": "In XGBoost, what is the main benefit of tuning `colsample_bytree` and `subsample` below 1.0?",
+    "choices": [
+      "เพิ่มขนาดไฟล์โมเดลให้ใหญ่ขึ้น",
+      "ปิดการทำงานของ Learning Rate",
+      "บังคับให้โมเดลใช้ทุก Feature ในทุก Split",
+      "สุ่มเลือกบางแถวและบางคอลัมน์ในแต่ละต้น ช่วยลด Overfitting และทำให้ต้นไม้หลากหลายขึ้น"
+    ],
+    "choicesEn": [
+      "Makes the saved model file larger",
+      "Disables the learning rate",
+      "Forces every tree to split on all columns",
+      "Subsampling rows and features per tree reduces overfitting and decorrelates trees"
+    ],
+    "answer": 3,
+    "explain": "การสุ่มแถว (subsample) และสุ่มคอลัมน์ (colsample_bytree) ทำงานคล้ายหลัก Random Forest ช่วยลดการพึ่ง Feature เดิมซ้ำๆ",
+    "vocab": {
+      "word": "Decorrelate trees",
+      "meaning": "ลดความคล้ายคลึงกันระหว่างต้นไม้แต่ละต้น"
+    }
+  },
+  {
+    "id": "sm_24",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "ทำไมการใช้ Target Encoding (แทนหมวดหมู่ด้วยค่าเฉลี่ย Target) กับข้อมูลทั้งก้อนก่อนทำ Cross-Validation จึงอันตราย?",
+    "promptEn": "Why is computing Target Encoding on the full dataset before cross-validation a serious pitfall?",
+    "choices": [
+      "ทำให้จำนวนแถวเพิ่มขึ้นสองเท่า",
+      "Target Encoding ใช้ไม่ได้กับ XGBoost",
+      "ทำให้ไฟล์ CSV เปิดใน Excel ไม่ได้",
+      "เกิด Target Leakage เพราะค่าเฉลี่ยคำตอบฝั่ง Validation แอบเข้าไปอยู่ใน Feature ตอนเทรน"
+    ],
+    "choicesEn": [
+      "It doubles the row count",
+      "XGBoost cannot read numeric encoded columns",
+      "It breaks CSV formatting",
+      "Target Leakage — validation labels leak into training features, inflating CV scores artificially"
+    ],
+    "answer": 3,
+    "explain": "ต้องคำนวณ Target Encoding ภายในแต่ละ Fold (Out-of-Fold) เท่านั้น เพื่อไม่ให้คำตอบของฝั่ง Validation รั่วเข้ามาหลอกคะแนน",
+    "vocab": {
+      "word": "Target Leakage",
+      "meaning": "การรั่วไหลของข้อมูลคำตอบ (Label) เข้าไปอยู่ในตัวแปรต้น"
+    }
+  },
+  {
+    "id": "sm_25",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "ในโมเดลทำนายความน่าจะเป็น (เช่น โอกาสลูกค้า Churn หรือผิดนัดชำระ) ทำไมเรื่อง 'Probability Calibration' ถึงสำคัญ?",
+    "promptEn": "Why does Probability Calibration matter for risk or CLTV models using predicted probabilities?",
+    "choices": [
+      "เพื่อให้ค่า 0.70 ที่โมเดลทาย หมายถึงเหตุการณ์เกิดขึ้นจริงราว 70% ใช้คูณคำนวณมูลค่าเงิน (Expected Value) ได้แม่น",
+      "เพื่อให้โมเดลไม่ต้องใช้ Validation Set",
+      "เพื่อลบ Outliers ออกจากตาราง",
+      "เพื่อให้ค่า ROC-AUC พุ่งเป็น 1.0 เสมอ"
+    ],
+    "choicesEn": [
+      "So a predicted 0.70 truly corresponds to ~70% observed frequency, making expected-value math reliable",
+      "It eliminates validation sets",
+      "It removes outliers automatically",
+      "It forces ROC-AUC to 1.0"
+    ],
+    "answer": 0,
+    "explain": "โมเดล Tree มักจัดอันดับเก่ง (AUC สูง) แต่ค่าความน่าจะเป็นอาจเบี้ยว ต้องทำ Calibration (เช่น Platt / Isotonic) และวัดด้วย Brier Score ก่อนเอาไปคูณเงิน",
+    "vocab": {
+      "word": "Probability Calibration",
+      "meaning": "การปรับเทียบค่าความน่าจะเป็นให้ตรงกับอัตราการเกิดจริง"
+    }
+  },
+  {
+    "id": "sm_26",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "CAUSAL ML ไทย",
+    "prompt": "ใน Causal Inference / Uplift Modeling ความต่างระหว่าง T-Learner กับ S-Learner คืออะไร?",
+    "promptEn": "In Uplift Modeling, how does a T-Learner differ from an S-Learner?",
+    "choices": [
+      "T-Learner แยกเทรน 2 โมเดล (กลุ่มได้โปร vs ไม่ได้โปร) แล้วเอาผลมาลบกัน ส่วน S-Learner เทรนโมเดลเดียวโดยใส่ตัวแปร Treatment เป็น Feature",
+      "S-Learner ไม่ต้องใช้กลุ่มควบคุม (Control Group)",
+      "T-Learner ใช้ได้เฉพาะข้อความ ส่วน S-Learner ใช้เฉพาะรูปภาพ",
+      "T-Learner ไม่สามารถใช้กับ LightGBM ได้"
+    ],
+    "choicesEn": [
+      "T-Learner trains two separate models (treated vs. control) and subtracts predictions; S-Learner fits one model with treatment as a feature",
+      "S-Learner requires no control group",
+      "T-Learner is for text; S-Learner is for images",
+      "T-Learner cannot use LightGBM"
+    ],
+    "answer": 0,
+    "explain": "S-Learner (Single) เสี่ยงที่ต้นไม้จะเมินคอลัมน์ Treatment ถ้าผลเบา ส่วน T-Learner (Two) แยกโมเดลชัดเจนแต่ต้องระวังถ้ากลุ่มหนึ่งข้อมูลน้อย",
+    "vocab": {
+      "word": "Treatment vs. Control",
+      "meaning": "กลุ่มที่ได้รับมาตรการ/แคมเปญ vs กลุ่มควบคุม"
+    }
+  },
+  {
+    "id": "sm_27",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "CAUSAL ไทย",
+    "prompt": "สมมติฐานสำคัญที่สุดของวิธี Difference-in-Differences (DiD) ในการวัดผลแคมเปญคือข้อใด?",
+    "promptEn": "What is the key identifying assumption behind Difference-in-Differences (DiD)?",
+    "choices": [
+      "ทั้งสองกลุ่มต้องมีรายได้เฉลี่ยเท่ากันเป๊ะตั้งแต่วันแรก",
+      "ต้องเก็บข้อมูลย้อนหลังอย่างน้อย 50 ปี",
+      "ห้ามมีตัวแปรฤดูกาลในข้อมูล",
+      "Parallel Trends — หากไม่มีแคมเปญ กลุ่มทดลองและกลุ่มควบคุมจะมีแนวโน้มเปลี่ยนแปลงขนานกันไป"
+    ],
+    "choicesEn": [
+      "Both groups must start at the exact same baseline level",
+      "Requires at least 50 years of history",
+      "Seasonality must not exist",
+      "Parallel Trends — absent treatment, both groups would have followed the same trajectory over time"
+    ],
+    "answer": 3,
+    "explain": "DiD ยอมให้ค่าตั้งต้นของสองกลุ่มต่างกันได้ แต่แนวโน้มก่อนเริ่มแคมเปญต้องขนานกัน (Parallel Trends) ถึงจะสรุปผลเชิงสาเหตุได้น่าเชื่อถือ",
+    "vocab": {
+      "word": "Parallel Trends",
+      "meaning": "สมมติฐานแนวโน้มคู่ขนานระหว่างกลุ่มทดลองและกลุ่มควบคุม"
+    }
+  },
+  {
+    "id": "sm_28",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "CAUSAL ไทย",
+    "prompt": "ใน Causal DAG ทำไมการควบคุมตัวแปรที่เป็น 'Collider' (ตัวแปรที่เป็นผลลัพธ์ร่วมของทั้งเหตุและผล) ถึงเป็นกับดัก?",
+    "promptEn": "In Causal DAGs, why is conditioning on a 'Collider' variable a classic mistake?",
+    "choices": [
+      "มันช่วยลด Selection Bias ได้ 100%",
+      "มันทำให้ขนาดตัวอย่างเพิ่มขึ้น",
+      "มันจะเปิดเส้นทางลวงและสร้างความสัมพันธ์ปลอม (Collider Bias) ทั้งที่สองฝั่งไม่ได้เป็นเหตุเป็นผลกัน",
+      "มันทำให้คำนวณค่าเฉลี่ยไม่ได้"
+    ],
+    "choicesEn": [
+      "It eliminates selection bias completely",
+      "It increases sample size",
+      "Conditioning on a collider opens a spurious path (Collider Bias) between unrelated causes",
+      "It prevents computing a mean"
+    ],
+    "answer": 2,
+    "explain": "ต่างจาก Confounder ที่ต้องคุม แต่ Collider ห้ามคุมหรือ Filter (เช่น คัดเฉพาะคนเก่งมากหรือลูกค้าที่ยังอยู่) เพราะจะสร้างความสัมพันธ์หลอกตา",
+    "vocab": {
+      "word": "Collider Bias",
+      "meaning": "อคติที่เกิดจากการควบคุมหรือคัดกรองด้วยตัวแปรผลลัพธ์ร่วม"
+    }
+  },
+  {
+    "id": "sm_29",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "CAUSAL ไทย",
+    "prompt": "ความต่างระหว่าง ATE (Average Treatment Effect) กับ CATE (Conditional ATE) ในงานการตลาดคืออะไร?",
+    "promptEn": "In marketing causal analysis, how does CATE differ from ATE?",
+    "choices": [
+      "ทั้งสองคำใช้แทนกันได้ทุกกรณี",
+      "ATE คือผลเฉลี่ยของแคมเปญทั้งประชากร ส่วน CATE คือผลเฉพาะเจาะจงตามคุณสมบัติรายบุคคลหรือกลุ่มย่อย",
+      "ATE แม่นกว่า CATE เสมอ",
+      "CATE ไม่สามารถใช้จัดอันดับลูกค้าได้"
+    ],
+    "choicesEn": [
+      "Both terms are identical",
+      "ATE is the overall population average effect; CATE estimates personalized effects conditional on customer features",
+      "ATE is always more accurate than CATE",
+      "CATE cannot rank customers"
+    ],
+    "answer": 1,
+    "explain": "การทำ Uplift Modeling คือการประมาณค่า CATE เพื่อรู้ว่าแคมเปญสร้างแรงยก (Lift) ให้ลูกค้าแต่ละโปรไฟล์มากน้อยต่างกันแค่ไหน",
+    "vocab": {
+      "word": "CATE (Conditional ATE)",
+      "meaning": "ผลกระทบเชิงสาเหตุแบบเฉพาะเจาะจงตามคุณสมบัติรายบุคคล"
+    }
+  },
+  {
+    "id": "sm_30",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "CAUSAL ไทย",
+    "prompt": "ใน Propensity Score Matching (PSM) เงื่อนไข 'Positivity / Overlap' หมายถึงอะไร?",
+    "promptEn": "In Propensity Score Matching (PSM), what does the 'Overlap (Positivity)' assumption require?",
+    "choices": [
+      "ค่า Propensity Score ต้องเท่ากับ 1.0 ทุกคน",
+      "ลูกค้าทุกโปรไฟล์ต้องมีโอกาส (0 < p < 1) ที่จะอยู่ในทั้งกลุ่มได้โปรและไม่ได้โปร เพื่อจับคู่เทียบกันได้",
+      "กลุ่มได้โปรต้องมีจำนวนมากกว่ากลุ่มควบคุม 10 เท่า",
+      "ห้ามใช้ข้อมูลอายุหรือรายได้ในการคำนวณ"
+    ],
+    "choicesEn": [
+      "Every score must equal 1.0",
+      "Every customer profile must have a non-zero chance of being either treated or untreated (0 < p < 1) so valid matches exist",
+      "Treated group must be 10x larger",
+      "Demographics must be excluded"
+    ],
+    "answer": 1,
+    "explain": "ถ้าลูกค้ากลุ่ม VIP ทุกคนได้โปร 100% (ไม่มีใครในกลุ่มควบคุมให้เทียบเลย) จะขาด Overlap และ PSM จะประมาณผลในกลุ่มนั้นไม่ได้",
+    "vocab": {
+      "word": "Overlap / Positivity",
+      "meaning": "ความซ้อนทับของโอกาสการได้รับมาตรการระหว่างสองกลุ่ม"
+    }
+  },
+  {
+    "id": "sm_31",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "MLOPS ไทย",
+    "prompt": "ความต่างระหว่าง 'Data Drift' กับ 'Concept Drift' บนระบบ Production คือข้อใด?",
+    "promptEn": "In production MLOps, how does Concept Drift differ from Data Drift?",
+    "choices": [
+      "Data Drift คือการกระจายตัว Input เปลี่ยน ส่วน Concept Drift คือความสัมพันธ์ระหว่าง Input กับ Target (กฎของโลก) เปลี่ยนไป",
+      "ทั้งสองอย่างหมายถึงเซิร์ฟเวอร์ล่ม",
+      "Concept Drift แก้ได้ด้วยการเพิ่ม RAM",
+      "Data Drift เกิดเฉพาะกับไฟล์รูปภาพ"
+    ],
+    "choicesEn": [
+      "Data Drift shifts input feature distributions; Concept Drift changes the underlying relationship between inputs and the target",
+      "Both mean server downtime",
+      "Concept Drift is fixed by adding RAM",
+      "Data Drift only occurs in computer vision"
+    ],
+    "answer": 0,
+    "explain": "เช่น พฤติกรรมลูกค้าเปลี่ยนหลังคู่แข่งออกแอปใหม่ ทำให้ Feature เดิมไม่ทำนาย Churn เหมือนเก่า นี่คือ Concept Drift ที่ต้อง Retrain ใหม่",
+    "vocab": {
+      "word": "Concept Drift",
+      "meaning": "ความสัมพันธ์ระหว่างปัจจัยต้นกับผลลัพธ์เปลี่ยนไปตามกาลเวลา"
+    }
+  },
+  {
+    "id": "sm_32",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "MLOPS ไทย",
+    "prompt": "ก่อนปล่อยโมเดลใหม่แทนตัวเก่าในระบบการเงิน ทำไมนิยมทำ 'Shadow Deployment' ก่อน?",
+    "promptEn": "Why do financial data teams often run a 'Shadow Deployment' before switching live traffic to a new ML model?",
+    "choices": [
+      "เพื่อซ่อนโค้ดไม่ให้ทีม Security ตรวจสอบ",
+      "เพื่อข้ามขั้นตอนการทำ UAT",
+      "เพื่อปิดระบบ Logging ลดค่า Cloud",
+      "ให้โมเดลใหม่รับข้อมูลจริงคู่ขนานเพื่อตรวจ Latency และผลทาย โดยยังไม่ส่งผลกระทบกับลูกค้าจริง"
+    ],
+    "choicesEn": [
+      "To hide code from security audits",
+      "To bypass UAT permanently",
+      "To turn off logging and save costs",
+      "The new model scores live traffic in parallel to verify latency and outputs without impacting actual customers"
+    ],
+    "answer": 3,
+    "explain": "Shadow Mode ช่วยพิสูจน์ว่าโมเดลและ Pipeline รับโหลดจริงได้และไม่พ่นค่าเพี้ยน ก่อนค่อยๆ ทยอยปล่อยจริงแบบ Canary Release",
+    "vocab": {
+      "word": "Shadow Deployment",
+      "meaning": "การรันโมเดลใหม่คู่ขนานกับข้อมูลจริงโดยยังไม่ส่งผลต่อผู้ใช้"
+    }
+  },
+  {
+    "id": "sm_33",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "DATA ENG ไทย",
+    "prompt": "บน AWS Data Lake (S3 + Athena) ทำไมการเก็บข้อมูลเป็นไฟล์ Parquet แทน CSV ถึงประหยัดเงินและคิวรีเร็วกว่ามาก?",
+    "promptEn": "On an AWS S3 + Athena Data Lake, why does Apache Parquet dramatically cut query cost and latency compared to CSV?",
+    "choices": [
+      "Parquet เก็บแบบคอลัมน์ (Columnar) และบีบอัดได้ดี Athena จึงสแกนเฉพาะคอลัมน์ที่ SELECT ไม่ต้องอ่านทั้งแถว",
+      "Parquet ลบคอลัมน์วันที่ออกอัตโนมัติ",
+      "Athena ไม่รองรับไฟล์ CSV",
+      "Parquet ทำให้ข้อมูลไม่ต้องมี Schema"
+    ],
+    "choicesEn": [
+      "Parquet is columnar and highly compressed, letting Athena scan only selected columns instead of full rows",
+      "Parquet drops date columns automatically",
+      "Athena cannot read CSV files",
+      "Parquet removes schemas completely"
+    ],
+    "answer": 0,
+    "explain": "Athena คิดเงินตามปริมาณข้อมูลที่สแกน การใช้ Parquet + Partitioning (เช่น แยกตามปี/เดือน) ช่วยลดค่าสแกนได้หลายเท่าตัว",
+    "vocab": {
+      "word": "Columnar Storage",
+      "meaning": "การจัดเก็บข้อมูลแบบเรียงตามคอลัมน์เพื่อลดปริมาณการอ่าน"
+    }
+  },
+  {
+    "id": "sm_34",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "DATA ENG ไทย",
+    "prompt": "คุณสมบัติ 'Idempotency' ใน Data Pipeline (เช่น AWS Glue / ETL รายวัน) หมายถึงอะไรและสำคัญอย่างไร?",
+    "promptEn": "What does 'Idempotency' mean in a daily ETL data pipeline (e.g., AWS Glue), and why is it vital?",
+    "choices": [
+      "รันงานได้ครั้งเดียวในชีวิต ห้ามรันซ้ำเด็ดขาด",
+      "ลบฐานข้อมูลต้นทางทันทีหลังดึงเสร็จ",
+      "ประมวลผลข้อมูลแบบ Real-time ภายใน 1 มิลลิวินาที",
+      "รันงานวันที่เดิมซ้ำกี่รอบก็ได้ผลลัพธ์เดิมเป๊ะ ไม่เกิดแถวเบิ้ลหรือตัวเลขบวกซ้ำ"
+    ],
+    "choicesEn": [
+      "The job can only execute once ever",
+      "It deletes source tables after extraction",
+      "Processing finishes under 1 millisecond",
+      "Re-running the same job for a given date produces the exact same output with no duplicate rows"
+    ],
+    "answer": 3,
+    "explain": "เมื่อ Pipeline ล่มกลางทางแล้วต้อง Re-run การออกแบบให้ Idempotent (เช่น เขียนทับเฉพาะ Partition ของวันนั้น) จะป้องกันข้อมูลเบิ้ลได้ชัวร์",
+    "vocab": {
+      "word": "Idempotency",
+      "meaning": "คุณสมบัติที่ทำซ้ำกี่ครั้งก็ได้ผลลัพธ์คงเดิมไม่เบิ้ลซ้ำ"
+    }
+  },
+  {
+    "id": "sm_35",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "CLTV ไทย",
+    "prompt": "ในการคำนวณ Predictive CLTV ถ้าเผลอเอาลูกค้าที่เพิ่งสมัครใหม่ 1 เดือนมาตีความว่า 'Churn แล้ว' เพราะยังไม่ซื้อซ้ำ จะเจอปัญหาสถิติเรื่องใด?",
+    "promptEn": "In Predictive CLTV or Survival Analysis, what statistical issue occurs if newly acquired users haven't been observed long enough to churn?",
+    "choices": [
+      "Multicollinearity",
+      "Under-sampling",
+      "Log Transformation Error",
+      "Right Censoring — เรายังไม่เห็นเหตุการณ์สิ้นสุดจริงของลูกค้ากลุ่มนี้ ณ วันตัดยอด"
+    ],
+    "choicesEn": [
+      "Multicollinearity",
+      "Under-sampling",
+      "Log transformation error",
+      "Right Censoring — the churn event has not yet been observed by the cutoff date"
+    ],
+    "answer": 3,
+    "explain": "Right Censoring คือข้อมูลที่ยังไม่รู้ตอนจบ ณ วันปัจจุบัน ต้องใช้ Survival Analysis หรือโมเดล CLTV ที่จัดการช่วงเวลาสังเกตได้ถูกต้อง",
+    "vocab": {
+      "word": "Right Censoring",
+      "meaning": "ข้อมูลที่ยังไม่เกิดเหตุการณ์สิ้นสุด ณ วันที่ตัดยอดเก็บข้อมูล"
+    }
+  },
+  {
+    "id": "sm_36",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "XGBOOST ไทย",
+    "prompt": "ทำไม 'Permutation Feature Importance' บน Validation Set จึงมักน่าเชื่อถือกว่า Default Gain/Split Importance ของต้นไม้?",
+    "promptEn": "Why is Permutation Feature Importance on a validation set often more trustworthy than default tree split-count importance?",
+    "choices": [
+      "เพราะให้คะแนนเท่ากันทุก Feature",
+      "เพราะคำนวณได้โดยไม่ต้องมี Validation Set",
+      "เพราะไม่ต้องเทรนโมเดลก่อน",
+      "เพราะวัดผลกระทบจริงต่อคะแนนเมื่อสลับค่า Feature นั้นให้เละ ไม่ลำเอียงเข้าข้างตัวแปรที่มีค่าไม่ซ้ำเยอะ (High Cardinality)"
+    ],
+    "choicesEn": [
+      "It gives every feature an equal score",
+      "It requires no validation set",
+      "It works without training a model",
+      "It measures actual validation score drop when shuffling a feature, avoiding bias toward high-cardinality columns"
+    ],
+    "answer": 3,
+    "explain": "Split Importance มักให้คะแนนสูงเกินจริงกับตัวแปรต่อเนื่องหรือตัวแปรที่มีหมวดหมู่เยอะ Permutation Importance จึงสะท้อนคุณค่าจริงได้ดีกว่า",
+    "vocab": {
+      "word": "High Cardinality",
+      "meaning": "ตัวแปรที่มีจำนวนค่าที่ไม่ซ้ำกันสูงมาก"
+    }
+  },
+  {
+    "id": "sm_37",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "เทคนิค 'Early Stopping' ระหว่างเทรน Gradient Boosting ช่วยแก้ปัญหาอะไร?",
+    "promptEn": "What problem does 'Early Stopping' solve while training Gradient Boosting models?",
+    "choices": [
+      "ข้ามการแบ่ง Train/Test Split",
+      "หยุดเพิ่มต้นไม้ทันทีเมื่อคะแนนบน Validation Set ไม่ดีขึ้นต่อเนื่อง ป้องกัน Overfitting และประหยัดเวลา",
+      "หยุดเทรนตั้งแต่ต้นไม้ต้นแรกเสมอ",
+      "ลดจำนวนแถวใน Training Set ลงครึ่งหนึ่ง"
+    ],
+    "choicesEn": [
+      "Skips train/test splitting",
+      "Halts adding trees once validation loss stops improving, preventing overfitting and saving compute",
+      "Always stops after tree #1",
+      "Cuts training rows in half"
+    ],
+    "answer": 1,
+    "explain": "Early Stopping คอยดู Validation Metric ทุกรอบ พอเริ่มนิ่งหรือแย่ลงเกินจำนวนรอบที่ตั้ง (patience) ก็หยุดและเก็บจุดที่ดีที่สุดไว้",
+    "vocab": {
+      "word": "Early Stopping",
+      "meaning": "การหยุดเทรนก่อนครบกำหนดเมื่อผลบน Validation ไม่ดีขึ้นแล้ว"
+    }
+  },
+  {
+    "id": "sm_38",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "เมื่อคลาสเป้าหมายไม่สมดุล (Imbalanced) การปรับ `scale_pos_weight` ใน XGBoost มีผลอย่างไร?",
+    "promptEn": "On imbalanced classification tasks, what does setting `scale_pos_weight` in XGBoost do?",
+    "choices": [
+      "ลบข้อมูลคลาสปกติทิ้งทั้งหมด",
+      "ทำให้ความน่าจะเป็นที่ได้แม่นยำขึ้นโดยไม่ต้อง Calibrate",
+      "เปลี่ยนปัญหาเป็น Regression",
+      "เพิ่มน้ำหนักบทลงโทษเวลาทายคลาสบวก (กลุ่มน้อย) ผิด เพื่อให้โมเดลใส่ใจคลาสบวกมากขึ้น"
+    ],
+    "choicesEn": [
+      "Deletes all negative-class rows",
+      "Automatically calibrates raw probabilities",
+      "Turns the task into regression",
+      "Increases the loss penalty on minority positive-class errors so the model focuses more on catching positives"
+    ],
+    "answer": 3,
+    "explain": "scale_pos_weight ช่วยดัน Recall ของกลุ่มน้อยได้ดี แต่ระวังว่าค่า Probability ที่ออกมาจะถูกดันสูงเกินจริง ต้อง Calibrate ใหม่ถ้าเอาไปใช้เป็น %",
+    "vocab": {
+      "word": "Loss Penalty",
+      "meaning": "น้ำหนักบทลงโทษเมื่อโมเดลทายผิด"
+    }
+  },
+  {
+    "id": "sm_39",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "STATS ไทย",
+    "prompt": "ในข้อมูลยอดซื้อหรือขนาดพอร์ตที่เบ้ขวาจัด ทำไมบางครั้งเรานิยมทำ `log(1 + x)` ก่อนเข้าโมเดลเชิงเส้นหรือ Clustering?",
+    "promptEn": "Why do analysts often apply a `log(1 + x)` transform to heavily right-skewed monetary features before linear modeling or K-Means?",
+    "choices": [
+      "เพื่อเปลี่ยนค่าบวกเป็นค่าลบทั้งหมด",
+      "เพราะ log(0) มีค่าเท่ากับ 100",
+      "ช่วยบีบหางยาวของ Outliers ให้แคบลง ทำให้การกระจายตัวสมมาตรขึ้นและรองรับค่า x = 0 ได้ไม่ Error",
+      "เพื่อลดจำนวนคอลัมน์ในตาราง"
+    ],
+    "choicesEn": [
+      "To turn positive revenue negative",
+      "Because log(0) equals 100",
+      "It compresses extreme right-tail outliers toward symmetry while safely handling zeros",
+      "To reduce the number of columns"
+    ],
+    "answer": 2,
+    "explain": "Log1p ช่วยลดอิทธิพลของค่าโดดสุดโต่ง (เช่น ลูกค้าพอร์ตพันล้าน) ไม่ให้ดึงเส้น Regression หรือจุดศูนย์กลาง K-Means เพี้ยนไปหมด",
+    "vocab": {
+      "word": "Right-tail Outliers",
+      "meaning": "ค่าผิดปกติสูงสุดโต่งทางฝั่งขวาของกราฟ"
+    }
+  },
+  {
+    "id": "sm_40",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "STATS ไทย",
+    "prompt": "ในงาน A/B Testing การคำนวณ 'Statistical Power' (เช่น 80%) ก่อนเริ่มทดลอง มีไว้เพื่ออะไร?",
+    "promptEn": "Why do data teams run a 'Statistical Power' (e.g., 80%) calculation before launching an A/B test?",
+    "choices": [
+      "เพื่อการันตีว่าแคมเปญใหม่จะชนะแน่นอน",
+      "เพื่อคำนวณขนาดกลุ่มตัวอย่างขั้นต่ำที่ต้องใช้ ให้มีโอกาสตรวจจับผลต่างขนาดที่ต้องการ (MDE) ได้จริงโดยไม่ปล่อยหลุด",
+      "เพื่อลดค่า p-value ลงให้ต่ำกว่า 0.01",
+      "เพื่อปิดระบบสุ่มแบ่งกลุ่มลูกค้า"
+    ],
+    "choicesEn": [
+      "To guarantee the new variant wins",
+      "To determine the minimum sample size needed to reliably detect a meaningful effect size (MDE)",
+      "To force p-value below 0.01",
+      "To avoid randomizing users"
+    ],
+    "answer": 1,
+    "explain": "ถ้ากลุ่มตัวอย่างเล็กเกินไป (Underpowered) ต่อให้แคมเปญดีจริงก็อาจตรวจไม่เจอความต่างทางสถิติ Power Analysis ช่วยวางแผนจำนวนคนและวันรันล่วงหน้า",
+    "vocab": {
+      "word": "Minimum Detectable Effect (MDE)",
+      "meaning": "ขนาดความแตกต่างขั้นต่ำที่ต้องการตรวจจับให้เจอ"
+    }
+  },
+  {
+    "id": "sm_41",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "MLOPS ไทย",
+    "prompt": "ทำไมทีม Data Engineering & ML จึงนิยมใช้ Docker Container เวลาส่งโมเดลขึ้น AWS SageMaker / ECR?",
+    "promptEn": "Why do ML engineers package training and inference code inside Docker containers on AWS ECR / SageMaker?",
+    "choices": [
+      "ทำให้โมเดล XGBoost แม่นขึ้น 20% โดยอัตโนมัติ",
+      "ล็อกเวอร์ชัน OS, Python และไลบรารีให้เหมือนกันเป๊ะทุกเครื่อง จบปัญหา 'รันบนเครื่องฉันได้แต่ขึ้น Prod พัง'",
+      "ใช้แทนฐานข้อมูล SQL Server",
+      "ไม่ต้องเขียนโค้ด Python อีกต่อไป"
+    ],
+    "choicesEn": [
+      "Boosts XGBoost accuracy by 20% automatically",
+      "Locks OS, Python, and library dependencies consistently across environments, eliminating 'works on my machine' issues",
+      "Replaces relational databases",
+      "Eliminates Python coding"
+    ],
+    "answer": 1,
+    "explain": "Docker ช่วยสร้าง Reproducibility ให้สภาพแวดล้อมตอนพัฒนา ทดสอบ (SIT/UAT) และ Production ตรงกัน 100%",
+    "vocab": {
+      "word": "Reproducibility",
+      "meaning": "ความสามารถในการทำซ้ำให้ได้ผลลัพธ์เหมือนเดิมทุกสภาพแวดล้อม"
+    }
+  },
+  {
+    "id": "sm_42",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "DATA ENG ไทย",
+    "prompt": "'Data Contract' ระหว่างทีมต้นทาง (Upstream) กับทีม Data Lake มีประโยชน์หลักอย่างไร?",
+    "promptEn": "What is the primary role of a 'Data Contract' between upstream app teams and a Data Lake team?",
+    "choices": [
+      "ตกลง Schema, ชนิดข้อมูล, กฎคุณภาพ และ SLA ล่วงหน้า เพื่อไม่ให้การแก้แอปต้นทางทำ Pipeline และโมเดลปลายทางพังเงียบๆ",
+      "ใช้คำนวณโบนัสประจำปีของ Vendor",
+      "ปิดสิทธิ์ทีม Data ไม่ให้เข้าถึงข้อมูล",
+      "บังคับให้ทุกคนใช้ไฟล์ Excel แทนฐานข้อมูล"
+    ],
+    "choicesEn": [
+      "Defines agreed schemas, quality rules, and SLAs so upstream changes don't silently break downstream pipelines and ML models",
+      "Calculates annual vendor bonuses",
+      "Blocks data teams from reading tables",
+      "Forces everyone to use Excel instead of databases"
+    ],
+    "answer": 0,
+    "explain": "Data Contract ช่วยป้องกัน Schema Drift ที่จู่ๆ ต้นทางเปลี่ยนชื่อคอลัมน์หรือความหมายรหัสโดยไม่แจ้ง จนโมเดลบน Production ทายเพี้ยน",
+    "vocab": {
+      "word": "Schema Drift",
+      "meaning": "โครงสร้างตารางหรือชนิดข้อมูลเปลี่ยนไปจากเดิมโดยไม่คาดคิด"
+    }
+  },
+  {
+    "id": "sm_43",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "STATS ไทย",
+    "prompt": "ใน Bayes' Theorem ค่า 'Prior' และ 'Posterior' ต่างกันอย่างไร?",
+    "promptEn": "In Bayesian inference, how does the 'Prior' differ from the 'Posterior'?",
+    "choices": [
+      "Prior ใช้ได้เฉพาะข้อมูลการแพทย์",
+      "Prior คือความเชื่อตั้งต้นก่อนเห็นข้อมูลใหม่ ส่วน Posterior คือความน่าจะเป็นที่อัปเดตแล้วหลังนำหลักฐานใหม่มาคำนวณ",
+      "ทั้งสองค่าต้องบวกกันได้ 1 เสมอ",
+      "Prior คือข้อมูลในอนาคต ส่วน Posterior คือข้อมูลในอดีต"
+    ],
+    "choicesEn": [
+      "Prior only applies to medicine",
+      "Prior is your initial belief before seeing new data; Posterior is the updated probability after incorporating new evidence",
+      "Both must always sum to 1",
+      "Prior is future data; Posterior is past data"
+    ],
+    "answer": 1,
+    "explain": "หัวใจของ Bayesian คือการเอาความเชื่อตั้งต้น (Prior) มาปรับปรุงอย่างมีระบบเมื่อได้รับหลักฐานใหม่ (Likelihood) จนได้ Posterior",
+    "vocab": {
+      "word": "Bayesian Updating",
+      "meaning": "การปรับปรุงความน่าจะเป็นอย่างเป็นระบบเมื่อมีข้อมูลใหม่"
+    }
+  },
+  {
+    "id": "sm_44",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "ในงานจัดอันดับหุ้นหรือลูกค้าแนะนำ (Ranking / Top-K) Metric ใดสะท้อนคุณภาพลำดับด้านบนสุดได้ตรงจุดกว่า Accuracy?",
+    "promptEn": "For a stock-scoring or customer-ranking model where only the top-K picks matter, which metric is most suitable?",
+    "choices": [
+      "R-Squared",
+      "Overall Accuracy",
+      "NDCG@K หรือ Precision@K เพราะให้น้ำหนักความแม่นยำกับอันดับต้นๆ ที่ผู้ใช้หยิบไปใช้จริง",
+      "Mean Absolute Error (MAE)"
+    ],
+    "choicesEn": [
+      "R-Squared",
+      "Overall Accuracy",
+      "NDCG@K or Precision@K, because they prioritize accuracy at the top of the ranked list",
+      "Mean Absolute Error (MAE)"
+    ],
+    "answer": 2,
+    "explain": "งาน Ranking ไม่ได้สนอันดับที่ 500 แต่สนว่า 10–20 อันดับแรกที่เลือกมานั้นแม่นและเรียงตัวดีที่สุดแค่ไหน ซึ่ง NDCG@K และ Precision@K ตอบโจทย์ตรงๆ",
+    "vocab": {
+      "word": "NDCG@K",
+      "meaning": "ตัวชี้วัดคุณภาพการจัดอันดับโดยเน้นความสำคัญของอันดับต้นๆ"
+    }
+  },
+  {
+    "id": "sm_45",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "STATS ไทย",
+    "prompt": "ทำไม 'Spearman Rank Correlation' จึงเหมาะกับข้อมูลที่มีความสัมพันธ์แบบเพิ่มตามกันแต่ไม่เป็นเส้นตรง (Monotonic) และมี Outliers?",
+    "promptEn": "Why is Spearman Rank Correlation preferred over Pearson when a relationship is monotonic but non-linear with outliers?",
+    "choices": [
+      "เพราะคำนวณจาก 'ลำดับที่ (Ranks)' แทนค่าดิบ จึงทนต่อ Outliers และจับความสัมพันธ์แบบเส้นโค้งทิศทางเดียวได้",
+      "เพราะให้ค่าได้ตั้งแต่ 0 ถึง 100",
+      "เพราะไม่จำเป็นต้องมีข้อมูลมากกว่า 2 แถว",
+      "เพราะคำนวณได้เฉพาะข้อมูลที่เป็นข้อความ"
+    ],
+    "choicesEn": [
+      "It correlates ranks instead of raw values, making it robust to outliers and non-linear monotonic curves",
+      "It outputs values from 0 to 100",
+      "It needs fewer than 2 rows",
+      "It only works on text strings"
+    ],
+    "answer": 0,
+    "explain": "Pearson วัดเฉพาะความสัมพันธ์เชิงเส้นตรงและแพ้ Outliers หนัก ส่วน Spearman แปลงเป็นลำดับก่อน จึงทนทานกว่ามากในงาน Ranking",
+    "vocab": {
+      "word": "Monotonic Relationship",
+      "meaning": "ความสัมพันธ์ที่เคลื่อนไหวไปในทิศทางเดียวกันแม้ไม่เป็นเส้นตรง"
+    }
+  },
+  {
+    "id": "sm_46",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "ข้อเสียหลักของการใช้ One-Hot Encoding กับตัวแปรหมวดหมู่ที่มีค่าไม่ซ้ำกัน 5,000 ค่า (เช่น รหัสไปรษณีย์) ใน Tree Models คืออะไร?",
+    "promptEn": "What is the main drawback of One-Hot Encoding a 5,000-category column (like ZIP codes) for tree models?",
+    "choices": [
+      "Python ไม่สามารถสร้างคอลัมน์เกิน 100 คอลัมน์ได้",
+      "ลบข้อมูลตัวเลขอื่นทิ้งทั้งหมด",
+      "เกิดคอลัมน์มหาศาลที่ส่วนใหญ่เป็นศูนย์ (High Dimensionality / Sparsity) เทรนช้าและต้นไม้แตกได้ไม่มีประสิทธิภาพ",
+      "ทำให้โมเดลกลายเป็น Linear Regression"
+    ],
+    "choicesEn": [
+      "Python cannot hold over 100 columns",
+      "Deletes all numeric columns",
+      "Explodes dimensionality with sparse binary columns, slowing training and hurting tree splits",
+      "Turns the tree into linear regression"
+    ],
+    "answer": 2,
+    "explain": "สำหรับ High-Cardinality Categorical ใน Tree Models ควรใช้ Native Categorical Split (LightGBM/CatBoost) หรือ Out-of-Fold Target/Frequency Encoding แทน",
+    "vocab": {
+      "word": "Sparsity",
+      "meaning": "ความเบาบางของข้อมูลที่มีแต่เลขศูนย์เกือบทั้งหมด"
+    }
+  },
+  {
+    "id": "sm_47",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "CAUSAL ไทย",
+    "prompt": "ใน Causal Inference เครื่องมือ 'Instrumental Variable (IV)' ถูกนำมาใช้เมื่อเกิดสถานการณ์ใด?",
+    "promptEn": "In econometrics and causal inference, when do analysts turn to an 'Instrumental Variable (IV)'?",
+    "choices": [
+      "เมื่อข้อมูลสะอาดสมบูรณ์และรัน A/B Test ได้ง่าย",
+      "เมื่อไฟล์ CSV มีขนาดเล็กกว่า 1 MB",
+      "เมื่อต้องการทำ Feature Scaling",
+      "เมื่อมีตัวแปรกวนที่วัดค่าไม่ได้ (Unobserved Confounder) และทำ Random Experiment ไม่ได้ แต่มีตัวแปรภายนอกที่ส่งผลต่อ Treatment เท่านั้น"
+    ],
+    "choicesEn": [
+      "When clean A/B testing is trivial",
+      "When the CSV is under 1 MB",
+      "When scaling numeric features",
+      "When unobserved confounders exist and randomization isn't feasible, using an external variable that affects outcome only through treatment"
+    ],
+    "answer": 3,
+    "explain": "IV ช่วยแยกผลเชิงสาเหตุแม้จะมีตัวแปรกวนที่มองไม่เห็น แต่หาตัวแปรที่เข้าเงื่อนไข (ส่งผลต่อผลลัพธ์ผ่าน Treatment เท่านั้น) ได้ยากในโลกจริง",
+    "vocab": {
+      "word": "Unobserved Confounder",
+      "meaning": "ตัวแปรกวนที่ส่งผลต่อทั้งเหตุและผลแต่เราไม่มีข้อมูลเก็บไว้"
+    }
+  },
+  {
+    "id": "sm_48",
+    "cat": "stats_ml",
+    "lang": "th",
+    "tag": "ML ไทย",
+    "prompt": "ทำไมก่อนทำโมเดลซับซ้อน (เช่น Deep Learning หรือ Ensemble หลายชั้น) ควรสร้าง 'Simple Baseline Model' เสมอ?",
+    "promptEn": "Why is building a fast 'Simple Baseline Model' essential before investing in complex architectures?",
+    "choices": [
+      "เพื่อเป็นหมุดหมายเทียบ ROI ว่าโมเดลซับซ้อนสร้าง Lift เพิ่มคุ้มต้นทุนดูแลจริงไหม และช่วยเช็ก Pipeline ตั้งแต่ต้น",
+      "เพราะกฎของ AWS บังคับให้เทรน Logistic Regression ก่อนทุกครั้ง",
+      "เพื่อใช้แทนการทำ Data Cleaning",
+      "เพราะ Baseline ให้ความแม่นยำ 100% เสมอ"
+    ],
+    "choicesEn": [
+      "Sets an objective benchmark to judge whether complex models deliver worthwhile marginal lift and validates the pipeline early",
+      "AWS requires Logistic Regression first",
+      "It replaces data cleaning",
+      "Baselines always reach 100% accuracy"
+    ],
+    "answer": 0,
+    "explain": "Baseline ที่เรียบง่ายช่วยให้รู้ความยากจริงของโจทย์และเห็นชัดว่าความซับซ้อนที่เพิ่มเข้ามาสร้างมูลค่าธุรกิจคุ้มค่าหรือไม่",
+    "vocab": {
+      "word": "Benchmark / Baseline",
+      "meaning": "โมเดลฐานตั้งต้นสำหรับใช้วัดเทียบความคุ้มค่า"
+    }
+  }
+]

@@ -1,0 +1,458 @@
+[
+  {
+    "id": "pr_13",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'Everyone on LinkedIn is adopting this hype AI tool, so our bank MUST buy it immediately!' Spot the fallacy:",
+    "choices": [
+      "Base Rate Neglect",
+      "Straw Man",
+      "Bandwagon Fallacy — assuming popularity equals correctness or fit",
+      "Occam's Razor"
+    ],
+    "answer": 2,
+    "explain": "💥 เกราะแตก! Bandwagon Fallacy คือการแห่ตามกระแสเพราะเห็นคนอื่นทำกันเยอะ โดยไม่ดูความเหมาะสมกับบริบทเรา",
+    "vocab": {
+      "word": "Bandwagon Fallacy",
+      "meaning": "ตรรกะแห่ตามกระแสคนหมู่มาก"
+    }
+  },
+  {
+    "id": "pr_14",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'Our new forecasting formula is trustworthy because it has never been wrong — and we know it's never wrong because it's trustworthy!'",
+    "choices": [
+      "Ad Hominem",
+      "Circular Reasoning — using the conclusion as its own proof",
+      "False Dilemma",
+      "Slippery Slope"
+    ],
+    "answer": 1,
+    "explain": "💥 เกราะแตก! Circular Reasoning (ตรรกะวนรอบตัวเอง) คือการเอาข้อสรุปมาอ้างเป็นเหตุผลยืนยันตัวเองโดยไม่มีหลักฐานภายนอก",
+    "vocab": {
+      "word": "Circular Reasoning",
+      "meaning": "การให้เหตุผลวนเป็นวงกลม"
+    }
+  },
+  {
+    "id": "pr_15",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "You ask why the vendor missed 3 UAT milestones. They reply: 'Look how sleek our new logo and slide animations are!'",
+    "choices": [
+      "Sunk Cost Fallacy",
+      "Post Hoc",
+      "Red Herring — introducing an irrelevant distraction to derail the real issue",
+      "Survivorship Bias"
+    ],
+    "answer": 2,
+    "explain": "💥 เกราะแตก! Red Herring คือการโยนประเด็นอื่นที่ไม่เกี่ยวขึ้นมาเบี่ยงเบนความสนใจออกจากคำถามหลัก",
+    "vocab": {
+      "word": "Red Herring",
+      "meaning": "การเบี่ยงเบนประเด็นออกนอกเรื่อง"
+    }
+  },
+  {
+    "id": "pr_16",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'That famous tech billionaire said SQL is dead, so we must stop using SQL in our Data Warehouse tomorrow!'",
+    "choices": [
+      "Appeal to Authority — treating a famous name as proof without checking domain evidence",
+      "Equivocation",
+      "Hasty Generalization",
+      "Tu Quoque"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! Appeal to Authority คือการอ้างชื่อคนดังหรือตำแหน่งใหญ่มาปิดปาก โดยไม่ตรวจสอบข้อเท็จจริงและบริบทงาน",
+    "vocab": {
+      "word": "Appeal to Authority",
+      "meaning": "การอ้างผู้มีอำนาจหรือคนดังแทนหลักฐานจริง"
+    }
+  },
+  {
+    "id": "pr_17",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'Why should we fix our pipeline's data quality? Your team had a dashboard bug last year too!' Identify the deflection:",
+    "choices": [
+      "False Cause",
+      "Bandwagon",
+      "Tu Quoque ('You too!') — deflecting valid criticism by pointing at the critic's past mistake",
+      "Gambler's Fallacy"
+    ],
+    "answer": 2,
+    "explain": "💥 เกราะแตก! Tu Quoque คือการย้อนศรว่า 'ทีเธอก็เคยพลาดเหมือนกัน' เพื่อเลี่ยงไม่แก้ปัญหาที่อยู่ตรงหน้า",
+    "vocab": {
+      "word": "Tu Quoque",
+      "meaning": "ตรรกะย้อนศร (ทีคุณก็เคยทำผิดเหมือนกัน)"
+    }
+  },
+  {
+    "id": "pr_18",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'The roulette wheel landed on red 7 times in a row! Black is 100% DUE on the next spin!' What trap is this?",
+    "choices": [
+      "Confirmation Bias",
+      "Straw Man",
+      "Gambler's Fallacy — believing independent random events 'owe' a correction",
+      "Simpson's Paradox"
+    ],
+    "answer": 2,
+    "explain": "💥 เกราะแตก! Gambler's Fallacy คือการคิดว่าเหตุการณ์สุ่มที่เป็นอิสระต่อกันจะ 'ชดเชย' ให้ออกอีกฝั่งในตาถัดไป",
+    "vocab": {
+      "word": "Gambler's Fallacy",
+      "meaning": "ความเชื่อผิดๆ ของนักพนันว่าตาหน้าต้องออกตรงข้ามเพื่อชดเชย"
+    }
+  },
+  {
+    "id": "pr_19",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'We have run this manual Excel macro every Friday since 2009 — therefore it MUST be the best way!'",
+    "choices": [
+      "Red Herring",
+      "Appeal to Ignorance",
+      "Appeal to Tradition — assuming 'we always did it this way' proves it is optimal",
+      "False Dilemma"
+    ],
+    "answer": 2,
+    "explain": "💥 เกราะแตก! Appeal to Tradition คือการอ้างความเคยชินหรือวิธีเก่าแก่เป็นข้อพิสูจน์ว่าดีกว่า โดยไม่เทียบประสิทธิภาพปัจจุบัน",
+    "vocab": {
+      "word": "Appeal to Tradition",
+      "meaning": "การอ้างธรรมเนียมเดิมว่าต้องดีที่สุด"
+    }
+  },
+  {
+    "id": "pr_20",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "You show proof that the metric target was met. The critic says: 'Well, that doesn't count unless you also double profit in 3 days!'",
+    "choices": [
+      "Ad Hominem",
+      "Equivocation",
+      "Sunk Cost",
+      "Moving the Goalposts — changing success criteria after the original standard is met"
+    ],
+    "answer": 3,
+    "explain": "💥 เกราะแตก! Moving the Goalposts คือการขยับเกณฑ์ผ่านหนีไปเรื่อยๆ หลังอีกฝ่ายทำได้ตามข้อตกลงเดิมแล้ว (แก้ด้วย Written Sign-off Criteria)",
+    "vocab": {
+      "word": "Moving the Goalposts",
+      "meaning": "การแอบเปลี่ยนเกณฑ์ตัดสินหลังจากทำได้ตามเงื่อนไขเดิมแล้ว"
+    }
+  },
+  {
+    "id": "pr_21",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'No one has proven our new feature DOESN'T cause higher loyalty, so it must be working!' Spot the fallacy:",
+    "choices": [
+      "Bandwagon",
+      "Slippery Slope",
+      "Appeal to Ignorance (Shifting Burden of Proof) — lack of disproof is not proof",
+      "Post Hoc"
+    ],
+    "answer": 2,
+    "explain": "💥 เกราะแตก! การที่ยังไม่มีใครพิสูจน์ว่า 'ไม่จริง' ไม่ได้แปลว่ามัน 'จริง' ภาระการพิสูจน์ (Burden of Proof) อยู่ที่คนกล่าวอ้าง",
+    "vocab": {
+      "word": "Burden of Proof",
+      "meaning": "ภาระในการหาหลักฐานมาพิสูจน์ข้อกล่าวอ้าง"
+    }
+  },
+  {
+    "id": "pr_22",
+    "cat": "parry",
+    "lang": "th",
+    "tag": "🛡️ PARRY DATA TRAP",
+    "prompt": "กราฟแท่งเปรียบเทียบยอดขาย 98% กับ 99% แต่คนทำสไลด์ตัดแกน Y ให้เริ่มที่ 97.5% จนแท่ง 99% ดูสูงกว่าถึง 3 เท่า! กับดักนี้คืออะไร?",
+    "choices": [
+      "Truncated Y-Axis — ตัดฐานแกน Y เพื่อขยายผลต่างเล็กน้อยให้ดูเวอร์เกินจริง",
+      "Overfitting",
+      "Multicollinearity",
+      "P-Hacking"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! กราฟแท่ง (Bar Chart) ควรเริ่มแกน Y ที่ 0 เสมอ เพราะสายตาคนเปรียบเทียบความยาวแท่งโดยตรง การตัดแกน Y ทำให้หลอกตาหนักมาก",
+    "vocab": {
+      "word": "Truncated Y-Axis",
+      "meaning": "การตัดฐานแกนตั้งของกราฟเพื่อให้ความต่างดูเกินจริง"
+    }
+  },
+  {
+    "id": "pr_23",
+    "cat": "parry",
+    "lang": "th",
+    "tag": "🛡️ PARRY ML TRAP",
+    "prompt": "ทีมเทรนโมเดลทำนาย Churn ได้ AUC = 0.99 พอเปิดดู Feature อันดับ 1 คือ `account_closed_flag`! เกิดความผิดพลาดใด?",
+    "choices": [
+      "Cold Start Problem",
+      "Underfitting",
+      "Target Leakage — เอาตัวแปรที่เกิดขึ้นพร้อมหรือหลังลูกค้าปิดบัญชีมาใช้ทำนายล่วงหน้า",
+      "Class Imbalance"
+    ],
+    "answer": 2,
+    "explain": "💥 เกราะแตก! ถ้าคะแนนโมเดลดีเวอร์เกินจริง (0.99) ให้สงสัย Target Leakage ก่อนเลย — Feature ที่รู้หลังเกิดเหตุเอาไปใช้ทายอนาคตจริงไม่ได้",
+    "vocab": {
+      "word": "Target Proxy Leakage",
+      "meaning": "ตัวแปรที่แฝงคำตอบหลังเกิดเหตุรั่วเข้ามาเป็นอินพุต"
+    }
+  },
+  {
+    "id": "pr_24",
+    "cat": "parry",
+    "lang": "th",
+    "tag": "🛡️ PARRY FINANCE TRAP",
+    "prompt": "โมเดลจัดอันดับหุ้น Backtest ย้อนหลัง 10 ปีได้กำไรมหาศาล แต่ตอนเทรนใช้เฉพาะหุ้นที่ยังอยู่ในตลาดวันนี้ (ตัดหุ้นที่เจ๊งออกจากตลาดไปแล้ว) พลาดจุดไหน?",
+    "choices": [
+      "Temporal Leakage",
+      "Survivorship Bias — ตัดหุ้นที่ล้มละลายออกทำให้ผลย้อนหลังดูสวยหรูเกินจริง",
+      "Over-regularization",
+      "Homoscedasticity"
+    ],
+    "answer": 1,
+    "explain": "💥 เกราะแตก! Backtest ที่ดีต้องใช้ Point-in-Time Data รวมหุ้นที่ถูกถอดออกจากตลาด (Delisted) ไปด้วย ไม่ใช่คัดเฉพาะผู้รอดชีวิต",
+    "vocab": {
+      "word": "Point-in-Time Data",
+      "meaning": "ข้อมูล ณ เวลาจริงในอดีตโดยไม่ตัดผู้ที่ล้มหายไปทีหลัง"
+    }
+  },
+  {
+    "id": "pr_25",
+    "cat": "parry",
+    "lang": "th",
+    "tag": "🛡️ PARRY FINANCE TRAP",
+    "prompt": "โมเดล Stock Scoring ใช้ 'กำไรสุทธิไตรมาส 4' เพื่อตัดสินใจซื้อหุ้นตั้งแต่วันที่ 1 มกราคม ทั้งที่งบการเงินประกาศจริงปลายเดือนกุมภาพันธ์! นี่คือกับดักใด?",
+    "choices": [
+      "Look-Ahead Bias — แอบใช้ข้อมูลอนาคตที่ยังไม่ประกาศจริง ณ วันที่ตัดสินใจ",
+      "Hasty Generalization",
+      "Confirmation Bias",
+      "Base Rate Neglect"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! Look-Ahead Bias เป็นกับดักยอดฮิตในข้อมูลการเงิน ต้องอิงวันที่ 'ประกาศงบ (Announcement Date)' ไม่ใช่วันปิดงวดบัญชี",
+    "vocab": {
+      "word": "Look-Ahead Bias",
+      "meaning": "การเผลอใช้ข้อมูลที่ยังไม่เผยแพร่ ณ จุดเวลาที่ตัดสินใจ"
+    }
+  },
+  {
+    "id": "pr_26",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY STATS TRAP",
+    "prompt": "'Countries with higher chocolate consumption win more Nobel Prizes — so eating chocolate makes you a genius!' Spot the statistical fallacy:",
+    "choices": [
+      "Ecological Fallacy & Confounding — inferring individual causation from country-level averages (wealth/education)",
+      "Appeal to Tradition",
+      "Red Herring",
+      "Gambler's Fallacy"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! Ecological Fallacy คือการเอาสถิติระดับกลุ่ม/ประเทศมาเหมารวมสรุประดับตัวบุคคล แถมยังมีตัวแปรกวนคือความมั่งคั่งของประเทศด้วย",
+    "vocab": {
+      "word": "Ecological Fallacy",
+      "meaning": "การด่วนสรุประดับรายบุคคลจากค่าเฉลี่ยระดับกลุ่มใหญ่"
+    }
+  },
+  {
+    "id": "pr_27",
+    "cat": "parry",
+    "lang": "th",
+    "tag": "🛡️ PARRY CAUSAL TRAP",
+    "prompt": "ฝ่ายการตลาดอวดว่า 'ลูกค้าที่กดรับคูปองมียอดเทรดสูงกว่าคนไม่กด 4 เท่า แปลว่าคูปองได้ผลสุดยอด!' จุดอ่อนเชิงสาเหตุคืออะไร?",
+    "choices": [
+      "Overfitting",
+      "Multicollinearity",
+      "Selection Bias — คนที่กดรับคูปองมักเป็นลูกค้าสายเทรดหนักอยู่แล้ว (Active Users) ไม่ใช่เพราะคูปองทำให้เขาเทรด",
+      "Underpowered Sample"
+    ],
+    "answer": 2,
+    "explain": "💥 เกราะแตก! เทียบคนกดกับไม่กดตรงๆ ไม่ได้เพราะพื้นฐานต่างกันตั้งแต่ต้น (Selection Bias) ต้องวัดผลด้วย Control Group หรือ Uplift/PSM",
+    "vocab": {
+      "word": "Self-Selection Bias",
+      "meaning": "อคติจากการที่ลูกค้าเลือกเข้าร่วมกิจกรรมเองตามพฤติกรรมเดิม"
+    }
+  },
+  {
+    "id": "pr_28",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY METRIC TRAP",
+    "prompt": "A product dashboard celebrates '1 million total app downloads since 2018!' while weekly active users dropped 40%. What metric trap is this?",
+    "choices": [
+      "Parallel Trends",
+      "Base Rate Neglect",
+      "Regularization",
+      "Vanity Metric — showing an always-rising cumulative number that hides real churn and disengagement"
+    ],
+    "answer": 3,
+    "explain": "💥 เกราะแตก! Cumulative Downloads มีแต่ขึ้นไม่มีวันลง เป็น Vanity Metric ที่เอาไว้โชว์สวยๆ แต่ซ่อนปัญหาลูกค้าเลิกใช้งานจริง",
+    "vocab": {
+      "word": "Vanity Metric",
+      "meaning": "ตัวเลขสวยหรูที่ดูดีแต่ไม่ได้สะท้อนสุขภาพธุรกิจจริง"
+    }
+  },
+  {
+    "id": "pr_29",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'All true senior engineers love working weekends. Oh, she's a senior engineer who protects her weekends? Then she's not a TRUE senior engineer!'",
+    "choices": [
+      "Straw Man",
+      "No True Scotsman — redefining a group arbitrarily to protect a sweeping generalization from counterexamples",
+      "Red Herring",
+      "Post Hoc"
+    ],
+    "answer": 1,
+    "explain": "💥 เกราะแตก! No True Scotsman คือการแอบปรับนิยามคำว่า 'ของแท้' เพื่อปัดตกตัวอย่างที่ขัดแย้งกับคำกล่าวอ้างของตัวเอง",
+    "vocab": {
+      "word": "No True Scotsman",
+      "meaning": "การปรับนิยามกลุ่มใหม่ตามใจชอบเพื่อเลี่ยงหลักฐานแย้ง"
+    }
+  },
+  {
+    "id": "pr_30",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'Our model is 100% transparent — we put it in a clear plastic box in the lobby!' (Using one word with two shifted meanings). Name this fallacy:",
+    "choices": [
+      "Tu Quoque",
+      "Appeal to Pity",
+      "Slippery Slope",
+      "Equivocation — slipping between two different meanings of the same word mid-argument"
+    ],
+    "answer": 3,
+    "explain": "💥 เกราะแตก! Equivocation คือการเล่นคำสลับความหมายของคำเดียวกันกลางประโยคเพื่อลวงให้ดูเหมือนมีเหตุผล",
+    "vocab": {
+      "word": "Equivocation",
+      "meaning": "การใช้คำกำกวมสลับความหมายในข้อโต้แย้ง"
+    }
+  },
+  {
+    "id": "pr_31",
+    "cat": "parry",
+    "lang": "th",
+    "tag": "🛡️ PARRY STATS TRAP",
+    "prompt": "ร้านอาหารที่อร่อยมากๆ มักทำเลแย่ ส่วนร้านทำเลดีมักไม่อร่อย — เมื่อเราคัดเฉพาะร้านที่ 'ไม่เจ๊ง' มาดู ทำไมความสัมพันธ์ถึงดูติดลบทั้งที่จริงๆ ไม่เกี่ยวกัน?",
+    "choices": [
+      "Simpson's Paradox",
+      "Gambler's Fallacy",
+      "Law of Large Numbers",
+      "Berkson's Paradox (Collider Bias) — เพราะร้านที่ทั้งไม่อร่อยและทำเลแย่เจ๊งหายไปจากข้อมูลแล้ว"
+    ],
+    "answer": 3,
+    "explain": "💥 เกราะแตก! Berkson's Paradox คือรูปแบบหนึ่งของ Collider Bias: เมื่อเราดูเฉพาะกลุ่มที่ผ่านเกณฑ์รอด ตัวแปรดีสองอย่างจะดูเหมือนหักล้างกันเอง",
+    "vocab": {
+      "word": "Berkson's Paradox",
+      "meaning": "ปรากฏการณ์ความสัมพันธ์ติดลบลวงเมื่อคัดเฉพาะกลุ่มที่ผ่านเกณฑ์"
+    }
+  },
+  {
+    "id": "pr_32",
+    "cat": "parry",
+    "lang": "th",
+    "tag": "🛡️ PARRY DATA TRAP",
+    "prompt": "ทีมลองเปลี่ยน Hyperparameter บน Test Set ซ้ำไปซ้ำมา 200 รอบจนได้คะแนน Test สูงสุดแล้วนำไปเคลมว่าโมเดลแม่นระดับ Production! พลาดตรงไหน?",
+    "choices": [
+      "Vanity Metric",
+      "Cold Start",
+      "Test Set Leakage (Data Snooping) — เอา Test Set มาใช้จูนโมเดลจนโมเดลแอบจำข้อสอบฝั่ง Test ไปแล้ว",
+      "Underfitting"
+    ],
+    "answer": 2,
+    "explain": "💥 เกราะแตก! Test Set ต้องถูกเก็บล็อกไว้เปิดดู 'ครั้งเดียวตอนจบ' ห้ามเอามาใช้จูนพารามิเตอร์ (งานจูนต้องใช้ Validation Set / CV เท่านั้น)",
+    "vocab": {
+      "word": "Data Snooping",
+      "meaning": "การแอบดูและปรับโมเดลให้เข้ากับชุดข้อมูลทดสอบจนคะแนนหลอกตา"
+    }
+  },
+  {
+    "id": "pr_33",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'Our CEO loves this feature idea, and if we don't approve it today, morale will drop and he'll be disappointed!' What non-logical tactic is this?",
+    "choices": [
+      "Falsifiability",
+      "Occam's Razor",
+      "Appeal to Emotion / Pity (HiPPO bias) — substituting feelings or rank for objective user evidence",
+      "Stratified Sampling"
+    ],
+    "answer": 2,
+    "explain": "💥 เกราะแตก! การใช้ความรู้สึกหรือความเห็นคนตำแหน่งสูงสุด (HiPPO) แทนข้อมูลผู้ใช้จริง ทำให้องค์กรทุ่มทรัพยากรผิดจุด",
+    "vocab": {
+      "word": "HiPPO (Highest Paid Person's Opinion)",
+      "meaning": "การตัดสินใจตามความเห็นคนเงินเดือนสูงสุดแทนข้อมูล"
+    }
+  },
+  {
+    "id": "pr_34",
+    "cat": "parry",
+    "lang": "th",
+    "tag": "🛡️ PARRY GOVERNANCE",
+    "prompt": "Vendor ส่งมอบโค้ด ML ในรูปแบบ Jupyter Notebook ก้อนเดียว 2,000 บรรทัด ไม่มี Unit Test และ Hardcode พาสเวิร์ดไว้ข้างใน แล้วขอเซ็นรับ UAT! ควรรับมืออย่างไร?",
+    "choices": [
+      "เปลี่ยนชื่อไฟล์เป็น prod_final.ipynb แล้วจบงาน",
+      "เซ็นรับไปก่อนแล้วค่อยให้ทีมเราแกะแก้เองทีหลัง",
+      "ไม่เซ็นรับ UAT และแจ้งข้อบกพร่องตามเกณฑ์ Production Readiness (Security, Modularity, Reproducibility) ให้แก้ก่อนส่งมอบ",
+      "ก็อปปี้ Notebook ไปรันบนเครื่องส่วนตัวแทน Cloud"
+    ],
+    "answer": 2,
+    "explain": "💥 เกราะแตก! การปล่อยโค้ดที่ Hardcode Credentials และไร้โครงสร้างขึ้น Production คือความเสี่ยงด้าน Security และ Technical Debt มหาศาล",
+    "vocab": {
+      "word": "Production Readiness",
+      "meaning": "ความพร้อมของระบบตามมาตรฐานความปลอดภัยและดูแลระยะยาว"
+    }
+  },
+  {
+    "id": "pr_35",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'We tested the app on 5 engineers in our office and nobody got confused, so all 200,000 retail customers will find it super intuitive!'",
+    "choices": [
+      "Convenience Sampling & Curse of Knowledge — testing only insiders who already know the system",
+      "Cross-Validation",
+      "Bootstrapping",
+      "Randomization"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! คนสร้างระบบรู้ไส้ในหมดแล้ว (Curse of Knowledge) จึงแทนตัวลูกค้าจริงไม่ได้ ต้องเทสต์กับกลุ่มตัวอย่างผู้ใช้จริง",
+    "vocab": {
+      "word": "Curse of Knowledge",
+      "meaning": "คำสาปของคนรู้เยอะที่นึกไม่ออกว่ามือใหม่จะงงตรงไหน"
+    }
+  },
+  {
+    "id": "pr_36",
+    "cat": "parry",
+    "lang": "en",
+    "tag": "🛡️ PARRY FALLACY",
+    "prompt": "'This coin is completely fair, AND this new stock-picking model beats the market — because both are 50/50: either it wins or it loses!'",
+    "choices": [
+      "False Equivalence of Probabilities — confusing two possible outcomes with equal 50/50 odds",
+      "Central Limit Theorem",
+      "Pareto Principle",
+      "Bayes' Theorem"
+    ],
+    "answer": 0,
+    "explain": "💥 เกราะแตก! การที่มีผลลัพธ์ได้ 2 แบบ (ได้/เสีย) ไม่ได้แปลว่าโอกาสเกิดเท่ากัน 50/50 เสมอไป เช่น ซื้อหวยมีแค่ถูกกับไม่ถูกแต่โอกาสไม่ใช่ 50%",
+    "vocab": {
+      "word": "False Equivalence",
+      "meaning": "การจับสองสิ่งที่น้ำหนักไม่เท่ากันมาเทียบเท่ากัน"
+    }
+  }
+]
