@@ -6,7 +6,7 @@ import {
   calcDamage, addXp, recordVocab, recordNemesis, eliminateWrongChoices,
   parseAndAddQuestions
 } from './engine.js';
-import { fxState, triggerHeroAttackFx, drawWorld } from './renderer.js';
+import { fxState, tickFx, triggerHeroAttackFx, triggerPartyHurtFx, triggerPartyHealFx, drawWorld } from './renderer.js?v=3.3';
 import { showToast, spawnFloat, updateTopHud, updateSceneHeader, renderMain, renderOverlay } from './ui.js';
 
 const canvas = document.getElementById('game-canvas');
@@ -26,11 +26,7 @@ document.addEventListener('pointerdown', () => {
    GAME LOOP & ENCOUNTERS
    ============================================================================ */
 function gameLoop() {
-  fxState.animTick++;
-  if (fxState.heroLunge > 0) fxState.heroLunge = Math.max(0, fxState.heroLunge - 2);
-  if (fxState.enemyShake > 0) fxState.enemyShake--;
-  if (fxState.enemyFlash > 0) fxState.enemyFlash--;
-  if (fxState.slashTimer > 0) fxState.slashTimer--;
+  tickFx();
 
   if (battle.phase === 'walking' && !uiState.activeOverlay) {
     const len = gameData.stageConfig.stageLength || 300;
@@ -104,6 +100,7 @@ function selectCmd(cmd) {
     const heal = 40;
     state.hp = Math.min(getMaxHp(), state.hp + heal);
     AudioEngine.sfx('heal');
+    triggerPartyHealFx();
     spawnFloat(`+${heal} HP`, 'heal');
     saveAndSync();
     renderMain();
@@ -155,7 +152,7 @@ function castUltimate() {
     const dmg = calcDamage({ actionMult: def.mults[lv - 1], streak: Math.max(state.streak, 1), isCrit: false, hasArmor: e.armor > 0, ignoresArmor: true });
     e.armor = 0;
     e.hp = Math.max(0, e.hp - dmg);
-    triggerHeroAttackFx();
+    triggerHeroAttackFx('ult');
     spawnFloat(`⚡ -${dmg}!`);
     let msg = `⚡ ปล่อยท่า ${evo ? def.evoName : def.name}! เจาะเกราะทำดาเมจ ${dmg}!`;
     if (e.hp <= 0 && evo) { state.gauge = 25; msg += ' (คืนเกจ 25%)'; }
@@ -164,6 +161,7 @@ function castUltimate() {
     const heal = Math.round(getMaxHp() * (def.heals[lv - 1] / 100));
     state.hp = Math.min(getMaxHp(), state.hp + heal);
     if (evo) battle.shield = true;
+    triggerPartyHealFx();
     spawnFloat(`+${heal} HP`, 'heal');
     battle.action = 'strike';
     battle.q = drawQuestion(e.cat);
@@ -216,7 +214,7 @@ function answerBattle(choiceIdx) {
 
     const dmg = calcDamage({ actionMult: mult, streak: state.streak, isCrit, hasArmor: e.armor > 0, ignoresArmor: isParry });
     e.hp = Math.max(0, e.hp - dmg);
-    triggerHeroAttackFx();
+    triggerHeroAttackFx(isParry ? 'parry' : (isCrit ? 'crit' : 'strike'));
     AudioEngine.sfx(brokeArmor || isCrit ? 'crit' : 'hit');
     spawnFloat(`${isCrit ? 'CRIT ' : ''}-${dmg}`);
 
@@ -240,10 +238,12 @@ function answerBattle(choiceIdx) {
     if (battle.shield) {
       taken = 0;
       battle.shield = false;
+      triggerPartyHurtFx(true);
       AudioEngine.sfx('parry');
       spawnFloat('BLOCKED!', 'heal');
     } else {
       state.hp = Math.max(0, state.hp - taken);
+      triggerPartyHurtFx(false);
       AudioEngine.sfx('hurt');
       spawnFloat(`-${taken} HP`, 'bad');
     }
@@ -349,6 +349,7 @@ function campRest() {
   battle.campRested = true;
   state.hp = Math.min(getMaxHp(), state.hp + 35);
   AudioEngine.sfx('heal');
+  triggerPartyHealFx();
   spawnFloat('+35 HP', 'heal');
   saveAndSync();
   renderMain();
@@ -374,6 +375,7 @@ function answerCampDip(idx) {
     battle.campDiscount = true;
     battle.campRested = true;
     AudioEngine.sfx('win');
+    triggerPartyHealFx();
     spawnFloat(`+${heal} HP`, 'heal');
     showToast(`🤝 เจรจาสำเร็จ! ฟื้น +${heal} HP & ยาลดเหลือ 25G`);
   } else {
